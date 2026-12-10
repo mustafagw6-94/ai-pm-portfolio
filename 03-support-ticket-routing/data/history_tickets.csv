@@ -1,0 +1,901 @@
+ticket_id,created,channel,text,routed_queue,escalated
+H0001,2026-08-01 01:00:00,chat,I can't connect my laptop to the wifi,tech_support,False
+H0002,2026-08-01 02:00:00,email,"your cable is hanging low over the pavement outside my house. wifi is really slow, only 4 mbps on a speed test.",tech_support,True
+H0003,2026-08-01 03:00:00,chat,Internet has been down since this morning.,tech_support,False
+H0004,2026-08-01 04:00:00,web form,"i am disabled and housebound, and this is my only way to reach my doctors. can i get a refund for the 12 days i had no service?",billing,True
+H0005,2026-08-01 09:00:00,email,My order hasn't arrived yet.,orders_install,False
+H0006,2026-08-01 11:00:00,email,I can't connect my work computer to the wifi.,tech_support,False
+H0007,2026-08-01 13:00:00,email,Speeds are nowhere near the 500 Mbps I pay for,tech_support,False
+H0008,2026-08-02 01:00:00,web form,Can you change the phone number on my account?,account,False
+H0009,2026-08-02 01:00:00,email,How do I change the email address on my acount?,account,False
+H0010,2026-08-02 03:00:00,web form,I got married and my surname has changed.,account,False
+H0011,2026-08-02 05:00:00,chat,can i get a refund for the 2 days i had no service?,billing,False
+H0012,2026-08-02 08:00:00,email,We're emigrating to Portugal so we won't need you any more.,cancellations,False
+H0013,2026-08-02 14:00:00,web form,when will my new router be delivered?,orders_install,False
+H0014,2026-08-02 14:00:00,web form,I want to cancell my contract.,cancellations,False
+H0015,2026-08-02 16:00:00,web form,I'd like to upgrade to the Full Fibre 300 package.,orders_install,False
+H0016,2026-08-03 01:00:00,email,"Wifi is really slow, only 3 Mbps on a speed test.",tech_support,False
+H0017,2026-08-03 01:00:00,chat,Please cancel my TV add-on.,cancellations,False
+H0018,2026-08-03 03:00:00,web form,I've just moved in and want to get connected,orders_install,False
+H0019,2026-08-03 03:00:00,email,Can't log in to pay my bill.,account,False
+H0020,2026-08-03 04:00:00,email,My internet keeps dropping every evening,tech_support,False
+H0021,2026-08-03 05:00:00,web form,The enginer didn't turn up for my installation appointment.,orders_install,False
+H0022,2026-08-03 07:00:00,chat,Please cancel my broadband at the end of the month.,cancellations,False
+H0023,2026-08-03 09:00:00,chat,"I'm switching to another provider, please close my account",cancellations,False
+H0024,2026-08-03 14:00:00,web form,Can't log in to pay my bill,account,False
+H0025,2026-08-03 16:00:00,chat,I'd like to upgrade to the Full Fibre 300 package. This is the fourth time I've contacted you about this.,orders_install,True
+H0026,2026-08-03 16:00:00,web form,how do i change the email address on my account?,account,False
+H0027,2026-08-03 19:00:00,email,Nobody came on Tuesday even though I took the day off work.,orders_install,False
+H0028,2026-08-03 21:00:00,email,"We are relocating to Leeds next month, can the service come with us?",account,False
+H0029,2026-08-04 01:00:00,chat,I'd like to upgrade to the Full Fibre 300 package.,orders_install,False
+H0030,2026-08-04 04:00:00,web form,The router has a red light and there is no internet.,tech_support,False
+H0031,2026-08-04 05:00:00,chat,quick one: can you change the phone number on my account?,account,False
+H0032,2026-08-04 09:00:00,email,i can't connect my smart tv to the wifi.,tech_support,False
+H0033,2026-08-04 10:00:00,chat,could you send me a copy of my invoice for march?,billing,False
+H0034,2026-08-04 11:00:00,chat,I've just moved in and want to get connected.,orders_install,False
+H0035,2026-08-04 14:00:00,email,netflix buffers constantly after 7pm.,tech_support,False
+H0036,2026-08-04 19:00:00,chat,The little box in the hall is blinking orange,tech_support,False
+H0037,2026-08-05 01:00:00,web form,The router has a red light and there is no internet.,tech_support,False
+H0038,2026-08-05 03:00:00,email,My bill shows a charge for the router delivery but the router never arrived.,orders_install,False
+H0039,2026-08-05 05:00:00,chat,The parcel tracking hasn't moved for a week.,orders_install,False
+H0040,2026-08-05 06:00:00,chat,When will my new router be delivered?,orders_install,False
+H0041,2026-08-05 07:00:00,chat,I can't connect my laptop to the wifi.,tech_support,False
+H0042,2026-08-05 13:00:00,email,"my bank says the payment bounced, what do i do now?",billing,False
+H0043,2026-08-05 18:00:00,web form,"Not urgent, but please cancel my TV add-on.",cancellations,False
+H0044,2026-08-05 23:00:00,email,I got married and my surname has changed.,account,False
+H0045,2026-08-05 23:00:00,chat,I'd like to upgrade to the 900 Mbps package,orders_install,False
+H0046,2026-08-06 01:00:00,email,could you send me a copy of my invoice for february?,billing,False
+H0047,2026-08-06 06:00:00,web form,"I want to leave, but first I need a refund for the double charge in March",billing,False
+H0048,2026-08-06 06:00:00,chat,"My internet has been down for 8 days and I still got charged the full price, please fix it",tech_support,False
+H0049,2026-08-06 07:00:00,web form,Please cancell my TV add-on.,cancellations,False
+H0050,2026-08-06 10:00:00,web form,"I'm moving house, how do I update my address?",account,False
+H0051,2026-08-06 17:00:00,web form,I was charged twice for my April bill,billing,False
+H0052,2026-08-06 18:00:00,chat,The router has a red light and there is no internet.,tech_support,False
+H0053,2026-08-06 20:00:00,chat,"We are relocating to Leeds next month, can the service come with us? I didn't place this order, I think someone is using my details.",account,True
+H0054,2026-08-06 21:00:00,web form,"My solicitor has advised me to put this in writing. My bill is much higher than usual this month, can you explain why?",billing,True
+H0055,2026-08-07 05:00:00,email,"I'm moving house, how do I update my address?",account,False
+H0056,2026-08-07 07:00:00,web form,"My internet has been down for 4 days and I still got charged the full price, please fix it",tech_support,False
+H0057,2026-08-07 08:00:00,chat,Nobody came on Wednesday even though I took the day off work.,orders_install,False
+H0058,2026-08-07 08:00:00,web form,"the router is fine, it's the amount on my invoice that's wrong",billing,False
+H0059,2026-08-07 12:00:00,chat,I've been promised a callback three times and nobody has called. Can I reschedule my installation?,orders_install,True
+H0060,2026-08-07 21:00:00,web form,"I don't want to cancel, I just need to update my payment details.",billing,False
+H0061,2026-08-08 00:00:00,email,Speeds are nowhere near the 500 Mbps I pay for,tech_support,False
+H0062,2026-08-08 00:00:00,chat,"your cable is hanging low over the pavement outside my house. wifi is really slow, only 3 mbps on a speed test.",tech_support,True
+H0063,2026-08-08 05:00:00,chat,"We are relocating to Bristol next month, can the service come with us?",account,False
+H0064,2026-08-08 05:00:00,chat,Can I get a refund for the 5 days I had no service?,billing,False
+H0065,2026-08-08 06:00:00,email,if this isn't sorted i will go to the ombudsman. could you send me a copy of my invoice for july?,billing,True
+H0066,2026-08-08 06:00:00,email,i was charged twice for my february bill.,billing,False
+H0067,2026-08-08 09:00:00,email,My internet keeps dropping every evening.,tech_support,False
+H0068,2026-08-08 11:00:00,chat,Can't log in to pay my bill.,account,False
+H0069,2026-08-08 11:00:00,web form,I want to order the TV add-on.,orders_install,False
+H0070,2026-08-08 16:00:00,email,The engineer didn't turn up for my installation appointment.,orders_install,False
+H0071,2026-08-08 16:00:00,email,I want to order the TV add-on.,orders_install,False
+H0072,2026-08-08 19:00:00,chat,I can't log in to my acount,account,False
+H0073,2026-08-08 22:00:00,web form,The little box in the hall is blinking orange.,tech_support,False
+H0074,2026-08-09 00:00:00,email,The little box in the hall is blinking orange. This is the fourth time I've contacted you about this.,tech_support,True
+H0075,2026-08-09 02:00:00,web form,"Wifi is really slow, only 8 Mbps on a speed test.",tech_support,False
+H0076,2026-08-09 02:00:00,email,"My internet has been down for 12 days and I still got charged the full price, please fix it",tech_support,False
+H0077,2026-08-09 06:00:00,web form,"i'm moving house, how do i update my address?",account,False
+H0078,2026-08-09 13:00:00,chat,Nothing loads on any device since Thursday.,tech_support,False
+H0079,2026-08-09 18:00:00,email,Why has my monthly price gone up to £38.50?,billing,False
+H0080,2026-08-09 22:00:00,web form,"I don't want to cancel, I just need to update my payment details.",billing,False
+H0081,2026-08-09 23:00:00,chat,"My bill is much higher than usual this month, can you explain why? My mum's care alarm relies on the internet and she lives alone.",billing,True
+H0082,2026-08-09 23:00:00,chat,The app keeps saying my details are wrong.,account,False
+H0083,2026-08-10 03:00:00,email,"No complaint here, just a question: my bill is much higher than usual this month, can you explain why?",billing,False
+H0084,2026-08-10 03:00:00,chat,How much is the early termination fee if I leave?,cancellations,False
+H0085,2026-08-10 06:00:00,chat,Quick one: internet has been down since this morning.,tech_support,False
+H0086,2026-08-10 11:00:00,email,Internet has been down since this morning. I've been promised a callback three times and nobody has called.,tech_support,True
+H0087,2026-08-10 14:00:00,chat,Netflix buffers constantly after 7pm.,tech_support,False
+H0088,2026-08-10 17:00:00,email,Can't log in to pay my bill.,account,False
+H0089,2026-08-10 18:00:00,chat,"This is the fourth time I've contacted you about this. Please update my payment card, the direct debit failed.",billing,True
+H0090,2026-08-10 20:00:00,email,i got married and my surname has changed.,account,False
+H0091,2026-08-10 21:00:00,chat,I forgot my password and the reset email never arrives.,account,False
+H0092,2026-08-10 22:00:00,chat,I got married and my surname has changed.,account,False
+H0093,2026-08-10 23:00:00,web form,The connection drops whenever it rains.,tech_support,False
+H0094,2026-08-11 04:00:00,email,someone has logged into my account and changed my email. i forgot my password and the reset email never arrives.,account,True
+H0095,2026-08-11 07:00:00,web form,The engineer didn't turn up for my installation appointment.,orders_install,False
+H0096,2026-08-11 16:00:00,chat,We're emigrating to Australia so we won't need you any more.,cancellations,False
+H0097,2026-08-11 20:00:00,email,My order hasn't arrived yet.,orders_install,False
+H0098,2026-08-11 23:00:00,email,I'd like to end my contract when it finishes in May.,cancellations,False
+H0099,2026-08-12 02:00:00,email,please cancel my tv add-on.,cancellations,False
+H0100,2026-08-12 03:00:00,chat,We're emigrating to Canada so we won't need you any more.,cancellations,False
+H0101,2026-08-12 04:00:00,chat,you took £38.50 from my account on the 1st and again on the 3rd. my mum's care alarm relies on the internet and she lives alone.,billing,True
+H0102,2026-08-12 07:00:00,chat,Internet has been down since this morning.,tech_support,False
+H0103,2026-08-12 10:00:00,web form,My order hasn't arrived yet.,orders_install,False
+H0104,2026-08-12 10:00:00,web form,We're emigrating to Australia so we won't need you any more.,cancellations,False
+H0105,2026-08-12 10:00:00,chat,My internt keeps dropping every evening.,tech_support,False
+H0106,2026-08-12 11:00:00,chat,I want to cancel my contract.,cancellations,False
+H0107,2026-08-12 16:00:00,web form,Can you change the phone number on my account?,account,False
+H0108,2026-08-12 17:00:00,chat,"My internet has been down for 4 days and I still got charged the full price, please fix it.",tech_support,False
+H0109,2026-08-12 18:00:00,chat,Please cancel my broadband at the end of the month,cancellations,False
+H0110,2026-08-13 03:00:00,email,The little box in the hall is blinking orange.,tech_support,False
+H0111,2026-08-13 12:00:00,chat,I want to cancell my contract,cancellations,False
+H0112,2026-08-13 23:00:00,web form,"I'm switching to another provider, please close my account.",cancellations,False
+H0113,2026-08-14 02:00:00,web form,My solicitor has advised me to put this in writing. Can I get a refund for the 2 days I had no service?,billing,True
+H0114,2026-08-14 08:00:00,chat,"Not urgent, but i was charged twice for my June bill.",billing,False
+H0115,2026-08-14 10:00:00,email,Can't log in to pay my bill.,account,False
+H0116,2026-08-14 10:00:00,web form,Could you send me a copy of my invoice for June?,billing,False
+H0117,2026-08-14 11:00:00,email,can't log in to pay my bill.,account,False
+H0118,2026-08-14 12:00:00,email,"my internet has been down for 8 days and i still got charged the full price, please fix it",tech_support,False
+H0119,2026-08-15 00:00:00,chat,Why has my monthly price gone up to £45.99?,billing,False
+H0120,2026-08-15 01:00:00,web form,"I want to leave, but first I need a refund for the double charge in May.",billing,False
+H0121,2026-08-15 03:00:00,email,my bill shows a charge for the router delivery but the router never arrived.,orders_install,False
+H0122,2026-08-15 05:00:00,chat,"I didn't place this order, I think someone is using my details. The app keeps saying my details are wrong",account,True
+H0123,2026-08-15 09:00:00,web form,The connection drops whenever it rains.,tech_support,False
+H0124,2026-08-15 12:00:00,chat,Nobody came on Thursday even though I took the day off work.,orders_install,False
+H0125,2026-08-15 14:00:00,email,My order hasn't arrived yet.,orders_install,False
+H0126,2026-08-15 16:00:00,web form,"No complaint here, just a question: my bill is much higher than usual this month, can you explain why?",billing,False
+H0127,2026-08-15 19:00:00,chat,please cancel my tv add-on.,cancellations,False
+H0128,2026-08-16 04:00:00,email,"I want to leave, but first I need a refund for the double charge in May.",billing,False
+H0129,2026-08-16 06:00:00,email,please cancel my broadband at the end of the month.,cancellations,False
+H0130,2026-08-16 08:00:00,web form,"please update my payment card, the direct debit failed.",billing,False
+H0131,2026-08-16 09:00:00,chat,"No complaint here, just a question: i want to cancel my contract.",cancellations,False
+H0132,2026-08-16 09:00:00,email,"Not urgent, but how do I change the email address on my account?",account,False
+H0133,2026-08-16 10:00:00,email,The engineer didn't turn up for my installation appointment.,orders_install,False
+H0134,2026-08-16 14:00:00,chat,i want to order the tv add-on.,orders_install,False
+H0135,2026-08-16 14:00:00,chat,I can't log in to my acount.,account,False
+H0136,2026-08-16 17:00:00,chat,how do i change the email address on my account?,account,False
+H0137,2026-08-16 18:00:00,email,I want to cancel my contract,cancellations,False
+H0138,2026-08-16 19:00:00,email,What do I need to send back when I leave?,cancellations,False
+H0139,2026-08-16 19:00:00,chat,Can I get a refund for the 5 days I had no service?,billing,False
+H0140,2026-08-16 20:00:00,chat,I'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0141,2026-08-17 00:00:00,chat,"Not urgent, but i can't connect my work computer to the wifi.",tech_support,False
+H0142,2026-08-17 00:00:00,web form,why has my monthly price gone up to £51?,billing,False
+H0143,2026-08-17 08:00:00,chat,The little box in the hall is blinking orange.,tech_support,False
+H0144,2026-08-17 10:00:00,email,Please cancel my broadband at the end of the month,cancellations,False
+H0145,2026-08-17 10:00:00,chat,I want to order the TV add-on.,orders_install,False
+H0146,2026-08-17 15:00:00,web form,The connection drops whenever it rains.,tech_support,False
+H0147,2026-08-17 17:00:00,web form,Please cancel my TV add-on,cancellations,False
+H0148,2026-08-17 17:00:00,chat,i'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0149,2026-08-17 18:00:00,chat,I can't log in to my account.,account,False
+H0150,2026-08-17 19:00:00,email,"We are relocating to Bristol next month, can the service come with us?",account,False
+H0151,2026-08-17 20:00:00,web form,I was charged twice for my August bill.,billing,False
+H0152,2026-08-17 23:00:00,web form,I'd like to cancell my engineer appointment and pick a new date.,orders_install,False
+H0153,2026-08-18 00:00:00,email,I can't log in to my acount.,account,False
+H0154,2026-08-18 01:00:00,chat,can you change the phone number on my account?,account,False
+H0155,2026-08-18 02:00:00,web form,"The router smells like burning and the plug is hot. Wifi is really slow, only 8 Mbps on a speed test.",tech_support,True
+H0156,2026-08-18 05:00:00,chat,the engineer never came and now i've been billed for the installation.,orders_install,False
+H0157,2026-08-18 10:00:00,chat,i'd like to upgrade to the 1 gig package.,orders_install,False
+H0158,2026-08-18 10:00:00,web form,"I'm moving house, how do I update my address?",account,False
+H0159,2026-08-18 11:00:00,email,Can you change the phone number on my account?,account,False
+H0160,2026-08-18 14:00:00,email,"My internet has been down for 2 days and I still got charged the full price, please fix it.",tech_support,False
+H0161,2026-08-18 15:00:00,chat,The amount that came out of my bank is not what I signed up for.,billing,False
+H0162,2026-08-18 16:00:00,web form,"The ruter is fine, it's the amount on my invoice that's wrong.",billing,False
+H0163,2026-08-18 19:00:00,chat,"Please update my payment card, the direct debit failed.",billing,False
+H0164,2026-08-18 19:00:00,web form,"We are relocating to York next month, can the service come with us?",account,False
+H0165,2026-08-19 04:00:00,web form,the engineer never came and now i've been billed for the installation.,orders_install,False
+H0166,2026-08-19 04:00:00,web form,You took £51 from my acount on the 3rd and again on the 15th,billing,False
+H0167,2026-08-19 08:00:00,web form,Why has my monthly price gone up to £42?,billing,False
+H0168,2026-08-19 14:00:00,email,Please cancell my broadband at the end of the month.,cancellations,False
+H0169,2026-08-19 17:00:00,web form,Speeds are nowhere near the 500 Mbps I pay for.,tech_support,False
+H0170,2026-08-19 21:00:00,email,I'd like to upgrade to the 1 Gig package.,orders_install,False
+H0171,2026-08-20 08:00:00,web form,"not urgent, but i was charged twice for my july bill",billing,False
+H0172,2026-08-20 11:00:00,web form,my order hasn't arrived yet.,orders_install,False
+H0173,2026-08-20 12:00:00,email,what do i need to send back when i leave?,cancellations,False
+H0174,2026-08-20 14:00:00,web form,I'd like to end my contract when it finishes in July.,cancellations,False
+H0175,2026-08-20 16:00:00,email,can't log in to pay my bill.,account,False
+H0176,2026-08-20 18:00:00,email,The amount that came out of my bank is not what I signed up for.,billing,False
+H0177,2026-08-20 21:00:00,web form,Can I get a refund for the 2 days I had no service?,billing,False
+H0178,2026-08-20 22:00:00,web form,my internet keeps dropping every evening.,tech_support,False
+H0179,2026-08-20 22:00:00,web form,The engineer never came and now I've been billed for the installation.,orders_install,False
+H0180,2026-08-20 22:00:00,chat,I can't connect my tablet to the wifi.,tech_support,False
+H0181,2026-08-21 00:00:00,chat,"I don't want to cancel, I just need to update my payment details.",billing,False
+H0182,2026-08-21 00:00:00,chat,"I don't want to cancel, I just need to update my payment details",billing,False
+H0183,2026-08-21 00:00:00,email,"Not urgent, but i was chargd twice for my June bill.",billing,False
+H0184,2026-08-21 02:00:00,web form,"Not urgent, but could you send me a copy of my invoice for February?",billing,False
+H0185,2026-08-21 04:00:00,chat,"i've been promised a callback three times and nobody has called. my bill is much higher than usual this month, can you explain why?",billing,True
+H0186,2026-08-21 06:00:00,chat,My bill shows a charge for the router delivery but the router never arrived.,orders_install,False
+H0187,2026-08-21 09:00:00,email,"I think there is a mistake on my bill, there is an extra charge of £42.",billing,False
+H0188,2026-08-21 11:00:00,chat,I can't log in to my account.,account,False
+H0189,2026-08-21 14:00:00,email,"we are relocating to derby next month, can the service come with us?",account,False
+H0190,2026-08-21 18:00:00,chat,"I want to leave, but first I need a refund for the double charge in August.",billing,False
+H0191,2026-08-21 18:00:00,chat,my mum's care alarm relies on the internet and she lives alone. why has my monthly price gone up to £29.99?,billing,True
+H0192,2026-08-21 19:00:00,web form,I want to cancel my contract,cancellations,False
+H0193,2026-08-21 20:00:00,email,I'd like to upgrade to the 900 Mbps package.,orders_install,False
+H0194,2026-08-22 01:00:00,web form,Could you send me a copy of my invoice for August?,billing,False
+H0195,2026-08-22 03:00:00,email,The app keeps saying my details are wrong.,account,False
+H0196,2026-08-22 04:00:00,chat,Can I get a refund for the 5 days I had no service?,billing,False
+H0197,2026-08-22 05:00:00,email,The router smells like burning and the plug is hot. The router has a red light and there is no internet,tech_support,True
+H0198,2026-08-22 06:00:00,web form,The app keeps saying my details are wrong.,account,False
+H0199,2026-08-22 10:00:00,web form,Please add my partner as an account holder.,account,False
+H0200,2026-08-22 13:00:00,email,The engineer never came and now I've been billed for the installation.,orders_install,False
+H0201,2026-08-22 14:00:00,chat,the app keeps saying my details are wrong.,account,False
+H0202,2026-08-22 17:00:00,chat,"My mum's care alarm relies on the internet and she lives alone. Wifi is really slow, only 4 Mbps on a speed test.",tech_support,True
+H0203,2026-08-22 18:00:00,chat,Can I get a refund for the 8 days I had no service?,billing,False
+H0204,2026-08-22 21:00:00,web form,The connection drops whenever it rains,tech_support,False
+H0205,2026-08-22 22:00:00,email,"my internet has been down for 2 days and i still got charged the full price, please fix it.",tech_support,False
+H0206,2026-08-23 00:00:00,email,I've found a cheaper deal elsewhere and want to leave.,cancellations,False
+H0207,2026-08-23 01:00:00,web form,nobody came on saturday even though i took the day off work,orders_install,False
+H0208,2026-08-23 05:00:00,email,"Please update my payment card, the direct debit failed.",billing,False
+H0209,2026-08-23 07:00:00,web form,"I don't want to cancel, I just need to update my payment details.",billing,False
+H0210,2026-08-23 09:00:00,web form,Nothing loads on any device since Wednesday.,tech_support,False
+H0211,2026-08-23 10:00:00,chat,"My mum's care alarm relies on the internet and she lives alone. We are relocating to Bristol next month, can the service come with us?",account,True
+H0212,2026-08-23 11:00:00,web form,what do i need to send back when i leave?,cancellations,False
+H0213,2026-08-23 20:00:00,web form,please cancel my broadband at the end of the month.,cancellations,False
+H0214,2026-08-23 21:00:00,chat,"i want to leave, but first i need a refund for the double charge in november.",billing,False
+H0215,2026-08-23 21:00:00,email,"I'm switching to another provider, please close my acount.",cancellations,False
+H0216,2026-08-24 01:00:00,email,Please cancel my TV add-on.,cancellations,False
+H0217,2026-08-24 02:00:00,web form,"I think there is a mistake on my bill, there is an extra charge of £42.",billing,False
+H0218,2026-08-24 03:00:00,web form,Nobody came on Friday even though I took the day off work. My solicitor has advised me to put this in writing.,orders_install,True
+H0219,2026-08-24 05:00:00,email,I'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0220,2026-08-24 07:00:00,email,Quick one: i can't connect my smart TV to the wifi.,tech_support,False
+H0221,2026-08-24 08:00:00,web form,"no complaint here, just a question: i want to order the tv add-on.",orders_install,False
+H0222,2026-08-24 10:00:00,chat,I'd like to upgrade to the 900 Mbps package.,orders_install,False
+H0223,2026-08-24 10:00:00,chat,Netflix buffers constantly after 7pm.,tech_support,False
+H0224,2026-08-24 11:00:00,email,"Wifi is really slow, only 5 Mbps on a speed test.",tech_support,False
+H0225,2026-08-24 14:00:00,web form,I've just moved in and want to get connected.,orders_install,False
+H0226,2026-08-24 17:00:00,chat,You took £64 from my account on the 12th and again on the 28th. If this isn't sorted I will go to the ombudsman.,billing,True
+H0227,2026-08-25 04:00:00,chat,I can't connect my laptop to the wifi.,tech_support,False
+H0228,2026-08-25 04:00:00,web form,The connection drops whenever it rains,tech_support,False
+H0229,2026-08-25 10:00:00,email,Can't log in to pay my bill.,account,False
+H0230,2026-08-25 10:00:00,chat,"My bill is much higher than usual this month, can you explain why?",billing,False
+H0231,2026-08-25 18:00:00,email,"I want to leave, but first I need a refund for the double charge in February.",billing,False
+H0232,2026-08-25 18:00:00,chat,I'd like to end my contract when it finishes in February.,cancellations,False
+H0233,2026-08-25 19:00:00,web form,The little box in the hall is blinking orange.,tech_support,False
+H0234,2026-08-25 23:00:00,web form,"The router is fine, it's the amount on my invoice that's wrong.",billing,False
+H0235,2026-08-25 23:00:00,web form,Can I reschedule my installation? I've been promised a callback three times and nobody has called.,orders_install,True
+H0236,2026-08-26 00:00:00,chat,You took £51 from my acount on the 28th and again on the 15th.,billing,False
+H0237,2026-08-26 01:00:00,chat,I was charged twice for my August bill.,billing,False
+H0238,2026-08-26 03:00:00,web form,This is the fourth time I've contacted you about this. I'd like to upgrade to the 1 Gig package,orders_install,True
+H0239,2026-08-26 05:00:00,web form,"i can't log in to my account. i didn't place this order, i think someone is using my details.",account,True
+H0240,2026-08-26 05:00:00,email,Your cable is hanging low over the pavement outside my house. My internet keeps dropping every evening.,tech_support,True
+H0241,2026-08-26 07:00:00,chat,When will my new router be delivered?,orders_install,False
+H0242,2026-08-26 08:00:00,chat,I was charged twice for my October bill.,billing,False
+H0243,2026-08-26 09:00:00,chat,Quick one: please cancel my TV add-on.,cancellations,False
+H0244,2026-08-26 09:00:00,email,could you send me a copy of my invoice for february?,billing,False
+H0245,2026-08-26 12:00:00,chat,The engineer didn't turn up for my installation appointment.,orders_install,False
+H0246,2026-08-26 19:00:00,chat,The engineer never came and now I've been billed for the installation,orders_install,False
+H0247,2026-08-26 22:00:00,email,Can't log in to pay my bill.,account,False
+H0248,2026-08-27 01:00:00,email,Quick one: i was charged twice for my November bill,billing,False
+H0249,2026-08-27 04:00:00,chat,The engineer never came and now I've been billed for the installation.,orders_install,False
+H0250,2026-08-27 06:00:00,chat,I want to order the TV add-on,orders_install,False
+H0251,2026-08-27 08:00:00,email,Internet has been down since this morning.,tech_support,False
+H0252,2026-08-27 09:00:00,web form,I'd like to upgrade to the 500 Mbps package.,orders_install,False
+H0253,2026-08-27 14:00:00,chat,I've just moved in and want to get connected.,orders_install,False
+H0254,2026-08-27 15:00:00,web form,Please cancel my broadband at the end of the month.,cancellations,False
+H0255,2026-08-27 15:00:00,chat,"The router is fine, it's the amount on my invoice that's wrong.",billing,False
+H0256,2026-08-27 17:00:00,chat,can i get a refund for the 12 days i had no service?,billing,False
+H0257,2026-08-28 03:00:00,email,We're emigrating to Spain so we won't need you any more.,cancellations,False
+H0258,2026-08-28 04:00:00,chat,I'd like to cancel my engineer appointment and pick a new date,orders_install,False
+H0259,2026-08-28 05:00:00,chat,"I want to leave, but first I need a refund for the double charge in October.",billing,False
+H0260,2026-08-28 10:00:00,chat,I can't log in to my account.,account,False
+H0261,2026-08-28 14:00:00,web form,What do I need to send back when I leave?,cancellations,False
+H0262,2026-08-28 20:00:00,web form,I forgot my password and the reset email never arrives.,account,False
+H0263,2026-08-29 02:00:00,web form,How much is the early termination fee if I leave?,cancellations,False
+H0264,2026-08-29 05:00:00,web form,can i get a refund for the 12 days i had no service?,billing,False
+H0265,2026-08-29 15:00:00,chat,"I didn't place this order, I think someone is using my details. I'm moving house, how do I update my address?",account,True
+H0266,2026-08-30 04:00:00,web form,could you send me a copy of my invoice for july? if this isn't sorted i will go to the ombudsman,billing,True
+H0267,2026-08-30 07:00:00,web form,"How do I change the email address on my account? I didn't place this order, I think someone is using my details",account,True
+H0268,2026-08-30 11:00:00,email,Could you send me a copy of my invoice for March?,billing,False
+H0269,2026-08-30 12:00:00,email,my internt keeps dropping every evening. your cable is hanging low over the pavement outside my house.,tech_support,True
+H0270,2026-08-30 13:00:00,email,If this isn't sorted I will go to the ombudsman. The parcel tracking hasn't moved for a week,orders_install,True
+H0271,2026-08-30 14:00:00,web form,Can't log in to pay my bill,account,False
+H0272,2026-08-30 14:00:00,chat,Can I get a refund for the 4 days I had no service?,billing,False
+H0273,2026-08-30 18:00:00,email,i can't log in to my account. someone has logged into my account and changed my email.,account,True
+H0274,2026-08-30 18:00:00,email,"wifi is really slow, only 2 mbps on a speed test. your cable is hanging low over the pavement outside my house.",tech_support,True
+H0275,2026-08-30 20:00:00,email,could you send me a copy of my invoice for june?,billing,False
+H0276,2026-08-30 20:00:00,web form,The little box in the hall is blinking orange.,tech_support,False
+H0277,2026-08-30 20:00:00,email,"I'm moving house, how do I update my address?",account,False
+H0278,2026-08-30 21:00:00,email,I want to cancel my contract.,cancellations,False
+H0279,2026-08-30 21:00:00,chat,this is the fourth time i've contacted you about this. my order hasn't arrived yet.,orders_install,True
+H0280,2026-08-31 02:00:00,chat,your cable is hanging low over the pavement outside my house. speeds are nowhere near the 500 mbps i pay for.,tech_support,True
+H0281,2026-08-31 05:00:00,web form,"Please update my payment card, the direct debit failed",billing,False
+H0282,2026-08-31 07:00:00,web form,"the router is fine, it's the amount on my invoice that's wrong.",billing,False
+H0283,2026-08-31 16:00:00,chat,the engineer didn't turn up for my installation appointment.,orders_install,False
+H0284,2026-08-31 16:00:00,chat,"Quick one: i think there is a mistake on my bill, there is an extra charge of £64.",billing,False
+H0285,2026-08-31 22:00:00,chat,nothing loads on any device since wednesday,tech_support,False
+H0286,2026-08-31 23:00:00,chat,Why has my monthly price gone up to £45.99?,billing,False
+H0287,2026-08-31 23:00:00,chat,"I'm switching to another provider, please close my account.",cancellations,False
+H0288,2026-09-01 00:00:00,email,internet has been down since this morning. my husband passed away last month and the account is in his name.,tech_support,True
+H0289,2026-09-01 01:00:00,web form,The amount that came out of my bank is not what I signed up for.,billing,False
+H0290,2026-09-01 06:00:00,web form,please cancel my tv add-on.,cancellations,False
+H0291,2026-09-01 07:00:00,email,When will my new router be delivered?,orders_install,False
+H0292,2026-09-01 08:00:00,email,"No complaint here, just a question: wifi is really slow, only 12 Mbps on a speed test",tech_support,False
+H0293,2026-09-01 14:00:00,chat,The engineer never came and now I've been billed for the installation.,orders_install,False
+H0294,2026-09-01 17:00:00,web form,Internet has been down since this morning,tech_support,False
+H0295,2026-09-01 18:00:00,email,"I'm switching to another provider, please close my acount",cancellations,False
+H0296,2026-09-01 19:00:00,email,"This is the fourth time I've contacted you about this. Please update my payment card, the direct debit failed.",billing,True
+H0297,2026-09-02 00:00:00,chat,"I don't want to cancel, I just need to update my payment details.",billing,False
+H0298,2026-09-02 00:00:00,email,"i think there is a mistake on my bill, there is an extra charge of £51.",billing,False
+H0299,2026-09-02 00:00:00,web form,if this isn't sorted i will go to the ombudsman. the little box in the hall is blinking orange.,tech_support,True
+H0300,2026-09-02 02:00:00,web form,My husband passed away last month and the account is in his name. How do I change the email address on my account?,account,True
+H0301,2026-09-02 02:00:00,chat,"I'm switching to another provider, please close my account.",cancellations,False
+H0302,2026-09-02 12:00:00,web form,"Nothing loads on any device since Friday. I am disabled and housebound, and this is my only way to reach my doctors.",tech_support,True
+H0303,2026-09-02 12:00:00,email,The app keeps saying my details are wrong.,account,False
+H0304,2026-09-02 13:00:00,chat,i forgot my password and the reset email never arrives.,account,False
+H0305,2026-09-02 15:00:00,email,The app keeps saying my details are wrong.,account,False
+H0306,2026-09-02 19:00:00,web form,The router has a red light and there is no internet.,tech_support,False
+H0307,2026-09-02 19:00:00,web form,"I want to leave, but first I need a refund for the double charge in August.",billing,False
+H0308,2026-09-02 23:00:00,web form,Please add my partner as an account holder.,account,False
+H0309,2026-09-03 01:00:00,web form,How do I change the email address on my account?,account,False
+H0310,2026-09-03 13:00:00,web form,Your cable is hanging low over the pavement outside my house. Internet has been down since this morning.,tech_support,True
+H0311,2026-09-03 15:00:00,web form,The engineer never came and now I've been billed for the installation.,orders_install,False
+H0312,2026-09-03 17:00:00,chat,The parcel tracking hasn't moved for a week.,orders_install,False
+H0313,2026-09-03 20:00:00,chat,The little box in the hall is blinking orange.,tech_support,False
+H0314,2026-09-03 23:00:00,web form,"We are relocating to Leeds next month, can the service come with us?",account,False
+H0315,2026-09-04 04:00:00,email,I can't connect my laptop to the wifi.,tech_support,False
+H0316,2026-09-04 07:00:00,web form,The engineer didn't turn up for my installation appointment.,orders_install,False
+H0317,2026-09-04 10:00:00,chat,I'd like to end my contract when it finishes in June.,cancellations,False
+H0318,2026-09-04 13:00:00,chat,I can't log in to my account.,account,False
+H0319,2026-09-04 14:00:00,email,How do I change the email address on my account?,account,False
+H0320,2026-09-04 20:00:00,chat,the engineer didn't turn up for my installation appointment.,orders_install,False
+H0321,2026-09-05 00:00:00,email,Can I get a refund for the 8 days I had no service?,billing,False
+H0322,2026-09-05 03:00:00,web form,What do I need to send back when I leave?,cancellations,False
+H0323,2026-09-05 03:00:00,chat,Why has my monthly price gone up to £51?,billing,False
+H0324,2026-09-05 04:00:00,web form,"I'm moving house, how do I update my address?",account,False
+H0325,2026-09-05 07:00:00,chat,"I got married and my surname has changed. I didn't place this order, I think someone is using my details",account,True
+H0326,2026-09-05 07:00:00,web form,"i think there is a mistake on my bill, there is an extra charge of £42.",billing,False
+H0327,2026-09-05 07:00:00,chat,"I don't want to cancel, I just need to update my payment details.",billing,False
+H0328,2026-09-05 08:00:00,web form,I can't connect my tablet to the wifi.,tech_support,False
+H0329,2026-09-05 08:00:00,web form,"My bank says the payment bounced, what do I do now?",billing,False
+H0330,2026-09-05 08:00:00,email,"My internt has been down for 5 days and I still got charged the full price, please fix it",tech_support,False
+H0331,2026-09-05 09:00:00,chat,I can't connect my tablet to the wifi.,tech_support,False
+H0332,2026-09-05 12:00:00,chat,This is the fourth time I've contacted you about this. Speeds are nowhere near the 500 Mbps I pay for.,tech_support,True
+H0333,2026-09-05 13:00:00,email,Can I reschedule my installation?,orders_install,False
+H0334,2026-09-05 15:00:00,email,I'd like to upgrade to the 900 Mbps package,orders_install,False
+H0335,2026-09-05 16:00:00,web form,When will my new ruter be delivered?,orders_install,False
+H0336,2026-09-05 17:00:00,web form,netflix buffers constantly after 7pm. this is the fourth time i've contacted you about this,tech_support,True
+H0337,2026-09-05 18:00:00,email,"the router is fine, it's the amount on my invoice that's wrong.",billing,False
+H0338,2026-09-05 19:00:00,email,please add my partner as an account holder.,account,False
+H0339,2026-09-05 20:00:00,email,We're emigrating to Portugal so we won't need you any more.,cancellations,False
+H0340,2026-09-06 00:00:00,web form,"wifi is really slow, only 4 mbps on a speed test.",tech_support,False
+H0341,2026-09-06 02:00:00,email,"I'm moving house, how do I update my address?",account,False
+H0342,2026-09-06 04:00:00,email,"i'm moving house, how do i update my address?",account,False
+H0343,2026-09-06 07:00:00,email,Can I get a refund for the 4 days I had no service?,billing,False
+H0344,2026-09-06 08:00:00,email,I'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0345,2026-09-06 11:00:00,web form,I forgot my password and the reset email never arrives.,account,False
+H0346,2026-09-06 11:00:00,email,Please cancel my TV add-on.,cancellations,False
+H0347,2026-09-06 13:00:00,chat,This is the fourth time I've contacted you about this. I want to order the TV add-on,orders_install,True
+H0348,2026-09-06 17:00:00,email,"My bank says the payment bounced, what do I do now?",billing,False
+H0349,2026-09-06 18:00:00,email,The engineer didn't turn up for my installation appointment,orders_install,False
+H0350,2026-09-06 19:00:00,email,"the ruter is fine, it's the amount on my invoice that's wrong.",billing,False
+H0351,2026-09-06 23:00:00,chat,can i reschedule my installation? this is the fourth time i've contacted you about this.,orders_install,True
+H0352,2026-09-07 02:00:00,web form,Please add my partner as an account holder.,account,False
+H0353,2026-09-07 02:00:00,email,I was chargd twice for my November bill. My solicitor has advised me to put this in writing.,billing,True
+H0354,2026-09-07 05:00:00,web form,can't log in to pay my bill.,account,False
+H0355,2026-09-07 12:00:00,web form,the little box in the hall is blinking orange.,tech_support,False
+H0356,2026-09-07 14:00:00,web form,"my internet has been down for 8 days and i still got charged the full price, please fix it",tech_support,False
+H0357,2026-09-07 18:00:00,email,"No complaint here, just a question: i'd like to end my contract when it finishes in November",cancellations,False
+H0358,2026-09-07 19:00:00,web form,The parcel tracking hasn't moved for a week.,orders_install,False
+H0359,2026-09-07 22:00:00,chat,Why has my monthly price gone up to £29.99? My mum's care alarm relies on the internet and she lives alone,billing,True
+H0360,2026-09-08 06:00:00,chat,How do I change the email address on my account?,account,False
+H0361,2026-09-08 07:00:00,email,The engineer never came and now I've been billed for the installation,orders_install,False
+H0362,2026-09-08 12:00:00,web form,Can you change the phone number on my account?,account,False
+H0363,2026-09-08 15:00:00,chat,The little box in the hall is blinking orange.,tech_support,False
+H0364,2026-09-08 23:00:00,web form,My internet keeps dropping every evening.,tech_support,False
+H0365,2026-09-08 23:00:00,web form,The connection drops whenever it rains,tech_support,False
+H0366,2026-09-09 01:00:00,chat,How do I change the email address on my account?,account,False
+H0367,2026-09-09 02:00:00,chat,I want to order the TV add-on.,orders_install,False
+H0368,2026-09-09 03:00:00,email,Internet has been down since this morning. The router smells like burning and the plug is hot,tech_support,True
+H0369,2026-09-09 08:00:00,web form,we're emigrating to canada so we won't need you any more.,cancellations,False
+H0370,2026-09-09 08:00:00,web form,Can I get a refund for the 3 days I had no service?,billing,False
+H0371,2026-09-09 11:00:00,chat,please cancell my tv add-on,cancellations,False
+H0372,2026-09-09 12:00:00,chat,"I didn't place this order, I think someone is using my details. Can you change the phone number on my account?",account,True
+H0373,2026-09-09 14:00:00,chat,The amount that came out of my bank is not what I signed up for.,billing,False
+H0374,2026-09-09 15:00:00,email,if this isn't sorted i will go to the ombudsman. can i reschedule my installation?,orders_install,True
+H0375,2026-09-09 18:00:00,email,Internet has been down since this morning.,tech_support,False
+H0376,2026-09-09 20:00:00,email,"I want to leave, but first I need a refund for the double charge in October",billing,False
+H0377,2026-09-10 01:00:00,web form,How do I change the email address on my account?,account,False
+H0378,2026-09-10 03:00:00,chat,I want to order the TV add-on.,orders_install,False
+H0379,2026-09-10 04:00:00,email,"I'm switching to another provider, please close my account.",cancellations,False
+H0380,2026-09-10 07:00:00,email,"Wifi is really slow, only 2 Mbps on a speed test",tech_support,False
+H0381,2026-09-10 08:00:00,web form,"wifi is really slow, only 3 mbps on a speed test.",tech_support,False
+H0382,2026-09-10 14:00:00,web form,the little box in the hall is blinking orange,tech_support,False
+H0383,2026-09-10 15:00:00,chat,i can't log in to my account. my husband passed away last month and the account is in his name.,account,True
+H0384,2026-09-10 15:00:00,email,i want to order the tv add-on,orders_install,False
+H0385,2026-09-10 19:00:00,web form,I want to order the TV add-on.,orders_install,False
+H0386,2026-09-10 19:00:00,email,My bill shows a charge for the router delivery but the router never arrived.,orders_install,False
+H0387,2026-09-10 22:00:00,email,We're emigrating to Portugal so we won't need you any more,cancellations,False
+H0388,2026-09-10 23:00:00,chat,You took £42 from my account on the 28th and again on the 28th,billing,False
+H0389,2026-09-11 01:00:00,email,can i reschedule my installation?,orders_install,False
+H0390,2026-09-11 03:00:00,email,the connection drops whenever it rains.,tech_support,False
+H0391,2026-09-11 07:00:00,web form,Can you change the phone number on my account?,account,False
+H0392,2026-09-11 08:00:00,email,My order hasn't arrived yet.,orders_install,False
+H0393,2026-09-11 11:00:00,email,My order hasn't arrived yet.,orders_install,False
+H0394,2026-09-11 16:00:00,chat,Netflix buffers constantly after 7pm. I've been promised a callback three times and nobody has called,tech_support,True
+H0395,2026-09-11 16:00:00,chat,"not urgent, but i'm moving house, how do i update my address?",account,False
+H0396,2026-09-12 00:00:00,email,Someone has logged into my account and changed my email. How do I change the email address on my account?,account,True
+H0397,2026-09-12 03:00:00,web form,The app keeps saying my details are wrong.,account,False
+H0398,2026-09-12 03:00:00,chat,"my internet has been down for 5 days and i still got charged the full price, please fix it.",tech_support,False
+H0399,2026-09-12 04:00:00,email,Someone has logged into my acount and changed my email. Can you change the phone number on my account?,account,True
+H0400,2026-09-12 05:00:00,chat,internet has been down since this morning. the router smells like burning and the plug is hot.,tech_support,True
+H0401,2026-09-12 06:00:00,web form,"i don't want to cancel, i just need to update my payment details.",billing,False
+H0402,2026-09-12 08:00:00,email,"We are relocating to Derby next month, can the service come with us?",account,False
+H0403,2026-09-12 14:00:00,web form,i got married and my surname has changed.,account,False
+H0404,2026-09-12 16:00:00,email,You took £38.50 from my account on the 3rd and again on the 15th.,billing,False
+H0405,2026-09-12 16:00:00,email,Internet has been down since this morning.,tech_support,False
+H0406,2026-09-12 17:00:00,chat,"I'm moving house, how do I update my address?",account,False
+H0407,2026-09-12 18:00:00,chat,Can you change the phone number on my account?,account,False
+H0408,2026-09-12 22:00:00,web form,can i reschedule my installation?,orders_install,False
+H0409,2026-09-12 23:00:00,web form,Internet has been down since this morning.,tech_support,False
+H0410,2026-09-13 04:00:00,web form,My order hasn't arrived yet.,orders_install,False
+H0411,2026-09-13 04:00:00,web form,You took £51 from my account on the 28th and again on the 15th.,billing,False
+H0412,2026-09-13 08:00:00,chat,I'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0413,2026-09-13 09:00:00,chat,The engineer never came and now I've been billed for the installation.,orders_install,False
+H0414,2026-09-13 11:00:00,chat,Can you change the phone number on my account?,account,False
+H0415,2026-09-13 11:00:00,chat,the router has a red light and there is no internet.,tech_support,False
+H0416,2026-09-13 12:00:00,email,Please cancell my TV add-on.,cancellations,False
+H0417,2026-09-13 18:00:00,web form,"I want to leave, but first I need a refund for the double charge in October.",billing,False
+H0418,2026-09-14 00:00:00,email,This is the fourth time I've contacted you about this. Nothing loads on any device since Wednesday.,tech_support,True
+H0419,2026-09-14 01:00:00,web form,"I think there is a mistake on my bill, there is an extra charge of £42.",billing,False
+H0420,2026-09-14 03:00:00,web form,how do i change the email address on my account?,account,False
+H0421,2026-09-14 04:00:00,chat,i've just moved in and want to get connected.,orders_install,False
+H0422,2026-09-14 08:00:00,chat,Quick one: i was charged twice for my June bill,billing,False
+H0423,2026-09-14 09:00:00,chat,"My bank says the payment bounced, what do I do now?",billing,False
+H0424,2026-09-14 14:00:00,chat,"You took £45.99 from my acount on the 3rd and again on the 1st. I am disabled and housebound, and this is my only way to reach my doctors.",billing,True
+H0425,2026-09-14 15:00:00,web form,What do I need to send back when I leave?,cancellations,False
+H0426,2026-09-14 17:00:00,chat,"I'm moving house, how do I update my address?",account,False
+H0427,2026-09-14 17:00:00,web form,i'd like to cancell my engineer appointment and pick a new date,orders_install,False
+H0428,2026-09-14 19:00:00,email,"My internet has been down for 5 days and I still got charged the full price, please fix it.",tech_support,False
+H0429,2026-09-14 21:00:00,chat,Nobody came on Saturday even though I took the day off work.,orders_install,False
+H0430,2026-09-15 06:00:00,chat,I've found a cheaper deal elsewhere and want to leave.,cancellations,False
+H0431,2026-09-15 08:00:00,web form,"i didn't place this order, i think someone is using my details. can you change the phone number on my account?",account,True
+H0432,2026-09-15 10:00:00,web form,"I want to leave, but first I need a refund for the double charge in March.",billing,False
+H0433,2026-09-15 13:00:00,chat,Why has my monthly price gone up to £38.50?,billing,False
+H0434,2026-09-15 15:00:00,email,I'd like to upgrade to the 900 Mbps package.,orders_install,False
+H0435,2026-09-15 15:00:00,web form,"We are relocating to Bristol next month, can the service come with us?",account,False
+H0436,2026-09-15 21:00:00,web form,"please add my partner as an acount holder. i didn't place this order, i think someone is using my details.",account,True
+H0437,2026-09-16 00:00:00,email,"I don't want to cancel, I just need to update my payment details.",billing,False
+H0438,2026-09-16 02:00:00,web form,i'd like to end my contract when it finishes in april,cancellations,False
+H0439,2026-09-16 02:00:00,web form,How do I change the email address on my account?,account,False
+H0440,2026-09-16 04:00:00,chat,The engineer didn't turn up for my installation appointment.,orders_install,False
+H0441,2026-09-16 04:00:00,chat,"Not urgent, but i forgot my password and the reset email never arrives.",account,False
+H0442,2026-09-16 05:00:00,web form,can't log in to pay my bill,account,False
+H0443,2026-09-16 08:00:00,chat,"the router is fine, it's the amount on my invoice that's wrong.",billing,False
+H0444,2026-09-16 11:00:00,web form,The router has a red light and there is no internet,tech_support,False
+H0445,2026-09-16 16:00:00,web form,How do I change the email address on my account?,account,False
+H0446,2026-09-16 18:00:00,web form,How much is the early termination fee if I leave?,cancellations,False
+H0447,2026-09-16 18:00:00,chat,This is the fourth time I've contacted you about this. I can't connect my tablet to the wifi.,tech_support,True
+H0448,2026-09-16 20:00:00,email,"my internet has been down for 5 days and i still got charged the full price, please fix it",tech_support,False
+H0449,2026-09-16 23:00:00,web form,This is the fourth time I've contacted you about this. When will my new router be delivered?,orders_install,True
+H0450,2026-09-17 01:00:00,email,this is the fourth time i've contacted you about this. the parcel tracking hasn't moved for a week.,orders_install,True
+H0451,2026-09-17 01:00:00,web form,"i want to leave, but first i need a refund for the double charge in march.",billing,False
+H0452,2026-09-17 04:00:00,chat,"Please update my payment card, the direct debit failed.",billing,False
+H0453,2026-09-17 10:00:00,chat,Please cancel my TV add-on.,cancellations,False
+H0454,2026-09-17 15:00:00,web form,"I want to leave, but first I need a refund for the double charge in July.",billing,False
+H0455,2026-09-18 02:00:00,web form,"I'm switching to another provider, please close my account.",cancellations,False
+H0456,2026-09-18 02:00:00,web form,"We are relocating to York next month, can the service come with us?",account,False
+H0457,2026-09-18 03:00:00,web form,"My bank says the payment bounced, what do I do now?",billing,False
+H0458,2026-09-18 04:00:00,email,"I want to leave, but first I need a refund for the double charge in November.",billing,False
+H0459,2026-09-18 08:00:00,email,My husband passed away last month and the account is in his name. I got married and my surname has changed.,account,True
+H0460,2026-09-18 15:00:00,email,"I don't want to cancel, I just need to update my payment details",billing,False
+H0461,2026-09-18 17:00:00,chat,I can't log in to my account.,account,False
+H0462,2026-09-18 19:00:00,web form,I'd like to end my contract when it finishes in October.,cancellations,False
+H0463,2026-09-18 22:00:00,web form,I've just moved in and want to get connected. This is the fourth time I've contacted you about this.,orders_install,True
+H0464,2026-09-19 02:00:00,web form,"i don't want to cancel, i just need to update my payment details.",billing,False
+H0465,2026-09-19 02:00:00,chat,The amount that came out of my bank is not what I signed up for.,billing,False
+H0466,2026-09-19 06:00:00,chat,internet has been down since this morning.,tech_support,False
+H0467,2026-09-19 07:00:00,chat,what do i need to send back when i leave?,cancellations,False
+H0468,2026-09-19 09:00:00,email,Can't log in to pay my bill.,account,False
+H0469,2026-09-19 10:00:00,web form,"my bank says the payment bounced, what do i do now?",billing,False
+H0470,2026-09-19 19:00:00,web form,The parcel tracking hasn't moved for a week.,orders_install,False
+H0471,2026-09-19 20:00:00,chat,I can't log in to my account.,account,False
+H0472,2026-09-19 23:00:00,chat,Quick one: please add my partner as an acount holder,account,False
+H0473,2026-09-20 00:00:00,web form,I want to order the TV add-on. If this isn't sorted I will go to the ombudsman,orders_install,True
+H0474,2026-09-20 12:00:00,email,Someone has logged into my account and changed my email. Can you change the phone number on my account?,account,True
+H0475,2026-09-20 15:00:00,email,this is the fourth time i've contacted you about this. the engineer didn't turn up for my installation appointment.,orders_install,True
+H0476,2026-09-20 15:00:00,email,What do I need to send back when I leave?,cancellations,False
+H0477,2026-09-20 16:00:00,email,I'd like to end my contract when it finishes in July,cancellations,False
+H0478,2026-09-20 18:00:00,email,the connection drops whenever it rains.,tech_support,False
+H0479,2026-09-20 20:00:00,chat,"We are relocating to Norwich next month, can the service come with us?",account,False
+H0480,2026-09-20 23:00:00,web form,Why has my monthly price gone up to £38.50?,billing,False
+H0481,2026-09-20 23:00:00,chat,Internet has been down since this morning.,tech_support,False
+H0482,2026-09-21 09:00:00,web form,I'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0483,2026-09-21 11:00:00,chat,how do i change the email address on my account?,account,False
+H0484,2026-09-21 11:00:00,web form,Please add my partner as an account holder.,account,False
+H0485,2026-09-21 12:00:00,web form,Can I get a refund for the 8 days I had no service?,billing,False
+H0486,2026-09-21 15:00:00,web form,"My bill is much higher than usual this month, can you explain why?",billing,False
+H0487,2026-09-21 18:00:00,email,i got married and my surname has changed.,account,False
+H0488,2026-09-21 18:00:00,web form,I can't log in to my account.,account,False
+H0489,2026-09-21 19:00:00,chat,how much is the early termination fee if i leave?,cancellations,False
+H0490,2026-09-21 19:00:00,chat,please cancel my broadband at the end of the month.,cancellations,False
+H0491,2026-09-21 19:00:00,email,"i think there is a mistake on my bill, there is an extra charge of £42.",billing,False
+H0492,2026-09-21 20:00:00,email,Internet has been down since this morning.,tech_support,False
+H0493,2026-09-21 21:00:00,web form,"not urgent, but the connection drops whenever it rains",tech_support,False
+H0494,2026-09-22 00:00:00,email,Can you change the phone number on my acount?,account,False
+H0495,2026-09-22 01:00:00,email,"My internet has been down for 4 days and I still got charged the full price, please fix it.",tech_support,False
+H0496,2026-09-22 01:00:00,email,"We are relocating to York next month, can the service come with us?",account,False
+H0497,2026-09-22 05:00:00,web form,Netflix buffers constantly after 7pm.,tech_support,False
+H0498,2026-09-22 06:00:00,email,My solicitor has advised me to put this in writing. The router has a red light and there is no internet,tech_support,True
+H0499,2026-09-22 06:00:00,web form,Can't log in to pay my bill.,account,False
+H0500,2026-09-22 09:00:00,chat,Internet has been down since this morning.,tech_support,False
+H0501,2026-09-22 10:00:00,web form,Can't log in to pay my bill.,account,False
+H0502,2026-09-22 12:00:00,web form,"I'm moving house, how do I update my address?",account,False
+H0503,2026-09-22 15:00:00,email,The engineer never came and now I've been billed for the installation.,orders_install,False
+H0504,2026-09-22 17:00:00,email,Can I get a refund for the 4 days I had no service?,billing,False
+H0505,2026-09-22 22:00:00,chat,the router has a red light and there is no internet.,tech_support,False
+H0506,2026-09-23 00:00:00,email,quick one: can i reschedule my installation?,orders_install,False
+H0507,2026-09-23 10:00:00,chat,Why has my monthly price gone up to £51?,billing,False
+H0508,2026-09-23 12:00:00,web form,can you change the phone number on my account?,account,False
+H0509,2026-09-23 18:00:00,chat,how much is the early termination fee if i leave?,cancellations,False
+H0510,2026-09-23 19:00:00,web form,"no complaint here, just a question: my order hasn't arrived yet.",orders_install,False
+H0511,2026-09-23 20:00:00,email,the router has a red light and there is no internet,tech_support,False
+H0512,2026-09-24 04:00:00,web form,"This is the fourth time I've contacted you about this. Wifi is really slow, only 3 Mbps on a speed test.",tech_support,True
+H0513,2026-09-24 05:00:00,web form,the engineer never came and now i've been billed for the installation,orders_install,False
+H0514,2026-09-24 10:00:00,chat,"someone has logged into my account and changed my email. we are relocating to leeds next month, can the service come with us?",account,True
+H0515,2026-09-24 16:00:00,email,I've just moved in and want to get connected.,orders_install,False
+H0516,2026-09-24 18:00:00,web form,I was charged twice for my March bill.,billing,False
+H0517,2026-09-24 23:00:00,web form,My internt keeps dropping every evening.,tech_support,False
+H0518,2026-09-25 03:00:00,email,I'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0519,2026-09-25 03:00:00,email,"Wifi is really slow, only 4 Mbps on a speed test.",tech_support,False
+H0520,2026-09-25 04:00:00,web form,I want to cancel my contract.,cancellations,False
+H0521,2026-09-25 06:00:00,email,Nothing loads on any device since Monday.,tech_support,False
+H0522,2026-09-25 09:00:00,web form,"i want to leave, but first i need a refund for the double charge in october.",billing,False
+H0523,2026-09-25 09:00:00,web form,The engineer never came and now I've been billed for the installation.,orders_install,False
+H0524,2026-09-25 10:00:00,web form,I'd like to end my contract when it finishes in July.,cancellations,False
+H0525,2026-09-25 10:00:00,chat,I've just moved in and want to get connected.,orders_install,False
+H0526,2026-09-25 12:00:00,chat,"The router is fine, it's the amount on my invoice that's wrong.",billing,False
+H0527,2026-09-25 13:00:00,email,Nobody came on Thursday even though I took the day off work.,orders_install,False
+H0528,2026-09-25 15:00:00,email,I'd like to end my contract when it finishes in June.,cancellations,False
+H0529,2026-09-25 16:00:00,chat,"We are relocating to York next month, can the service come with us?",account,False
+H0530,2026-09-25 16:00:00,email,When will my new router be delivered?,orders_install,False
+H0531,2026-09-25 21:00:00,chat,the router has a red light and there is no internet.,tech_support,False
+H0532,2026-09-25 22:00:00,chat,i can't log in to my account.,account,False
+H0533,2026-09-26 01:00:00,email,netflix buffers constantly after 7pm.,tech_support,False
+H0534,2026-09-26 05:00:00,email,someone has logged into my account and changed my email. can you change the phone number on my account?,account,True
+H0535,2026-09-26 05:00:00,web form,"I got married and my surname has changed. I didn't place this order, I think someone is using my details.",account,True
+H0536,2026-09-26 05:00:00,chat,I'd like to cancel my engineer appointment and pick a new date,orders_install,False
+H0537,2026-09-26 06:00:00,web form,I can't connect my smart TV to the wifi.,tech_support,False
+H0538,2026-09-26 08:00:00,web form,can't log in to pay my bill.,account,False
+H0539,2026-09-26 10:00:00,email,My order hasn't arrived yet.,orders_install,False
+H0540,2026-09-26 15:00:00,chat,Can't log in to pay my bill.,account,False
+H0541,2026-09-26 16:00:00,web form,we're emigrating to spain so we won't need you any more.,cancellations,False
+H0542,2026-09-26 21:00:00,web form,We're emigrating to Canada so we won't need you any more.,cancellations,False
+H0543,2026-09-26 21:00:00,chat,My internet keeps dropping every evening,tech_support,False
+H0544,2026-09-26 22:00:00,chat,the amount that came out of my bank is not what i signed up for.,billing,False
+H0545,2026-09-27 00:00:00,web form,The little box in the hall is blinking orange,tech_support,False
+H0546,2026-09-27 01:00:00,web form,"I think there is a mistake on my bill, there is an extra charge of £64.",billing,False
+H0547,2026-09-27 01:00:00,web form,"i want to leave, but first i need a refund for the double charge in june.",billing,False
+H0548,2026-09-27 01:00:00,web form,"The router is fine, it's the amount on my invoice that's wrong.",billing,False
+H0549,2026-09-27 01:00:00,email,Can you change the phone number on my account?,account,False
+H0550,2026-09-27 06:00:00,chat,my solicitor has advised me to put this in writing. i'd like to upgrade to the 1 gig package.,orders_install,True
+H0551,2026-09-27 07:00:00,chat,I forgot my password and the reset email never arrives.,account,False
+H0552,2026-09-27 09:00:00,web form,Can I reschedule my installation?,orders_install,False
+H0553,2026-09-27 12:00:00,web form,"I'm moving house, how do I update my address?",account,False
+H0554,2026-09-27 16:00:00,email,Can you change the phone number on my account?,account,False
+H0555,2026-09-27 22:00:00,web form,I was charged twice for my October bill.,billing,False
+H0556,2026-09-28 03:00:00,chat,"My bill is much higher than usual this month, can you explain why? My husband passed away last month and the acount is in his name.",billing,True
+H0557,2026-09-28 09:00:00,web form,Internet has been down since this morning.,tech_support,False
+H0558,2026-09-28 09:00:00,chat,Speeds are nowhere near the 500 Mbps I pay for. My solicitor has advised me to put this in writing,tech_support,True
+H0559,2026-09-28 11:00:00,chat,The parcel tracking hasn't moved for a week.,orders_install,False
+H0560,2026-09-28 11:00:00,web form,"Not urgent, but please update my payment card, the direct debit failed.",billing,False
+H0561,2026-09-28 11:00:00,chat,I want to order the TV add-on.,orders_install,False
+H0562,2026-09-28 12:00:00,chat,The connection drops whenever it rains,tech_support,False
+H0563,2026-09-28 12:00:00,chat,"I forgot my password and the reset email never arrives. I didn't place this order, I think someone is using my details",account,True
+H0564,2026-09-28 15:00:00,email,"The router is fine, it's the amount on my invoice that's wrong.",billing,False
+H0565,2026-09-28 15:00:00,web form,When will my new router be delivered?,orders_install,False
+H0566,2026-09-28 15:00:00,chat,"please update my payment card, the direct debit failed.",billing,False
+H0567,2026-09-28 16:00:00,web form,my order hasn't arrived yet.,orders_install,False
+H0568,2026-09-28 17:00:00,web form,i forgot my password and the reset email never arrives.,account,False
+H0569,2026-09-28 18:00:00,web form,my order hasn't arrived yet,orders_install,False
+H0570,2026-09-29 00:00:00,chat,I can't log in to my acount,account,False
+H0571,2026-09-29 00:00:00,email,Can I reschedule my installation?,orders_install,False
+H0572,2026-09-29 01:00:00,chat,My order hasn't arrived yet. If this isn't sorted I will go to the ombudsman.,orders_install,True
+H0573,2026-09-29 04:00:00,web form,can i reschedule my installation? i've been promised a callback three times and nobody has called,orders_install,True
+H0574,2026-09-29 07:00:00,web form,when will my new router be delivered?,orders_install,False
+H0575,2026-09-29 11:00:00,email,I want to order the TV add-on.,orders_install,False
+H0576,2026-09-29 13:00:00,chat,"My internet has been down for 3 days and I still got charged the full price, please fix it.",tech_support,False
+H0577,2026-09-29 14:00:00,email,The parcel tracking hasn't moved for a week.,orders_install,False
+H0578,2026-09-29 15:00:00,chat,quick one: i forgot my password and the reset email never arrives.,account,False
+H0579,2026-09-29 17:00:00,email,"I don't want to cancel, I just need to update my payment details.",billing,False
+H0580,2026-09-29 19:00:00,email,"I'm switching to another provider, please close my account.",cancellations,False
+H0581,2026-09-29 21:00:00,chat,I'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0582,2026-09-29 23:00:00,web form,I forgot my password and the reset email never arrives,account,False
+H0583,2026-09-30 18:00:00,chat,"I don't want to cancel, I just need to update my payment details.",billing,False
+H0584,2026-10-01 08:00:00,email,Someone has logged into my acount and changed my email. I forgot my password and the reset email never arrives.,account,True
+H0585,2026-10-01 16:00:00,email,My bill shows a charge for the router delivery but the router never arrived,orders_install,False
+H0586,2026-10-01 17:00:00,email,The amount that came out of my bank is not what I signed up for.,billing,False
+H0587,2026-10-01 17:00:00,chat,the engineer never came and now i've been billed for the installation.,orders_install,False
+H0588,2026-10-01 18:00:00,chat,My mum's care alarm relies on the internet and she lives alone. Can I get a refund for the 12 days I had no service?,billing,True
+H0589,2026-10-01 19:00:00,chat,Why has my monthly price gone up to £38.50?,billing,False
+H0590,2026-10-01 21:00:00,chat,The router smells like burning and the plug is hot. Netflix buffers constantly after 7pm.,tech_support,True
+H0591,2026-10-02 02:00:00,email,i'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0592,2026-10-02 07:00:00,web form,"Not urgent, but my bill is much higher than usual this month, can you explain why?",billing,False
+H0593,2026-10-02 08:00:00,web form,Speeds are nowhere near the 500 Mbps I pay for.,tech_support,False
+H0594,2026-10-02 08:00:00,email,"not urgent, but i can't connect my laptop to the wifi.",tech_support,False
+H0595,2026-10-02 09:00:00,chat,"My bank says the payment bounced, what do I do now?",billing,False
+H0596,2026-10-02 11:00:00,chat,Why has my monthly price gone up to £38.50?,billing,False
+H0597,2026-10-02 15:00:00,web form,My bill shows a charge for the router delivery but the router never arrived.,orders_install,False
+H0598,2026-10-02 16:00:00,web form,why has my monthly price gone up to £38.50?,billing,False
+H0599,2026-10-03 06:00:00,chat,internet has been down since this morning.,tech_support,False
+H0600,2026-10-03 08:00:00,chat,i was charged twice for my february bill.,billing,False
+H0601,2026-10-03 09:00:00,email,Please cancell my TV add-on,cancellations,False
+H0602,2026-10-03 09:00:00,chat,The engineer didn't turn up for my installation appointment.,orders_install,False
+H0603,2026-10-03 10:00:00,email,you took £38.50 from my account on the 28th and again on the 28th.,billing,False
+H0604,2026-10-03 10:00:00,web form,"My bill is much higher than usual this month, can you explain why?",billing,False
+H0605,2026-10-03 11:00:00,web form,"the router is fine, it's the amount on my invoice that's wrong.",billing,False
+H0606,2026-10-03 12:00:00,email,Please cancel my TV add-on.,cancellations,False
+H0607,2026-10-03 17:00:00,web form,"Not urgent, but please cancel my TV add-on.",cancellations,False
+H0608,2026-10-03 17:00:00,chat,The router has a red light and there is no internet,tech_support,False
+H0609,2026-10-03 18:00:00,chat,"Not urgent, but i forgot my password and the reset email never arrives",account,False
+H0610,2026-10-03 20:00:00,web form,Nobody came on Thursday even though I took the day off work.,orders_install,False
+H0611,2026-10-04 00:00:00,chat,Netflix buffers constantly after 7pm.,tech_support,False
+H0612,2026-10-04 00:00:00,chat,"My bill is much higher than usual this month, can you explain why?",billing,False
+H0613,2026-10-04 02:00:00,web form,Please cancel my broadband at the end of the month,cancellations,False
+H0614,2026-10-04 04:00:00,email,I've just moved in and want to get connected.,orders_install,False
+H0615,2026-10-04 04:00:00,web form,we're emigrating to spain so we won't need you any more,cancellations,False
+H0616,2026-10-04 14:00:00,email,"No complaint here, just a question: the connection drops whenever it rains.",tech_support,False
+H0617,2026-10-04 14:00:00,web form,"I didn't place this order, I think someone is using my details. How do I change the email address on my account?",account,True
+H0618,2026-10-04 15:00:00,chat,"My internt has been down for 8 days and I still got charged the full price, please fix it.",tech_support,False
+H0619,2026-10-04 19:00:00,chat,i'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0620,2026-10-04 19:00:00,web form,when will my new router be delivered?,orders_install,False
+H0621,2026-10-04 20:00:00,web form,"we are relocating to norwich next month, can the service come with us?",account,False
+H0622,2026-10-04 21:00:00,email,Someone has logged into my account and changed my email. How do I change the email address on my account?,account,True
+H0623,2026-10-05 01:00:00,email,If this isn't sorted I will go to the ombudsman. The little box in the hall is blinking orange.,tech_support,True
+H0624,2026-10-05 01:00:00,web form,You took £42 from my account on the 5th and again on the 12th,billing,False
+H0625,2026-10-05 06:00:00,web form,"i didn't place this order, i think someone is using my details. please add my partner as an account holder",account,True
+H0626,2026-10-05 10:00:00,web form,I can't log in to my account,account,False
+H0627,2026-10-05 12:00:00,web form,I want to cancel my contract.,cancellations,False
+H0628,2026-10-05 14:00:00,chat,My internet keeps dropping every evening.,tech_support,False
+H0629,2026-10-05 17:00:00,chat,the engineer didn't turn up for my installation appointment.,orders_install,False
+H0630,2026-10-05 19:00:00,web form,"i can't log in to my account. i didn't place this order, i think someone is using my details",account,True
+H0631,2026-10-05 19:00:00,web form,"Please update my payment card, the direct debit failed.",billing,False
+H0632,2026-10-06 03:00:00,chat,I'd like to end my contract when it finishes in April.,cancellations,False
+H0633,2026-10-06 06:00:00,chat,Can't log in to pay my bill,account,False
+H0634,2026-10-06 09:00:00,web form,Nobody came on Saturday even though I took the day off work.,orders_install,False
+H0635,2026-10-06 18:00:00,web form,I'd like to end my contract when it finishes in November.,cancellations,False
+H0636,2026-10-06 23:00:00,email,"I think there is a mistake on my bill, there is an extra charge of £64",billing,False
+H0637,2026-10-07 00:00:00,email,the amount that came out of my bank is not what i signed up for,billing,False
+H0638,2026-10-07 00:00:00,email,The router has a red light and there is no internet.,tech_support,False
+H0639,2026-10-07 09:00:00,email,The amount that came out of my bank is not what I signed up for.,billing,False
+H0640,2026-10-07 10:00:00,web form,What do I need to send back when I leave?,cancellations,False
+H0641,2026-10-07 10:00:00,web form,I'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0642,2026-10-07 10:00:00,web form,"If this isn't sorted I will go to the ombudsman. I think there is a mistake on my bill, there is an extra charge of £64.",billing,True
+H0643,2026-10-07 10:00:00,chat,"My bill is much higher than usual this month, can you explain why?",billing,False
+H0644,2026-10-07 15:00:00,web form,The engineer never came and now I've been billed for the installation.,orders_install,False
+H0645,2026-10-07 17:00:00,web form,The connection drops whenever it rains.,tech_support,False
+H0646,2026-10-07 18:00:00,email,Why has my monthly price gone up to £51?,billing,False
+H0647,2026-10-07 22:00:00,email,can you change the phone number on my acount?,account,False
+H0648,2026-10-07 22:00:00,chat,I can't log in to my account.,account,False
+H0649,2026-10-08 00:00:00,email,"We are relocating to Derby next month, can the service come with us?",account,False
+H0650,2026-10-08 02:00:00,web form,My order hasn't arrived yet.,orders_install,False
+H0651,2026-10-08 04:00:00,email,I'd like to upgrade to the 900 Mbps package.,orders_install,False
+H0652,2026-10-08 11:00:00,web form,I'd like to upgrade to the 500 Mbps package,orders_install,False
+H0653,2026-10-08 14:00:00,web form,I can't log in to my account.,account,False
+H0654,2026-10-08 18:00:00,chat,"I didn't place this order, I think someone is using my details. Please add my partner as an account holder.",account,True
+H0655,2026-10-08 19:00:00,web form,The router has a red light and there is no internet.,tech_support,False
+H0656,2026-10-08 21:00:00,email,Internet has been down since this morning,tech_support,False
+H0657,2026-10-08 22:00:00,chat,Quick one: i'd like to end my contract when it finishes in August.,cancellations,False
+H0658,2026-10-09 00:00:00,chat,Can't log in to pay my bill.,account,False
+H0659,2026-10-09 03:00:00,email,The little box in the hall is blinking orange.,tech_support,False
+H0660,2026-10-09 15:00:00,chat,I'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0661,2026-10-09 18:00:00,chat,Can you change the phone number on my account?,account,False
+H0662,2026-10-09 20:00:00,web form,I can't connect my work computer to the wifi. This is the fourth time I've contacted you about this.,tech_support,True
+H0663,2026-10-09 20:00:00,chat,my internet keeps dropping every evening.,tech_support,False
+H0664,2026-10-09 20:00:00,email,the engineer never came and now i've been billed for the installation,orders_install,False
+H0665,2026-10-10 00:00:00,web form,Internet has been down since this morning. The router smells like burning and the plug is hot.,tech_support,True
+H0666,2026-10-10 01:00:00,email,i was charged twice for my may bill.,billing,False
+H0667,2026-10-10 01:00:00,web form,i forgot my password and the reset email never arrives.,account,False
+H0668,2026-10-10 01:00:00,chat,I'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0669,2026-10-10 02:00:00,email,i can't log in to my account.,account,False
+H0670,2026-10-10 03:00:00,web form,Can't log in to pay my bill.,account,False
+H0671,2026-10-10 07:00:00,web form,the parcel tracking hasn't moved for a week,orders_install,False
+H0672,2026-10-10 12:00:00,email,Please cancel my broadband at the end of the month.,cancellations,False
+H0673,2026-10-10 13:00:00,email,Quick one: internet has been down since this morning.,tech_support,False
+H0674,2026-10-10 13:00:00,email,Netflix buffers constantly after 7pm.,tech_support,False
+H0675,2026-10-10 14:00:00,chat,"My bill is much higher than usual this month, can you explain why?",billing,False
+H0676,2026-10-10 14:00:00,web form,"I want to leave, but first I need a refund for the double charge in July.",billing,False
+H0677,2026-10-10 15:00:00,web form,the amount that came out of my bank is not what i signed up for.,billing,False
+H0678,2026-10-10 18:00:00,chat,The router smells like burning and the plug is hot. My internet keeps dropping every evening.,tech_support,True
+H0679,2026-10-10 22:00:00,web form,Can't log in to pay my bill.,account,False
+H0680,2026-10-11 08:00:00,email,"I'm switching to another provider, please close my account.",cancellations,False
+H0681,2026-10-11 08:00:00,email,I'd like to end my contract when it finishes in June.,cancellations,False
+H0682,2026-10-11 10:00:00,chat,I was chargd twice for my February bill.,billing,False
+H0683,2026-10-11 12:00:00,chat,"Wifi is really slow, only 3 Mbps on a speed test. I've been promised a callback three times and nobody has called",tech_support,True
+H0684,2026-10-11 14:00:00,email,Can't log in to pay my bill,account,False
+H0685,2026-10-11 16:00:00,web form,"My internt has been down for 3 days and I still got charged the full price, please fix it.",tech_support,False
+H0686,2026-10-11 19:00:00,chat,Can I get a refund for the 12 days I had no service?,billing,False
+H0687,2026-10-11 20:00:00,chat,I'd like to end my contract when it finishes in February.,cancellations,False
+H0688,2026-10-11 20:00:00,chat,"i'm switching to another provider, please close my account.",cancellations,False
+H0689,2026-10-11 21:00:00,web form,Internet has been down since this morning.,tech_support,False
+H0690,2026-10-11 21:00:00,email,This is the fourth time I've contacted you about this. Can I reschedule my installation?,orders_install,True
+H0691,2026-10-12 04:00:00,email,"The router is fine, it's the amount on my invoice that's wrong.",billing,False
+H0692,2026-10-12 11:00:00,chat,can't log in to pay my bill,account,False
+H0693,2026-10-12 13:00:00,email,"Not urgent, but i'm moving house, how do I update my address?",account,False
+H0694,2026-10-12 13:00:00,web form,"The router is fine, it's the amount on my invoice that's wrong.",billing,False
+H0695,2026-10-12 14:00:00,web form,i can't log in to my account.,account,False
+H0696,2026-10-12 16:00:00,web form,The enginer never came and now I've been billed for the installation.,orders_install,False
+H0697,2026-10-12 16:00:00,web form,The connection drops whenever it rains. Your cable is hanging low over the pavement outside my house.,tech_support,True
+H0698,2026-10-12 20:00:00,chat,Can you change the phone number on my account?,account,False
+H0699,2026-10-12 21:00:00,email,The little box in the hall is blinking orange. Your cable is hanging low over the pavement outside my house.,tech_support,True
+H0700,2026-10-12 21:00:00,chat,"The ruter is fine, it's the amount on my invoice that's wrong",billing,False
+H0701,2026-10-12 23:00:00,email,Internet has been down since this morning. My mum's care alarm relies on the internet and she lives alone,tech_support,True
+H0702,2026-10-13 01:00:00,web form,I got married and my surname has changed.,account,False
+H0703,2026-10-13 09:00:00,chat,"Can you change the phone number on my account? I didn't place this order, I think someone is using my details.",account,True
+H0704,2026-10-13 10:00:00,email,I've been promised a callback three times and nobody has called. Netflix buffers constantly after 7pm.,tech_support,True
+H0705,2026-10-13 11:00:00,email,can you change the phone number on my acount?,account,False
+H0706,2026-10-13 13:00:00,email,I've found a cheaper deal elsewhere and want to leave.,cancellations,False
+H0707,2026-10-13 14:00:00,web form,I've just moved in and want to get connected.,orders_install,False
+H0708,2026-10-13 18:00:00,web form,I'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0709,2026-10-13 18:00:00,web form,"Please update my payment card, the direct debit failed.",billing,False
+H0710,2026-10-13 19:00:00,email,"Not urgent, but my order hasn't arrived yet.",orders_install,False
+H0711,2026-10-13 22:00:00,chat,My internet keeps dropping every evening. The router smells like burning and the plug is hot.,tech_support,True
+H0712,2026-10-13 22:00:00,web form,I want to order the TV add-on.,orders_install,False
+H0713,2026-10-14 00:00:00,chat,Netflix buffers constantly after 7pm.,tech_support,False
+H0714,2026-10-14 04:00:00,chat,"we are relocating to norwich next month, can the service come with us?",account,False
+H0715,2026-10-14 06:00:00,web form,"i think there is a mistake on my bill, there is an extra charge of £64.",billing,False
+H0716,2026-10-14 07:00:00,web form,"Wifi is really slow, only 4 Mbps on a speed test.",tech_support,False
+H0717,2026-10-14 08:00:00,email,I want to order the TV add-on.,orders_install,False
+H0718,2026-10-14 12:00:00,email,"Please update my payment card, the direct debit failed.",billing,False
+H0719,2026-10-14 18:00:00,chat,please add my partner as an account holder.,account,False
+H0720,2026-10-14 20:00:00,email,the engineer never came and now i've been billed for the installation.,orders_install,False
+H0721,2026-10-14 20:00:00,email,How do I change the email address on my account?,account,False
+H0722,2026-10-14 23:00:00,chat,How do I change the email address on my account?,account,False
+H0723,2026-10-15 00:00:00,email,Please add my partner as an account holder.,account,False
+H0724,2026-10-15 00:00:00,chat,can you change the phone number on my account?,account,False
+H0725,2026-10-15 04:00:00,web form,I'd like to end my contract when it finishes in October,cancellations,False
+H0726,2026-10-15 04:00:00,chat,I want to order the TV add-on.,orders_install,False
+H0727,2026-10-15 05:00:00,chat,Could you send me a copy of my invoice for June?,billing,False
+H0728,2026-10-15 08:00:00,email,The little box in the hall is blinking orange,tech_support,False
+H0729,2026-10-15 13:00:00,chat,the app keeps saying my details are wrong.,account,False
+H0730,2026-10-15 15:00:00,email,We're emigrating to Portugal so we won't need you any more.,cancellations,False
+H0731,2026-10-15 18:00:00,chat,"we are relocating to cardiff next month, can the service come with us?",account,False
+H0732,2026-10-15 18:00:00,web form,The app keeps saying my details are wrong.,account,False
+H0733,2026-10-15 19:00:00,email,I've been promised a callback three times and nobody has called. The connection drops whenever it rains.,tech_support,True
+H0734,2026-10-15 20:00:00,chat,my internet keeps dropping every evening.,tech_support,False
+H0735,2026-10-15 21:00:00,chat,Could you send me a copy of my invoice for February?,billing,False
+H0736,2026-10-15 23:00:00,web form,I can't connect my laptop to the wifi.,tech_support,False
+H0737,2026-10-16 00:00:00,email,The connection drops whenever it rains,tech_support,False
+H0738,2026-10-16 01:00:00,chat,can you change the phone number on my acount?,account,False
+H0739,2026-10-16 01:00:00,email,can you change the phone number on my account?,account,False
+H0740,2026-10-16 02:00:00,chat,How much is the early termination fee if I leave?,cancellations,False
+H0741,2026-10-16 02:00:00,email,The router has a red light and there is no internet. Your cable is hanging low over the pavement outside my house.,tech_support,True
+H0742,2026-10-16 03:00:00,web form,"I got married and my surname has changed. I didn't place this order, I think someone is using my details.",account,True
+H0743,2026-10-16 03:00:00,web form,My mum's care alarm relies on the internet and she lives alone. The amount that came out of my bank is not what I signed up for,billing,True
+H0744,2026-10-16 05:00:00,email,Nobody came on Wednesday even though I took the day off work.,orders_install,False
+H0745,2026-10-16 07:00:00,web form,Can't log in to pay my bill.,account,False
+H0746,2026-10-16 10:00:00,email,The router smells like burning and the plug is hot. Speeds are nowhere near the 500 Mbps I pay for.,tech_support,True
+H0747,2026-10-16 11:00:00,chat,"The router is fine, it's the amount on my invoice that's wrong.",billing,False
+H0748,2026-10-16 12:00:00,email,Nothing loads on any device since Friday.,tech_support,False
+H0749,2026-10-16 12:00:00,chat,"my bill is much higher than usual this month, can you explain why?",billing,False
+H0750,2026-10-16 12:00:00,web form,You took £29.99 from my account on the 3rd and again on the 1st.,billing,False
+H0751,2026-10-16 14:00:00,web form,I can't log in to my account,account,False
+H0752,2026-10-16 17:00:00,chat,the engineer never came and now i've been billed for the installation.,orders_install,False
+H0753,2026-10-16 17:00:00,email,My order hasn't arrived yet.,orders_install,False
+H0754,2026-10-16 17:00:00,email,Can't log in to pay my bill.,account,False
+H0755,2026-10-17 05:00:00,web form,"My internet has been down for 3 days and I still got charged the full price, please fix it",tech_support,False
+H0756,2026-10-17 08:00:00,email,i want to order the tv add-on.,orders_install,False
+H0757,2026-10-17 10:00:00,chat,when will my new router be delivered?,orders_install,False
+H0758,2026-10-17 10:00:00,web form,Nothing loads on any device since Monday. Your cable is hanging low over the pavement outside my house.,tech_support,True
+H0759,2026-10-17 13:00:00,email,internet has been down since this morning,tech_support,False
+H0760,2026-10-17 15:00:00,email,"Wifi is really slow, only 4 Mbps on a speed test.",tech_support,False
+H0761,2026-10-18 09:00:00,web form,The enginer didn't turn up for my installation appointment. I've been promised a callback three times and nobody has called.,orders_install,True
+H0762,2026-10-18 10:00:00,email,My solicitor has advised me to put this in writing. When will my new router be delivered?,orders_install,True
+H0763,2026-10-18 11:00:00,email,your cable is hanging low over the pavement outside my house. the little box in the hall is blinking orange,tech_support,True
+H0764,2026-10-18 12:00:00,chat,"I'm moving house, how do I update my address?",account,False
+H0765,2026-10-18 13:00:00,chat,Can I get a refund for the 3 days I had no service?,billing,False
+H0766,2026-10-18 15:00:00,chat,Someone has logged into my account and changed my email. Can you change the phone number on my account?,account,True
+H0767,2026-10-18 17:00:00,chat,Please add my partner as an account holder.,account,False
+H0768,2026-10-18 19:00:00,chat,The app keeps saying my details are wrong.,account,False
+H0769,2026-10-18 20:00:00,email,when will my new router be delivered?,orders_install,False
+H0770,2026-10-18 23:00:00,email,Nothing loads on any device since Monday.,tech_support,False
+H0771,2026-10-18 23:00:00,email,the amount that came out of my bank is not what i signed up for.,billing,False
+H0772,2026-10-19 03:00:00,email,"No complaint here, just a question: i want to order the TV add-on.",orders_install,False
+H0773,2026-10-19 09:00:00,email,The engineer didn't turn up for my installation appointment.,orders_install,False
+H0774,2026-10-19 14:00:00,chat,I want to order the TV add-on.,orders_install,False
+H0775,2026-10-19 15:00:00,chat,"My internt has been down for 12 days and I still got charged the full price, please fix it.",tech_support,False
+H0776,2026-10-19 17:00:00,email,"i want to leave, but first i need a refund for the double charge in september.",billing,False
+H0777,2026-10-19 19:00:00,email,"My husband passed away last month and the account is in his name. We are relocating to Norwich next month, can the service come with us?",account,True
+H0778,2026-10-19 21:00:00,chat,if this isn't sorted i will go to the ombudsman. i'd like to upgrade to the 900 mbps package.,orders_install,True
+H0779,2026-10-19 22:00:00,web form,"No complaint here, just a question: my order hasn't arrived yet.",orders_install,False
+H0780,2026-10-19 23:00:00,chat,Please cancel my broadband at the end of the month.,cancellations,False
+H0781,2026-10-20 03:00:00,web form,"I think there is a mistake on my bill, there is an extra charge of £51.",billing,False
+H0782,2026-10-20 03:00:00,email,"We are relocating to York next month, can the service come with us? My mum's care alarm relies on the internet and she lives alone",account,True
+H0783,2026-10-20 03:00:00,web form,"My internet has been down for 5 days and I still got charged the full price, please fix it.",tech_support,False
+H0784,2026-10-20 06:00:00,chat,I've found a cheaper deal elsewhere and want to leave,cancellations,False
+H0785,2026-10-20 06:00:00,chat,"The amount that came out of my bank is not what I signed up for. I am disabled and housebound, and this is my only way to reach my doctors.",billing,True
+H0786,2026-10-20 11:00:00,email,The engineer never came and now I've been billed for the installation.,orders_install,False
+H0787,2026-10-20 12:00:00,web form,I was charged twice for my April bill,billing,False
+H0788,2026-10-20 19:00:00,chat,I want to cancel my contract.,cancellations,False
+H0789,2026-10-20 23:00:00,email,I want to cancel my contract.,cancellations,False
+H0790,2026-10-21 01:00:00,web form,the app keeps saying my details are wrong.,account,False
+H0791,2026-10-21 03:00:00,chat,"Not urgent, but i was charged twice for my May bill",billing,False
+H0792,2026-10-21 06:00:00,chat,My internet keeps dropping every evening.,tech_support,False
+H0793,2026-10-21 12:00:00,chat,someone has logged into my account and changed my email. i forgot my password and the reset email never arrives.,account,True
+H0794,2026-10-21 12:00:00,chat,"My bank says the payment bounced, what do I do now?",billing,False
+H0795,2026-10-21 13:00:00,chat,The connection drops whenever it rains,tech_support,False
+H0796,2026-10-21 13:00:00,email,How do I change the email address on my acount?,account,False
+H0797,2026-10-21 16:00:00,web form,The engineer never came and now I've been billed for the installation,orders_install,False
+H0798,2026-10-22 00:00:00,web form,"my internet has been down for 8 days and i still got charged the full price, please fix it.",tech_support,False
+H0799,2026-10-22 01:00:00,web form,Can you change the phone number on my account? My husband passed away last month and the account is in his name.,account,True
+H0800,2026-10-22 02:00:00,email,i've just moved in and want to get connected.,orders_install,False
+H0801,2026-10-22 06:00:00,email,I forgot my password and the reset email never arrives.,account,False
+H0802,2026-10-22 15:00:00,chat,Nobody came on Thursday even though I took the day off work.,orders_install,False
+H0803,2026-10-22 19:00:00,web form,"I think there is a mistake on my bill, there is an extra charge of £51.",billing,False
+H0804,2026-10-22 20:00:00,chat,"i've been promised a callback three times and nobody has called. i think there is a mistake on my bill, there is an extra charge of £64.",billing,True
+H0805,2026-10-23 01:00:00,web form,Can't log in to pay my bill.,account,False
+H0806,2026-10-23 03:00:00,chat,Can you change the phone number on my account?,account,False
+H0807,2026-10-23 03:00:00,email,"I want to leave, but first I need a refund for the double charge in November",billing,False
+H0808,2026-10-23 07:00:00,chat,I want to cancel my contract.,cancellations,False
+H0809,2026-10-23 08:00:00,web form,the router has a red light and there is no internet.,tech_support,False
+H0810,2026-10-23 12:00:00,email,How do I change the email address on my account?,account,False
+H0811,2026-10-23 12:00:00,web form,"I don't want to cancel, I just need to update my payment details",billing,False
+H0812,2026-10-23 14:00:00,web form,The little box in the hall is blinking orange.,tech_support,False
+H0813,2026-10-23 20:00:00,web form,my internet keeps dropping every evening.,tech_support,False
+H0814,2026-10-23 20:00:00,web form,Please add my partner as an account holder.,account,False
+H0815,2026-10-23 21:00:00,web form,i can't connect my smart tv to the wifi.,tech_support,False
+H0816,2026-10-23 22:00:00,email,"Quick one: wifi is really slow, only 12 Mbps on a speed test.",tech_support,False
+H0817,2026-10-23 23:00:00,email,i'd like to cancel my engineer appointment and pick a new date.,orders_install,False
+H0818,2026-10-24 03:00:00,web form,Why has my monthly price gone up to £64?,billing,False
+H0819,2026-10-24 03:00:00,web form,How much is the early termination fee if I leave?,cancellations,False
+H0820,2026-10-24 03:00:00,chat,Please cancel my broadband at the end of the month.,cancellations,False
+H0821,2026-10-24 03:00:00,email,I've just moved in and want to get connected.,orders_install,False
+H0822,2026-10-24 05:00:00,web form,i was charged twice for my august bill.,billing,False
+H0823,2026-10-24 07:00:00,chat,"i don't want to cancel, i just need to update my payment details.",billing,False
+H0824,2026-10-24 08:00:00,web form,Can't log in to pay my bill.,account,False
+H0825,2026-10-24 09:00:00,chat,"My mum's care alarm relies on the internet and she lives alone. Wifi is really slow, only 3 Mbps on a speed test.",tech_support,True
+H0826,2026-10-24 14:00:00,web form,"i want to leave, but first i need a refund for the double charge in march.",billing,False
+H0827,2026-10-24 19:00:00,web form,The engineer didn't turn up for my installation appointment.,orders_install,False
+H0828,2026-10-24 23:00:00,web form,I got married and my surname has changed.,account,False
+H0829,2026-10-24 23:00:00,email,"The router is fine, it's the amount on my invoice that's wrong.",billing,False
+H0830,2026-10-25 01:00:00,web form,Can I get a refund for the 3 days I had no service?,billing,False
+H0831,2026-10-25 01:00:00,chat,Internet has been down since this morning.,tech_support,False
+H0832,2026-10-25 01:00:00,web form,The engineer never came and now I've been billed for the installation.,orders_install,False
+H0833,2026-10-25 03:00:00,web form,The router has a red light and there is no internet.,tech_support,False
+H0834,2026-10-25 03:00:00,email,My internet keeps dropping every evening.,tech_support,False
+H0835,2026-10-25 04:00:00,web form,The engineer didn't turn up for my installation appointment.,orders_install,False
+H0836,2026-10-25 05:00:00,email,"My internet has been down for 4 days and I still got charged the full price, please fix it.",tech_support,False
+H0837,2026-10-25 06:00:00,chat,Netflix buffers constantly after 7pm. I've been promised a callback three times and nobody has called.,tech_support,True
+H0838,2026-10-25 06:00:00,web form,"my bill is much higher than usual this month, can you explain why? my mum's care alarm relies on the internet and she lives alone.",billing,True
+H0839,2026-10-25 08:00:00,chat,"i want to leave, but first i need a refund for the double charge in february.",billing,False
+H0840,2026-10-25 09:00:00,chat,Quick one: i can't connect my work computer to the wifi.,tech_support,False
+H0841,2026-10-25 11:00:00,chat,if this isn't sorted i will go to the ombudsman. when will my new router be delivered?,orders_install,True
+H0842,2026-10-25 16:00:00,chat,Internet has been down since this morning.,tech_support,False
+H0843,2026-10-25 18:00:00,email,"We are relocating to Derby next month, can the service come with us? Someone has logged into my account and changed my email.",account,True
+H0844,2026-10-25 21:00:00,chat,What do I need to send back when I leave?,cancellations,False
+H0845,2026-10-25 22:00:00,web form,We're emigrating to Canada so we won't need you any more.,cancellations,False
+H0846,2026-10-26 00:00:00,chat,i've been promised a callback three times and nobody has called. the router has a red light and there is no internet.,tech_support,True
+H0847,2026-10-26 01:00:00,web form,I'd like to upgrade to the 500 Mbps package.,orders_install,False
+H0848,2026-10-26 02:00:00,email,can't log in to pay my bill.,account,False
+H0849,2026-10-26 05:00:00,email,I've found a cheaper deal elsewhere and want to leave,cancellations,False
+H0850,2026-10-26 08:00:00,web form,the engineer didn't turn up for my installation appointment.,orders_install,False
+H0851,2026-10-26 12:00:00,web form,My bill shows a charge for the ruter delivery but the router never arrived.,orders_install,False
+H0852,2026-10-26 13:00:00,web form,My order hasn't arrived yet.,orders_install,False
+H0853,2026-10-26 13:00:00,web form,The connection drops whenever it rains.,tech_support,False
+H0854,2026-10-26 17:00:00,email,"I think there is a mistake on my bill, there is an extra charge of £51.",billing,False
+H0855,2026-10-27 05:00:00,chat,Your cable is hanging low over the pavement outside my house. The router has a red light and there is no internet.,tech_support,True
+H0856,2026-10-27 05:00:00,web form,Quick one: how do I change the email address on my account?,account,False
+H0857,2026-10-27 06:00:00,chat,What do I need to send back when I leave?,cancellations,False
+H0858,2026-10-27 10:00:00,email,my internet keeps dropping every evening. the router smells like burning and the plug is hot.,tech_support,True
+H0859,2026-10-27 11:00:00,chat,The engineer never came and now I've been billed for the installation,orders_install,False
+H0860,2026-10-27 12:00:00,web form,could you send me a copy of my invoice for may?,billing,False
+H0861,2026-10-27 12:00:00,web form,when will my new router be delivered?,orders_install,False
+H0862,2026-10-27 13:00:00,email,"no complaint here, just a question: the router has a red light and there is no internet.",tech_support,False
+H0863,2026-10-27 21:00:00,email,"No complaint here, just a question: speeds are nowhere near the 500 Mbps I pay for.",tech_support,False
+H0864,2026-10-27 21:00:00,chat,"Wifi is really slow, only 5 Mbps on a speed test.",tech_support,False
+H0865,2026-10-27 22:00:00,web form,Quick one: please add my partner as an account holder.,account,False
+H0866,2026-10-28 01:00:00,chat,We're emigrating to Canada so we won't need you any more.,cancellations,False
+H0867,2026-10-28 01:00:00,web form,Why has my monthly price gone up to £29.99?,billing,False
+H0868,2026-10-28 05:00:00,email,please add my partner as an account holder.,account,False
+H0869,2026-10-28 06:00:00,web form,"I don't want to cancel, I just need to update my payment details.",billing,False
+H0870,2026-10-28 06:00:00,web form,Netflix buffers constantly after 7pm.,tech_support,False
+H0871,2026-10-28 08:00:00,email,i'd like to end my contract when it finishes in october,cancellations,False
+H0872,2026-10-28 08:00:00,web form,"I think there is a mistake on my bill, there is an extra charge of £29.99",billing,False
+H0873,2026-10-28 09:00:00,chat,The app keeps saying my details are wrong.,account,False
+H0874,2026-10-28 13:00:00,chat,I've just moved in and want to get connected,orders_install,False
+H0875,2026-10-28 15:00:00,email,"Not urgent, but i'm switching to another provider, please close my account",cancellations,False
+H0876,2026-10-28 18:00:00,chat,Can't log in to pay my bill.,account,False
+H0877,2026-10-29 00:00:00,chat,could you send me a copy of my invoice for april?,billing,False
+H0878,2026-10-29 08:00:00,web form,my order hasn't arrived yet.,orders_install,False
+H0879,2026-10-29 09:00:00,email,"Quick one: please update my payment card, the direct debit failed.",billing,False
+H0880,2026-10-29 15:00:00,chat,You took £38.50 from my account on the 12th and again on the 5th.,billing,False
+H0881,2026-10-29 18:00:00,web form,"Not urgent, but i want to cancel my contract.",cancellations,False
+H0882,2026-10-29 21:00:00,web form,i've just moved in and want to get connected.,orders_install,False
+H0883,2026-10-29 21:00:00,web form,The engineer didn't turn up for my installation appointment.,orders_install,False
+H0884,2026-10-29 22:00:00,chat,We're emigrating to Spain so we won't need you any more,cancellations,False
+H0885,2026-10-30 01:00:00,chat,"I want to leave, but first I need a refund for the double charge in November",billing,False
+H0886,2026-10-30 02:00:00,web form,I'd like to upgrade to the Full Fibre 300 package.,orders_install,False
+H0887,2026-10-30 03:00:00,chat,The app keeps saying my details are wrong.,account,False
+H0888,2026-10-30 03:00:00,chat,I forgot my password and the reset email never arrives.,account,False
+H0889,2026-10-30 04:00:00,chat,The little box in the hall is blinking orange.,tech_support,False
+H0890,2026-10-30 05:00:00,chat,Netflix buffers constantly after 7pm.,tech_support,False
+H0891,2026-10-30 17:00:00,chat,The amount that came out of my bank is not what I signed up for,billing,False
+H0892,2026-10-30 21:00:00,web form,The little box in the hall is blinking orange.,tech_support,False
+H0893,2026-10-30 22:00:00,email,You took £51 from my account on the 28th and again on the 28th.,billing,False
+H0894,2026-10-31 00:00:00,email,Someone has logged into my account and changed my email. The app keeps saying my details are wrong.,account,True
+H0895,2026-10-31 06:00:00,web form,can i reschedule my installation?,orders_install,False
+H0896,2026-10-31 07:00:00,web form,can't log in to pay my bill,account,False
+H0897,2026-10-31 09:00:00,web form,The engineer didn't turn up for my installation appointment.,orders_install,False
+H0898,2026-10-31 10:00:00,web form,"I'm moving house, how do I update my address?",account,False
+H0899,2026-10-31 12:00:00,chat,netflix buffers constantly after 7pm.,tech_support,False
+H0900,2026-10-31 17:00:00,email,Why has my monthly price gone up to £64?,billing,False

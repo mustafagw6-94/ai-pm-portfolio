@@ -131,7 +131,7 @@ footer p{margin:0}
     <header><h3>Baseline vs AI, same test, same answer key</h3><div class="key"><span><i class="kb"></i>Simple baseline</span><span><i class="ka"></i>My AI product</span></div></header>
     <div class="rows" id="rows"></div>
     <div class="axis"><span></span><div><span>0%</span><span>50%</span><span>100%</span></div></div>
-    <p class="note">All three projects use synthetic data with planted answers, so every result can be checked. The 100% review score is an upper bound; each case study says what to expect on real data.</p>
+    <p class="note">Every project uses synthetic data with planted answers, so every result can be checked. The 100% review score is an upper bound; each case study says what to expect on real data.</p>
   </figure>
 </div></header>
 
@@ -162,7 +162,7 @@ footer p{margin:0}
 <section class="band" id="next" style="border-top:2px solid var(--line)"><div class="wrap">
   <div class="intro">
     <h2>Coming next</h2>
-    <p style="color:var(--soft)">Five more projects, built and judged the same way. Each will be added here when its results are in.</p>
+    <p style="color:var(--soft)">More projects, built and judged the same way. Each will be added here when its results are in.</p>
   </div>
   <div class="next" id="nlist"></div>
 </div></section>
@@ -185,7 +185,8 @@ const CHART = [
   {name:'StockPilot', metric:'Forecast accuracy (100% minus error)', b:34, a:84},
   {name:'Customer Review Analysis', metric:'Theme tagged correctly', b:60, a:100, flag:'*'},
   {name:'Smart FAQ Search', metric:'Right article shown first', b:48, a:70},
-  {name:'Smart FAQ Search', metric:'Right article in top 3', b:65, a:90}
+  {name:'Smart FAQ Search', metric:'Right article in top 3', b:65, a:90},
+  {name:'Support Ticket Routing', metric:'Right team first time', b:60, a:89}
 ];
 
 // Finished projects. To add one: copy an entry, change the text, move it out of NEXT.
@@ -231,11 +232,24 @@ const PROJECTS = [
     decision:'Ship semantic search showing the top 3 results, "Contact support" always visible, via a 4-week A/B test. Don’t ship the hybrid.',
     guard:['Go only at 80%+ top-3 accuracy on 500 real search-log questions','No single "instant answer" until right-first passes 85%','Weekly content-gap report turns misses into new articles','Estimated impact: about 1,800 fewer contacts a month, ~£87k a year'],
     lim:'Questions and articles were written together and cut-offs tuned on the same set, so numbers are optimistic. Expect the gap to shrink on real traffic.'
+  },
+  {
+    id:'routing', folder:'03-support-ticket-routing',
+    title:'Support ticket routing',
+    one:'Sends every support ticket to the right team first time, and spots the ones where a senior person must step in now.',
+    big:'89%', bigl:'right team first time, vs 60% for keyword rules',
+    tags:['Classification','Local embeddings (WordLlama)','scikit-learn','Human in the loop','Streamlit'],
+    problem:'A broadband provider gets about 12,000 tickets a month. Keyword rules send 1 in 5 to the wrong team ("I don’t want to cancel" goes to Cancellations), and quiet emergencies, like a vulnerable customer offline, sit in normal queues.',
+    built:'Two small classifiers learn from 900 tickets the team already sorted: one picks the team with a confidence score, one scores "needs a human now". Under 50% confidence the ticket goes to a person instead of a guess. Free, offline, under 1 ms a ticket.',
+    rows:[['Right team first time','60%','89%'],['Sent to the wrong team','20%','3%'],['Right team: wording never seen before','54%','79%'],['Escalations caught (of 47)','22','34'],['False alarms','13','2'],['Agent hours a month on sorting (est.)','261','52']],
+    trade:'The rules break exactly where customers talk normally: indirect, multi-issue and misleading tickets fall to about 25%. The AI is harder to explain for a single mistake, and on escalations each method misses different things: rules catch legal threats, AI catches vulnerable customers.',
+    decision:'Ship AI routing with a 50% confidence cut-off; unsure tickets go to a person. Escalate if the AI or the alarm words fire, reviewed hourly by a person.',
+    guard:['Go only at 80%+ right team and under 5% wrong team on 1,000 real tickets','2 weeks in shadow mode before the AI decides anything','AI can add tickets to the senior queue, never remove one','Target: wrong-team transfers down 75%, zero vulnerable customers found late'],
+    lim:'Past and new tickets share sentence templates, so 89% is a best case; plan around the 79% on new wording. Cut-offs were tuned on the same tickets.'
   }
 ];
 
 const NEXT = [
-  ['Support ticket routing','AI routing vs rules, and when to hand off to a human'],
   ['Conversation recap assistant','Summary accuracy, missing details and hallucinations'],
   ['Movie recommendations','Personalised vs popularity ranking'],
   ['Alt-text assistant','Generated image descriptions vs a simple baseline'],

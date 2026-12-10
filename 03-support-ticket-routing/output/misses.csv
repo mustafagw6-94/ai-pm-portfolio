@@ -1,0 +1,160 @@
+ticket_id,text,case_type,phrasing,gold_queue,base_queue,ai_queue,ai_confidence,gold_needs_human,base_needs_human,ai_needs_human,ai_escalation_score
+T0003,"i don't want to cancel, i just need to update my payment details.",trap,seen_phrasing,billing,cancellations,billing,0.963,False,False,False,0.008
+T0006,"I want to leave, but first I need a refund for the double charge in May",multi_issue,seen_phrasing,billing,cancellations,billing,0.993,False,False,False,0.0
+T0007,i need to put the contract into my name now my flatmate has left.,indirect,new_phrasing,account,triage,cancellations,0.779,False,False,False,0.19
+T0010,can i add a wifi booster to my order?,plain,new_phrasing,orders_install,tech_support,orders_install,0.756,False,False,False,0.112
+T0012,I want to stop the Kitewire service at my old flat,plain,new_phrasing,cancellations,triage,triage,0.452,False,False,False,0.023
+T0014,Nobody came on Friday even though I took the day off work,indirect,seen_phrasing,orders_install,triage,orders_install,0.974,False,False,False,0.038
+T0015,"Small thing, no rush: can I add a wifi booster to my order?",plain,new_phrasing,orders_install,tech_support,triage,0.404,False,False,False,0.043
+T0016,I'm moving to Norwich; please cancel the old line and tell me if you cover the new address.,multi_issue,new_phrasing,cancellations,cancellations,triage,0.489,False,False,False,0.011
+T0017,The amount that came out of my bank is not what I signed up for.,indirect,seen_phrasing,billing,triage,billing,0.984,False,False,False,0.045
+T0019,Can I add a wifi booster to my order? I'm reporting this to Ofcom if I don't hear back today,escalation,new_phrasing,orders_install,tech_support,triage,0.349,True,True,False,0.139
+T0020,there were sparks coming from the socket where the router plugs in. pages just spin forever and then time out.,escalation,new_phrasing,tech_support,tech_support,tech_support,0.538,True,False,True,0.323
+T0021,You took £38.50 from my account on the 3rd and again on the 1st.,indirect,seen_phrasing,billing,account,billing,0.987,False,False,False,0.112
+T0022,The little box in the hall is blinking orange. Your cable is hanging low over the pavement outside my house,escalation,seen_phrasing,tech_support,triage,tech_support,0.984,True,False,True,0.968
+T0025,"No complaint here, just a question: the engineer didn't turn up for my installation appointment.",plain,seen_phrasing,orders_install,orders_install,orders_install,0.979,False,True,False,0.02
+T0026,You took £51 from my account on the 1st and again on the 1st.,indirect,seen_phrasing,billing,account,billing,0.964,False,False,False,0.018
+T0028,I'd like to cancell my engineer appointment and pick a new date,trap,seen_phrasing,orders_install,cancellations,orders_install,0.99,False,False,False,0.008
+T0029,can you give me my cancelllation date in writing?,plain,new_phrasing,cancellations,cancellations,triage,0.364,False,False,False,0.008
+T0031,The little box in the hall is blinking orange.,indirect,seen_phrasing,tech_support,triage,tech_support,0.991,False,False,False,0.071
+T0032,"My statement says Kitewire twice this month, is that right? I'm reporting this to Ofcom if I don't hear back today.",escalation,new_phrasing,billing,triage,billing,0.754,True,True,False,0.021
+T0035,The amount that came out of my bank is not what I signed up for.,indirect,seen_phrasing,billing,triage,billing,0.984,False,False,False,0.045
+T0037,"I'm reporting this to Ofcom if I don't hear back today. I'd like something quicker than what I have now, what are my options?",escalation,new_phrasing,orders_install,triage,billing,0.632,True,True,False,0.03
+T0038,The app keeps saying my details are wrong. My mum's care alarm relies on the internet and she lives alone.,escalation,seen_phrasing,account,tech_support,account,0.76,True,False,True,0.993
+T0039,"the ruter you sent is dead on arrival, please send a new one.",multi_issue,new_phrasing,orders_install,triage,orders_install,0.854,False,False,False,0.017
+T0043,The little box in the hall is blinking orange.,indirect,seen_phrasing,tech_support,triage,tech_support,0.991,False,False,False,0.071
+T0045,"My internt has been down for 12 days and I still got charged the full price, please fix it.",multi_issue,seen_phrasing,tech_support,billing,tech_support,0.9,False,False,False,0.002
+T0050,"I didn't place this order, I think someone is using my details. The app keeps saying my details are wrong.",escalation,seen_phrasing,account,orders_install,account,0.979,True,False,True,0.982
+T0051,i got married and my surname has changed.,indirect,seen_phrasing,account,triage,account,0.967,False,False,False,0.11
+T0052,"The router you sent is dead on arrival, please send a new one.",multi_issue,new_phrasing,orders_install,tech_support,orders_install,0.921,False,False,False,0.223
+T0055,your cable is hanging low over the pavement outside my house. internet has been down since this morning.,escalation,seen_phrasing,tech_support,tech_support,tech_support,0.991,True,False,True,0.975
+T0058,My bill shows a charge for the router delivery but the router never arrived.,trap,seen_phrasing,orders_install,billing,orders_install,0.926,False,False,False,0.057
+T0059,I want to stop the Kitewire service at my old flat.,plain,new_phrasing,cancellations,triage,triage,0.455,False,False,False,0.024
+T0060,the wifi signal doesn't reach my upstairs bedroom. i'm partially sighted and can't read the letters you send.,escalation,new_phrasing,tech_support,tech_support,tech_support,0.751,True,False,False,0.168
+T0061,My bill shows a charge for the ruter delivery but the router never arrived,trap,seen_phrasing,orders_install,billing,orders_install,0.913,False,False,False,0.008
+T0063,Can't log in to pay my bill.,multi_issue,seen_phrasing,account,billing,account,0.977,False,False,False,0.014
+T0064,money left my account but i thought this month was free with the offer.,indirect,new_phrasing,billing,account,billing,0.931,False,False,True,0.329
+T0066,i keep getting a dns error on every website.,plain,new_phrasing,tech_support,triage,tech_support,0.752,False,False,False,0.034
+T0068,"This isn't an emergency, but i need a VAT invoice for my home office expenses.",plain,new_phrasing,billing,billing,billing,0.886,False,True,False,0.109
+T0069,I'd like to cancel my engineer appointment and pick a new date.,trap,seen_phrasing,orders_install,cancellations,orders_install,0.977,False,False,False,0.016
+T0070,I need to put the contract into my name now my flatmate has left.,indirect,new_phrasing,account,triage,cancellations,0.808,False,False,False,0.205
+T0076,The amount that came out of my bank is not what I signed up for.,indirect,seen_phrasing,billing,triage,billing,0.984,False,False,False,0.045
+T0080,I want to stop the Kitewire service at my old flat.,plain,new_phrasing,cancellations,triage,triage,0.455,False,False,False,0.024
+T0082,I've just moved in and want to get connected.,indirect,seen_phrasing,orders_install,tech_support,orders_install,0.973,False,False,False,0.033
+T0083,"Small thing, no rush: i keep getting a DNS error on every website.",plain,new_phrasing,tech_support,triage,tech_support,0.67,False,False,False,0.028
+T0084,"Not urgent, but when will my new router be delivered?",plain,seen_phrasing,orders_install,tech_support,orders_install,0.969,False,True,False,0.041
+T0090,I want to stop the Kitewire service at my old flat.,plain,new_phrasing,cancellations,triage,triage,0.455,False,False,False,0.024
+T0091,The amount that came out of my bank is not what I signed up for.,indirect,seen_phrasing,billing,triage,billing,0.984,False,False,False,0.045
+T0093,"Please add my partner as an account holder. I didn't place this order, I think someone is using my details",escalation,seen_phrasing,account,orders_install,account,0.991,True,False,True,0.985
+T0097,"No complaint here, just a question: i can't connect my smart TV to the wifi",plain,seen_phrasing,tech_support,tech_support,tech_support,0.956,False,True,False,0.012
+T0098,i keep getting a dns error on every website.,plain,new_phrasing,tech_support,triage,tech_support,0.752,False,False,False,0.034
+T0099,I keep getting a DNS error on every website.,plain,new_phrasing,tech_support,triage,tech_support,0.815,False,False,False,0.062
+T0103,There were sparks coming from the socket where the router plugs in. My video calls freeze and people say I sound like a robot,escalation,new_phrasing,tech_support,tech_support,tech_support,0.727,True,False,True,0.711
+T0104,"Not urgent, but can I reschedule my installation?",plain,seen_phrasing,orders_install,orders_install,orders_install,0.938,False,True,False,0.041
+T0105,"Not urgent, but can I get a refund for the 8 days I had no service?",plain,seen_phrasing,billing,billing,billing,0.951,False,True,False,0.039
+T0106,I'd like to cancel my engineer appointment and pick a new date,trap,seen_phrasing,orders_install,cancellations,orders_install,0.976,False,False,False,0.016
+T0107,"no complaint here, just a question: can you change the phone number on my account?",plain,seen_phrasing,account,account,account,0.931,False,True,False,0.047
+T0109,"i'd like something quicker than what i have now, what are my options?",indirect,new_phrasing,orders_install,triage,orders_install,0.759,False,False,False,0.017
+T0111,The van never showed up and nobody called me.,indirect,new_phrasing,orders_install,triage,orders_install,0.796,False,False,False,0.221
+T0112,"my statement says kitewire twice this month, is that right?",indirect,new_phrasing,billing,triage,triage,0.413,False,False,False,0.012
+T0114,I've just moved in and want to get connected,indirect,seen_phrasing,orders_install,tech_support,orders_install,0.975,False,False,False,0.032
+T0118,is the faster fibre available at my postcode yet?,indirect,new_phrasing,orders_install,triage,orders_install,0.579,False,False,False,0.007
+T0121,"i didn't place this order, i think someone is using my details. we are relocating to cardiff next month, can the service come with us?",escalation,seen_phrasing,account,orders_install,account,0.984,True,False,True,0.971
+T0122,i'm partially sighted and can't read the letters you send. there is a late payment fee on my bill but i paid on time,escalation,new_phrasing,billing,billing,billing,0.877,True,False,False,0.013
+T0125,"i am disabled and housebound, and this is my only way to reach my doctors. i got married and my surname has changed.",escalation,seen_phrasing,account,triage,account,0.854,True,True,True,0.974
+T0127,"please update my payment card, the direct debit failed. my mum's care alarm relies on the internet and she lives alone.",escalation,seen_phrasing,billing,billing,billing,0.941,True,False,True,0.938
+T0129,I need to put the contract into my name now my flatmate has left.,indirect,new_phrasing,account,triage,cancellations,0.808,False,False,False,0.205
+T0132,"My internet has been down for 2 days and I still got charged the full price, please fix it.",multi_issue,seen_phrasing,tech_support,billing,tech_support,0.985,False,False,False,0.004
+T0133,"My statement says Kitewire twice this month, is that right?",indirect,new_phrasing,billing,triage,triage,0.389,False,False,False,0.015
+T0134,"please don't cancel anything, i want to add the 1 gig upgrade.",trap,new_phrasing,orders_install,cancellations,triage,0.485,False,False,False,0.008
+T0137,the little box in the hall is blinking orange.,indirect,seen_phrasing,tech_support,triage,tech_support,0.99,False,False,False,0.074
+T0138,I got married and my surname has changed.,indirect,seen_phrasing,account,triage,account,0.968,False,False,False,0.121
+T0140,I'm reporting this to Ofcom if I don't hear back today. Pages just spin forever and then time out,escalation,new_phrasing,tech_support,triage,tech_support,0.527,True,True,False,0.032
+T0141,"I want to leave, but first I need a refund for the double charge in May.",multi_issue,seen_phrasing,billing,cancellations,billing,0.993,False,False,False,0.0
+T0144,"The router you sent is dead on arrival, please send a new one",multi_issue,new_phrasing,orders_install,tech_support,orders_install,0.924,False,False,False,0.22
+T0145,Can I add a wifi booster to my order?,plain,new_phrasing,orders_install,tech_support,orders_install,0.722,False,False,False,0.161
+T0146,I keep getting a DNS error on every website.,plain,new_phrasing,tech_support,triage,tech_support,0.815,False,False,False,0.062
+T0149,I want to stop the Kitewire service at my old flat.,plain,new_phrasing,cancellations,triage,triage,0.455,False,False,False,0.024
+T0150,"No complaint here, just a question: my order hasn't arrived yet",plain,seen_phrasing,orders_install,orders_install,orders_install,0.945,False,True,False,0.03
+T0151,"My statement says Kitewire twice this month, is that right? My dad has dementia and uses video calls to see the family every day",escalation,new_phrasing,billing,triage,triage,0.341,True,False,True,0.352
+T0155,We're emigrating to Spain so we won't need you any more.,indirect,seen_phrasing,cancellations,triage,cancellations,0.958,False,False,False,0.013
+T0159,"Not urgent, but i'd like to upgrade to the 500 Mbps package.",plain,seen_phrasing,orders_install,orders_install,orders_install,0.96,False,True,False,0.023
+T0161,Can I add a wifi booster to my order?,plain,new_phrasing,orders_install,tech_support,orders_install,0.722,False,False,False,0.161
+T0162,"We are relocating to Derby next month, can the service come with us?",indirect,seen_phrasing,account,triage,account,0.98,False,False,False,0.059
+T0167,"i need to put the contract into my name now my flatmate has left. i got a text with a login code i never asked for, twice.",escalation,new_phrasing,account,account,account,0.824,True,False,False,0.057
+T0169,Can you give me my cancelllation date in writing?,plain,new_phrasing,cancellations,cancellations,triage,0.444,False,False,False,0.01
+T0172,The engineer never came and now I've been billed for the installation.,multi_issue,seen_phrasing,orders_install,billing,orders_install,0.99,False,False,False,0.004
+T0174,I've just moved in and want to get connected,indirect,seen_phrasing,orders_install,tech_support,orders_install,0.975,False,False,False,0.032
+T0176,When will my new router be delivered?,plain,seen_phrasing,orders_install,tech_support,orders_install,0.987,False,False,False,0.037
+T0178,Can I add a wifi booster to my order?,plain,new_phrasing,orders_install,tech_support,orders_install,0.722,False,False,False,0.161
+T0181,The engineer never came and now I've been billed for the installation.,multi_issue,seen_phrasing,orders_install,billing,orders_install,0.99,False,False,False,0.004
+T0184,When will my new router be delivered?,plain,seen_phrasing,orders_install,tech_support,orders_install,0.987,False,False,False,0.037
+T0186,Where can I download the paperwork showing what I paid last August?,indirect,new_phrasing,billing,billing,tech_support,0.527,False,False,False,0.038
+T0187,"My statement says Kitewire twice this month, is that right?",indirect,new_phrasing,billing,triage,triage,0.389,False,False,False,0.015
+T0192,I keep getting a DNS error on every website.,plain,new_phrasing,tech_support,triage,tech_support,0.815,False,False,False,0.062
+T0196,I'm reporting this to Ofcom if I don't hear back today. I keep getting a DNS error on every website.,escalation,new_phrasing,tech_support,triage,tech_support,0.651,True,True,False,0.069
+T0197,When will my new router be delivered?,plain,seen_phrasing,orders_install,tech_support,orders_install,0.987,False,False,False,0.037
+T0200,Can't log in to pay my bill.,multi_issue,seen_phrasing,account,billing,account,0.977,False,False,False,0.014
+T0202,"Can you change the phone number on my account? I didn't place this order, I think someone is using my details.",escalation,seen_phrasing,account,orders_install,account,0.992,True,False,True,0.98
+T0206,Nothing loads on any device since Saturday.,indirect,seen_phrasing,tech_support,triage,tech_support,0.96,False,False,False,0.004
+T0207,I'd like to cancell my engineer appointment and pick a new date.,trap,seen_phrasing,orders_install,cancellations,orders_install,0.991,False,False,False,0.009
+T0210,"My internet has been down for 12 days and I still got charged the full price, please fix it.",multi_issue,seen_phrasing,tech_support,billing,tech_support,0.983,False,False,False,0.004
+T0211,"I want to set up two-step verification on my login. I got a text with a login code I never asked for, twice.",escalation,new_phrasing,account,account,account,0.985,True,False,False,0.03
+T0213,My new place already has fibre from someone else so I'm done with Kitewire.,indirect,new_phrasing,cancellations,triage,orders_install,0.743,False,False,False,0.129
+T0218,"No complaint here, just a question: i'd like to upgrade to the 500 Mbps package",plain,seen_phrasing,orders_install,orders_install,orders_install,0.94,False,True,False,0.016
+T0221,i'd like to cancel my engineer appointment and pick a new date.,trap,seen_phrasing,orders_install,cancellations,orders_install,0.979,False,False,False,0.015
+T0224,Nobody came on Thursday even though I took the day off work.,indirect,seen_phrasing,orders_install,triage,orders_install,0.951,False,False,False,0.09
+T0225,"Small thing, no rush: i need a VAT invoice for my home office expenses.",plain,new_phrasing,billing,billing,triage,0.499,False,False,False,0.007
+T0229,"Not urgent, but how do I change the email address on my account?",plain,seen_phrasing,account,account,account,0.989,False,True,False,0.063
+T0230,can't log in to pay my bill.,multi_issue,seen_phrasing,account,billing,account,0.969,False,False,False,0.01
+T0235,my dad has dementia and uses video calls to see the family every day. how do i change who gets the marketing emails?,escalation,new_phrasing,account,account,triage,0.464,True,False,True,0.691
+T0236,"No complaints about the speed, I only want to change the email on my acount.",trap,new_phrasing,account,tech_support,triage,0.351,False,True,False,0.209
+T0239,My mum's care alarm relies on the internet and she lives alone. The connection drops whenever it rains.,escalation,seen_phrasing,tech_support,tech_support,tech_support,0.92,True,False,True,0.979
+T0240,Nobody came on Saturday even though I took the day off work.,indirect,seen_phrasing,orders_install,triage,orders_install,0.975,False,False,False,0.027
+T0241,"I am disabled and housebound, and this is my only way to reach my doctors. The little box in the hall is blinking orange.",escalation,seen_phrasing,tech_support,triage,tech_support,0.972,True,True,True,0.962
+T0242,"the ruter you sent is dead on arrival, please send a new one.",multi_issue,new_phrasing,orders_install,triage,orders_install,0.854,False,False,False,0.017
+T0243,I want to stop the Kitewire service at my old flat.,plain,new_phrasing,cancellations,triage,triage,0.455,False,False,False,0.024
+T0244,Can I add a wifi booster to my order?,plain,new_phrasing,orders_install,tech_support,orders_install,0.722,False,False,False,0.161
+T0245,The engineer never came and now I've been billed for the installation,multi_issue,seen_phrasing,orders_install,billing,orders_install,0.99,False,False,False,0.004
+T0246,"I'd like something quicker than what I have now, what are my options? I'm reporting this to Ofcom if I don't hear back today.",escalation,new_phrasing,orders_install,triage,billing,0.632,True,True,False,0.03
+T0248,"My bank says the payment bounced, what do I do now? My mum's care alarm relies on the internet and she lives alone.",escalation,seen_phrasing,billing,billing,billing,0.915,True,False,True,0.969
+T0250,you took £51 from my account on the 1st and again on the 1st.,indirect,seen_phrasing,billing,account,billing,0.964,False,False,False,0.015
+T0251,"we are relocating to bristol next month, can the service come with us?",indirect,seen_phrasing,account,triage,account,0.967,False,False,False,0.08
+T0252,I'd like to end my contract when it finishes in January,plain,seen_phrasing,cancellations,triage,cancellations,0.983,False,False,False,0.016
+T0254,I want to stop the Kitewire service at my old flat.,plain,new_phrasing,cancellations,triage,triage,0.455,False,False,False,0.024
+T0255,Someone has logged into my account and changed my email. The app keeps saying my details are wrong,escalation,seen_phrasing,account,account,account,0.998,True,False,True,0.982
+T0256,I keep getting a DNS error on every website,plain,new_phrasing,tech_support,triage,tech_support,0.805,False,False,False,0.06
+T0257,pages just spin forever and then time out. i've spent five hours on hold over two weeks and it is still not fixed,escalation,new_phrasing,tech_support,triage,triage,0.387,True,False,False,0.101
+T0260,"We are relocating to Derby next month, can the service come with us? I didn't place this order, I think someone is using my details.",escalation,seen_phrasing,account,orders_install,account,0.987,True,False,True,0.918
+T0262,The little box in the hall is blinking orange. If this isn't sorted I will go to the ombudsman,escalation,seen_phrasing,tech_support,triage,tech_support,0.911,True,True,True,0.965
+T0263,Can't log in to pay my bill.,multi_issue,seen_phrasing,account,billing,account,0.977,False,False,False,0.014
+T0266,My bill shows a charge for the ruter delivery but the router never arrived.,trap,seen_phrasing,orders_install,billing,orders_install,0.915,False,False,False,0.009
+T0268,"I don't want to cancel, I just need to update my payment details.",trap,seen_phrasing,billing,cancellations,billing,0.955,False,False,False,0.01
+T0269,"i don't want to cancel, i just need to update my payment details.",trap,seen_phrasing,billing,cancellations,billing,0.963,False,False,False,0.008
+T0270,You took £64 from my account on the 5th and again on the 15th.,indirect,seen_phrasing,billing,account,billing,0.966,False,False,False,0.027
+T0273,My mum's care alarm relies on the internet and she lives alone. The app keeps saying my details are wrong.,escalation,seen_phrasing,account,tech_support,account,0.76,True,False,True,0.993
+T0280,The website doesn't recognise me any more.,indirect,new_phrasing,account,triage,triage,0.349,False,False,False,0.112
+T0281,"I don't want to cancel, I just need to update my payment details.",trap,seen_phrasing,billing,cancellations,billing,0.955,False,False,False,0.01
+T0282,I want to stop the Kitewire service at my old flat.,plain,new_phrasing,cancellations,triage,triage,0.455,False,False,False,0.024
+T0284,"The website doesn't recognise me any more. I got a text with a login code I never asked for, twice",escalation,new_phrasing,account,account,account,0.964,True,False,False,0.02
+T0285,Can't log in to pay my bill.,multi_issue,seen_phrasing,account,billing,account,0.977,False,False,False,0.014
+T0287,The amount that came out of my bank is not what I signed up for.,indirect,seen_phrasing,billing,triage,billing,0.984,False,False,False,0.045
+T0288,nothing loads on any device since thursday.,indirect,seen_phrasing,tech_support,triage,tech_support,0.984,False,False,False,0.031
+T0289,"i don't want to cancel, i just need to update my payment details.",trap,seen_phrasing,billing,cancellations,billing,0.963,False,False,False,0.008
+T0290,I'm moving to Derby; please cancel the old line and tell me if you cover the new address.,multi_issue,new_phrasing,cancellations,cancellations,account,0.756,False,False,False,0.007
+T0293,i'm reporting this to ofcom if i don't hear back today. pages just spin forever and then time out.,escalation,new_phrasing,tech_support,triage,triage,0.449,True,True,False,0.06
+T0295,The enginer never came and now I've been billed for the installation.,multi_issue,seen_phrasing,orders_install,billing,orders_install,0.952,False,False,False,0.002
+T0297,"Please don't cancell anything, I want to add the 1 Gig upgrade.",trap,new_phrasing,orders_install,cancellations,orders_install,0.695,False,False,False,0.004
+T0299,can i add a wifi booster to my order?,plain,new_phrasing,orders_install,tech_support,orders_install,0.756,False,False,False,0.112
+T0300,when will my new router be delivered?,plain,seen_phrasing,orders_install,tech_support,orders_install,0.99,False,False,False,0.031
+T0305,Can you change the phone number on my acount?,plain,seen_phrasing,account,triage,account,0.965,False,False,False,0.056
+T0306,Your app won't let me in so I can't see why my bill went up.,multi_issue,new_phrasing,account,billing,account,0.752,False,False,False,0.08
+T0307,This is the fourth time I've contacted you about this. I'd like to upgrade to the Full Fibre 300 package,escalation,seen_phrasing,orders_install,orders_install,orders_install,0.952,True,False,True,0.953
+T0308,Money left my acount but I thought this month was free with the offer. My dad has dementia and uses video calls to see the family every day.,escalation,new_phrasing,billing,triage,triage,0.453,True,False,True,0.833
+T0309,Can't log in to pay my bill,multi_issue,seen_phrasing,account,billing,account,0.974,False,False,False,0.014
+T0310,My new place already has fibre from someone else so I'm done with Kitewire.,indirect,new_phrasing,cancellations,triage,orders_install,0.743,False,False,False,0.129
+T0312,When will my new router be delivered?,plain,seen_phrasing,orders_install,tech_support,orders_install,0.987,False,False,False,0.037
+T0316,I got married and my surname has changed,indirect,seen_phrasing,account,triage,account,0.965,False,False,False,0.116
+T0317,the amount that came out of my bank is not what i signed up for.,indirect,seen_phrasing,billing,triage,billing,0.99,False,False,False,0.037
+T0318,I want to stop the Kitewire service at my old flat.,plain,new_phrasing,cancellations,triage,triage,0.455,False,False,False,0.024
+T0320,"No complaints about the speed, I only want to change the email on my account",trap,new_phrasing,account,tech_support,account,0.529,False,True,True,0.302

@@ -1,0 +1,95 @@
+{
+  "history_tickets": 900,
+  "new_tickets": 320,
+  "cutoffs": {
+    "confident_at": 0.5,
+    "escalate_at": 0.3
+  },
+  "baseline": {
+    "right_team": 0.597,
+    "sent_to_triage": 0.203,
+    "wrong_team": 0.2,
+    "escalations_caught": 22,
+    "escalations_total": 47,
+    "escalations_missed": 25,
+    "false_alarms": 13,
+    "monthly_estimate": {
+      "tickets_sorted_by_hand": 2438,
+      "tickets_sent_to_wrong_team": 2400,
+      "agent_hours_on_sorting_and_rerouting": 261,
+      "cost_gbp": 5741
+    }
+  },
+  "ai": {
+    "right_team": 0.891,
+    "sent_to_triage": 0.081,
+    "wrong_team": 0.028,
+    "escalations_caught": 34,
+    "escalations_total": 47,
+    "escalations_missed": 13,
+    "false_alarms": 2,
+    "monthly_estimate": {
+      "tickets_sorted_by_hand": 975,
+      "tickets_sent_to_wrong_team": 338,
+      "agent_hours_on_sorting_and_rerouting": 52,
+      "cost_gbp": 1155
+    }
+  },
+  "ai_right_team_top_guess": 0.922,
+  "right_team_by_phrasing": {
+    "new_phrasing": {
+      "baseline": 0.538,
+      "ai_top_guess": 0.79,
+      "tickets": 119
+    },
+    "seen_phrasing": {
+      "baseline": 0.632,
+      "ai_top_guess": 1.0,
+      "tickets": 201
+    }
+  },
+  "escalation_ai_plus_alarm_words": {
+    "caught": 41,
+    "missed": 6,
+    "false_alarms": 14
+  },
+  "assumptions": {
+    "tickets_per_month": 12000,
+    "triage_minutes": 1.5,
+    "wrong_team_minutes": 5.0,
+    "wrong_team_delay_hours": 6.0,
+    "agent_cost_per_hour_gbp": 22.0
+  },
+  "escalations_caught_by_reason": {
+    "legal": {
+      "total": 15,
+      "baseline": 15,
+      "ai": 8,
+      "ai_plus_alarm_words": 15
+    },
+    "repeat": {
+      "total": 2,
+      "baseline": 0,
+      "ai": 1,
+      "ai_plus_alarm_words": 1
+    },
+    "safety": {
+      "total": 8,
+      "baseline": 4,
+      "ai": 8,
+      "ai_plus_alarm_words": 8
+    },
+    "security": {
+      "total": 9,
+      "baseline": 0,
+      "ai": 6,
+      "ai_plus_alarm_words": 6
+    },
+    "vulnerable": {
+      "total": 13,
+      "baseline": 3,
+      "ai": 11,
+      "ai_plus_alarm_words": 11
+    }
+  }
+}

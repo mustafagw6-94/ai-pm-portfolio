@@ -11,6 +11,7 @@ Small AI products, each built end to end and judged the same way. The question i
 | 00 | [StockPilot: AI Inventory Agent](00-stockpilot-inventory-agent/) | "Last 4 weeks" reorder rule: 34% forecast accuracy | **84%** forecast accuracy; flagged 26 of 26 stock-outs 9 weeks early | Pilot with one brand; a person approves every order |
 | 01 | [Customer Review Analysis](01-customer-review-analysis/) | Keyword rules + star ratings: 60% theme accuracy, wrong roadmap | **100%** theme accuracy (upper bound), right roadmap | Ship as a weekly PM report; AI recommends, PM decides |
 | 02 | [Smart FAQ Search](02-smart-faq-search/) | Keyword search: right article first 48% | **70%** right first, **90%** in top 3 | Ship top 3 results via A/B test; "Contact support" always visible |
+| 03 | [Support Ticket Routing](03-support-ticket-routing/) | Keyword rules: right team 60%, wrong team 20% | **89%** right team, **3%** wrong team (79% on unseen wording) | Ship AI routing with a confidence cut-off; escalation = AI **or** alarm words, reviewed by a person |
 
 All data is synthetic, with known answers planted so every result can be checked. Each case study says what would change on real data.
 
@@ -29,7 +30,7 @@ All data is synthetic, with known answers planted so every result can be checked
 | 00 | [StockPilot: AI Inventory Agent](00-stockpilot-inventory-agent/) | Seasonal forecast + Claude agent vs "last 4 weeks" rule | ✅ Done |
 | 01 | [Customer Review Analysis](01-customer-review-analysis/) | Claude tagging vs keyword rules + stars → roadmap | ✅ Done |
 | 02 | [Smart FAQ Search](02-smart-faq-search/) | Semantic vs keyword search for a help centre | ✅ Done |
-| 03 | Support Ticket Routing | AI routing vs rules; when to hand off to a human | Coming soon |
+| 03 | [Support Ticket Routing](03-support-ticket-routing/) | AI router (local model) vs keyword rules; when to hand off to a human | ✅ Done |
 | 04 | Conversation Recap Assistant | Summary accuracy, missing details, hallucinations | Coming soon |
 | 05 | Movie Recommendation System | Personalised vs popularity ranking | Coming soon |
 | 06 | Alt-Text Assistant | Generated image descriptions vs a simple baseline | Coming soon |

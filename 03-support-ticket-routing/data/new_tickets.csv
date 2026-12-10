@@ -1,0 +1,321 @@
+ticket_id,created,channel,text
+T0001,2026-11-01 03:00:00,web form,How do I change who gets the marketing emails?
+T0002,2026-11-01 04:00:00,web form,"my bank says the payment bounced, what do i do now?"
+T0003,2026-11-01 08:00:00,chat,"i don't want to cancel, i just need to update my payment details."
+T0004,2026-11-01 09:00:00,web form,I forgot my password and the reset email never arrives.
+T0005,2026-11-01 12:00:00,email,"my bank says the payment bounced, what do i do now?"
+T0006,2026-11-01 16:00:00,chat,"I want to leave, but first I need a refund for the double charge in May"
+T0007,2026-11-02 04:00:00,email,i need to put the contract into my name now my flatmate has left.
+T0008,2026-11-02 08:00:00,email,What time slot is my installation on Monday?
+T0009,2026-11-02 08:00:00,chat,please cancell my tv add-on.
+T0010,2026-11-02 09:00:00,email,can i add a wifi booster to my order?
+T0011,2026-11-02 11:00:00,chat,Speeds are nowhere near the 500 Mbps I pay for.
+T0012,2026-11-02 14:00:00,chat,I want to stop the Kitewire service at my old flat
+T0013,2026-11-02 20:00:00,chat,I need a VAT invoice for my home office expenses.
+T0014,2026-11-03 00:00:00,email,Nobody came on Friday even though I took the day off work
+T0015,2026-11-03 01:00:00,chat,"Small thing, no rush: can I add a wifi booster to my order?"
+T0016,2026-11-03 01:00:00,web form,I'm moving to Norwich; please cancel the old line and tell me if you cover the new address.
+T0017,2026-11-03 02:00:00,chat,The amount that came out of my bank is not what I signed up for.
+T0018,2026-11-03 03:00:00,web form,What time slot is my installation on Wednesday?
+T0019,2026-11-03 05:00:00,web form,Can I add a wifi booster to my order? I'm reporting this to Ofcom if I don't hear back today
+T0020,2026-11-03 05:00:00,email,there were sparks coming from the socket where the router plugs in. pages just spin forever and then time out.
+T0021,2026-11-03 05:00:00,web form,You took £38.50 from my account on the 3rd and again on the 1st.
+T0022,2026-11-03 07:00:00,web form,The little box in the hall is blinking orange. Your cable is hanging low over the pavement outside my house
+T0023,2026-11-03 09:00:00,web form,What time slot is my installation on Monday?
+T0024,2026-11-03 09:00:00,chat,The parcel tracking hasn't moved for a week
+T0025,2026-11-03 10:00:00,web form,"No complaint here, just a question: the engineer didn't turn up for my installation appointment."
+T0026,2026-11-03 17:00:00,web form,You took £51 from my account on the 1st and again on the 1st.
+T0027,2026-11-03 19:00:00,email,My order hasn't arrived yet.
+T0028,2026-11-04 01:00:00,web form,I'd like to cancell my engineer appointment and pick a new date
+T0029,2026-11-04 02:00:00,chat,can you give me my cancelllation date in writing?
+T0030,2026-11-04 04:00:00,chat,What time slot is my installation on Saturday?
+T0031,2026-11-04 05:00:00,chat,The little box in the hall is blinking orange.
+T0032,2026-11-04 05:00:00,email,"My statement says Kitewire twice this month, is that right? I'm reporting this to Ofcom if I don't hear back today."
+T0033,2026-11-04 06:00:00,chat,i'm moving to norwich; please cancel the old line and tell me if you cover the new address.
+T0034,2026-11-04 07:00:00,web form,I forgot my password and the reset email never arrives.
+T0035,2026-11-04 12:00:00,chat,The amount that came out of my bank is not what I signed up for.
+T0036,2026-11-04 14:00:00,web form,How do I change the email address on my account?
+T0037,2026-11-04 14:00:00,chat,"I'm reporting this to Ofcom if I don't hear back today. I'd like something quicker than what I have now, what are my options?"
+T0038,2026-11-04 17:00:00,chat,The app keeps saying my details are wrong. My mum's care alarm relies on the internet and she lives alone.
+T0039,2026-11-04 18:00:00,web form,"the ruter you sent is dead on arrival, please send a new one."
+T0040,2026-11-04 20:00:00,chat,My internet keeps dropping every evening.
+T0041,2026-11-04 21:00:00,email,What time slot is my installation on Wednesday?
+T0042,2026-11-04 21:00:00,web form,my order hasn't arrived yet.
+T0043,2026-11-05 04:00:00,web form,The little box in the hall is blinking orange.
+T0044,2026-11-05 05:00:00,chat,There is a late payment fee on my bill but I paid on time.
+T0045,2026-11-05 05:00:00,chat,"My internt has been down for 12 days and I still got charged the full price, please fix it."
+T0046,2026-11-05 06:00:00,chat,i need a vat invoice for my home office expenses.
+T0047,2026-11-05 08:00:00,chat,I need a VAT invoice for my home office expenses.
+T0048,2026-11-05 08:00:00,email,"i'm switching to another provider, please close my account."
+T0049,2026-11-05 11:00:00,chat,Internet has been down since this morning
+T0050,2026-11-05 11:00:00,chat,"I didn't place this order, I think someone is using my details. The app keeps saying my details are wrong."
+T0051,2026-11-05 12:00:00,chat,i got married and my surname has changed.
+T0052,2026-11-05 13:00:00,email,"The router you sent is dead on arrival, please send a new one."
+T0053,2026-11-05 13:00:00,email,The router has a red light and there is no internt
+T0054,2026-11-05 16:00:00,web form,Can you give me my cancellation date in writing?
+T0055,2026-11-05 22:00:00,chat,your cable is hanging low over the pavement outside my house. internet has been down since this morning.
+T0056,2026-11-05 22:00:00,chat,"My bill is much higher than usual this month, can you explain why?"
+T0057,2026-11-05 22:00:00,web form,I was charged twice for my July bill.
+T0058,2026-11-05 22:00:00,web form,My bill shows a charge for the router delivery but the router never arrived.
+T0059,2026-11-05 23:00:00,chat,I want to stop the Kitewire service at my old flat.
+T0060,2026-11-06 00:00:00,chat,the wifi signal doesn't reach my upstairs bedroom. i'm partially sighted and can't read the letters you send.
+T0061,2026-11-06 00:00:00,email,My bill shows a charge for the ruter delivery but the router never arrived
+T0062,2026-11-06 07:00:00,email,"The internet is fine, I'd just like to know my contract end date before I leave."
+T0063,2026-11-06 07:00:00,email,Can't log in to pay my bill.
+T0064,2026-11-06 14:00:00,chat,money left my account but i thought this month was free with the offer.
+T0065,2026-11-06 15:00:00,chat,Can I get a refund for the 4 days I had no service?
+T0066,2026-11-06 16:00:00,email,i keep getting a dns error on every website.
+T0067,2026-11-06 17:00:00,web form,How do I change who gets the marketing emails?
+T0068,2026-11-06 19:00:00,web form,"This isn't an emergency, but i need a VAT invoice for my home office expenses."
+T0069,2026-11-06 23:00:00,chat,I'd like to cancel my engineer appointment and pick a new date.
+T0070,2026-11-06 23:00:00,email,I need to put the contract into my name now my flatmate has left.
+T0071,2026-11-07 02:00:00,chat,How do I change the email address on my account?
+T0072,2026-11-07 06:00:00,chat,The parcel tracking hasn't moved for a week.
+T0073,2026-11-07 09:00:00,email,internet has been down since this morning
+T0074,2026-11-07 10:00:00,web form,Can you give me my cancellation date in writing?
+T0075,2026-11-07 15:00:00,email,How do I change who gets the marketing emails?
+T0076,2026-11-07 18:00:00,email,The amount that came out of my bank is not what I signed up for.
+T0077,2026-11-07 19:00:00,email,can i reschedule my installation?
+T0078,2026-11-07 20:00:00,chat,The parcel tracking hasn't moved for a week.
+T0079,2026-11-07 23:00:00,web form,"the router is fine, it's the amount on my invoice that's wrong."
+T0080,2026-11-07 23:00:00,web form,I want to stop the Kitewire service at my old flat.
+T0081,2026-11-08 02:00:00,email,i need a vat invoice for my home office expenses
+T0082,2026-11-08 05:00:00,web form,I've just moved in and want to get connected.
+T0083,2026-11-08 08:00:00,chat,"Small thing, no rush: i keep getting a DNS error on every website."
+T0084,2026-11-08 10:00:00,web form,"Not urgent, but when will my new router be delivered?"
+T0085,2026-11-08 11:00:00,chat,What time slot is my installation on Wednesday?
+T0086,2026-11-08 21:00:00,chat,The router smells like burning and the plug is hot. The connection drops whenever it rains.
+T0087,2026-11-08 21:00:00,email,"Please update my payment card, the direct debit failed."
+T0088,2026-11-09 00:00:00,email,Can you change the phone number on my account?
+T0089,2026-11-09 00:00:00,web form,Please cancel my broadband at the end of the month
+T0090,2026-11-09 01:00:00,chat,I want to stop the Kitewire service at my old flat.
+T0091,2026-11-09 01:00:00,email,The amount that came out of my bank is not what I signed up for.
+T0092,2026-11-09 02:00:00,chat,"my bill is much higher than usual this month, can you explain why?"
+T0093,2026-11-09 07:00:00,web form,"Please add my partner as an account holder. I didn't place this order, I think someone is using my details"
+T0094,2026-11-09 08:00:00,email,My solicitor has advised me to put this in writing. Speeds are nowhere near the 500 Mbps I pay for.
+T0095,2026-11-09 09:00:00,chat,How do I change the email address on my account?
+T0096,2026-11-09 14:00:00,email,Please cancell my TV add-on.
+T0097,2026-11-09 17:00:00,email,"No complaint here, just a question: i can't connect my smart TV to the wifi"
+T0098,2026-11-09 18:00:00,email,i keep getting a dns error on every website.
+T0099,2026-11-09 22:00:00,chat,I keep getting a DNS error on every website.
+T0100,2026-11-09 23:00:00,chat,Internet has been down since this morning.
+T0101,2026-11-10 03:00:00,email,I'd like to upgrade to the 500 Mbps package.
+T0102,2026-11-10 03:00:00,chat,can you change the phone number on my account?
+T0103,2026-11-10 08:00:00,chat,There were sparks coming from the socket where the router plugs in. My video calls freeze and people say I sound like a robot
+T0104,2026-11-10 08:00:00,web form,"Not urgent, but can I reschedule my installation?"
+T0105,2026-11-10 09:00:00,email,"Not urgent, but can I get a refund for the 8 days I had no service?"
+T0106,2026-11-10 10:00:00,email,I'd like to cancel my engineer appointment and pick a new date
+T0107,2026-11-10 19:00:00,chat,"no complaint here, just a question: can you change the phone number on my account?"
+T0108,2026-11-10 19:00:00,email,"Wifi is really slow, only 4 Mbps on a speed test. My solicitor has advised me to put this in writing"
+T0109,2026-11-10 20:00:00,chat,"i'd like something quicker than what i have now, what are my options?"
+T0110,2026-11-11 02:00:00,web form,There is a late payment fee on my bill but I paid on time.
+T0111,2026-11-11 05:00:00,email,The van never showed up and nobody called me.
+T0112,2026-11-11 09:00:00,chat,"my statement says kitewire twice this month, is that right?"
+T0113,2026-11-11 15:00:00,chat,Why has my monthly price gone up to £38.50?
+T0114,2026-11-11 16:00:00,chat,I've just moved in and want to get connected
+T0115,2026-11-11 16:00:00,chat,My internet keeps dropping every evening.
+T0116,2026-11-11 17:00:00,email,"i am disabled and housebound, and this is my only way to reach my doctors. how do i change the email address on my account?"
+T0117,2026-11-11 18:00:00,chat,I forgot my password and the reset email never arrives.
+T0118,2026-11-11 19:00:00,web form,is the faster fibre available at my postcode yet?
+T0119,2026-11-11 21:00:00,web form,how do i change the email address on my account?
+T0120,2026-11-11 21:00:00,email,I'd like to upgrade to the Full Fibre 300 package.
+T0121,2026-11-12 04:00:00,email,"i didn't place this order, i think someone is using my details. we are relocating to cardiff next month, can the service come with us?"
+T0122,2026-11-12 05:00:00,chat,i'm partially sighted and can't read the letters you send. there is a late payment fee on my bill but i paid on time
+T0123,2026-11-12 10:00:00,web form,could you send me a copy of my invoice for january?
+T0124,2026-11-12 12:00:00,web form,Could you send me a copy of my invoice for September?
+T0125,2026-11-12 16:00:00,email,"i am disabled and housebound, and this is my only way to reach my doctors. i got married and my surname has changed."
+T0126,2026-11-12 22:00:00,chat,What time slot is my installation on Monday?
+T0127,2026-11-12 23:00:00,email,"please update my payment card, the direct debit failed. my mum's care alarm relies on the internet and she lives alone."
+T0128,2026-11-13 01:00:00,email,Can I get a refund for the 4 days I had no service?
+T0129,2026-11-13 02:00:00,web form,I need to put the contract into my name now my flatmate has left.
+T0130,2026-11-13 02:00:00,web form,The engineer didn't turn up for my installation appointment.
+T0131,2026-11-13 02:00:00,email,Can I get a refund for the 2 days I had no service?
+T0132,2026-11-13 03:00:00,web form,"My internet has been down for 2 days and I still got charged the full price, please fix it."
+T0133,2026-11-13 07:00:00,email,"My statement says Kitewire twice this month, is that right?"
+T0134,2026-11-13 09:00:00,email,"please don't cancel anything, i want to add the 1 gig upgrade."
+T0135,2026-11-13 10:00:00,chat,"I'm moving house, how do I update my address?"
+T0136,2026-11-13 15:00:00,chat,"The internet is fine, I'd just like to know my contract end date before I leave."
+T0137,2026-11-13 20:00:00,email,the little box in the hall is blinking orange.
+T0138,2026-11-13 20:00:00,web form,I got married and my surname has changed.
+T0139,2026-11-13 22:00:00,chat,The wifi signal doesn't reach my upstairs bedroom.
+T0140,2026-11-13 22:00:00,email,I'm reporting this to Ofcom if I don't hear back today. Pages just spin forever and then time out
+T0141,2026-11-14 04:00:00,web form,"I want to leave, but first I need a refund for the double charge in May."
+T0142,2026-11-14 06:00:00,chat,I can't connect my smart TV to the wifi.
+T0143,2026-11-14 11:00:00,web form,"I think there is a mistake on my bill, there is an extra charge of £64."
+T0144,2026-11-14 11:00:00,web form,"The router you sent is dead on arrival, please send a new one"
+T0145,2026-11-14 12:00:00,web form,Can I add a wifi booster to my order?
+T0146,2026-11-14 12:00:00,web form,I keep getting a DNS error on every website.
+T0147,2026-11-14 15:00:00,web form,How do I change who gets the marketing emails?
+T0148,2026-11-14 17:00:00,email,i want to set up two-step verification on my login.
+T0149,2026-11-14 17:00:00,email,I want to stop the Kitewire service at my old flat.
+T0150,2026-11-14 19:00:00,email,"No complaint here, just a question: my order hasn't arrived yet"
+T0151,2026-11-14 20:00:00,email,"My statement says Kitewire twice this month, is that right? My dad has dementia and uses video calls to see the family every day"
+T0152,2026-11-15 00:00:00,web form,Quick one: i'd like to upgrade to the 900 Mbps package.
+T0153,2026-11-15 02:00:00,web form,How do I change who gets the marketing emails?
+T0154,2026-11-15 05:00:00,web form,"I'm switching to another provider, please close my account."
+T0155,2026-11-15 07:00:00,web form,We're emigrating to Spain so we won't need you any more.
+T0156,2026-11-15 08:00:00,web form,"Please update my payment card, the direct debit failed. If this isn't sorted I will go to the ombudsman."
+T0157,2026-11-15 12:00:00,web form,Could you send me a copy of my invoice for October?
+T0158,2026-11-15 16:00:00,chat,i can't log in to my account.
+T0159,2026-11-15 17:00:00,email,"Not urgent, but i'd like to upgrade to the 500 Mbps package."
+T0160,2026-11-16 00:00:00,email,The router smells like burning and the plug is hot. My internet keeps dropping every evening.
+T0161,2026-11-16 00:00:00,email,Can I add a wifi booster to my order?
+T0162,2026-11-16 00:00:00,web form,"We are relocating to Derby next month, can the service come with us?"
+T0163,2026-11-16 02:00:00,chat,the app keeps saying my details are wrong.
+T0164,2026-11-16 03:00:00,web form,The connection drops whenever it rains.
+T0165,2026-11-16 05:00:00,web form,What time slot is my installation on Friday?
+T0166,2026-11-16 09:00:00,email,Quick one: my order hasn't arrived yet.
+T0167,2026-11-16 10:00:00,email,"i need to put the contract into my name now my flatmate has left. i got a text with a login code i never asked for, twice."
+T0168,2026-11-16 12:00:00,email,"wifi is really slow, only 12 mbps on a speed test."
+T0169,2026-11-16 14:00:00,email,Can you give me my cancelllation date in writing?
+T0170,2026-11-16 14:00:00,email,i've found a cheaper deal elsewhere and want to leave.
+T0171,2026-11-16 21:00:00,web form,Please cancel my TV add-on.
+T0172,2026-11-17 00:00:00,chat,The engineer never came and now I've been billed for the installation.
+T0173,2026-11-17 01:00:00,chat,Could you send me a copy of my invoice for October?
+T0174,2026-11-17 04:00:00,chat,I've just moved in and want to get connected
+T0175,2026-11-17 07:00:00,chat,quick one: my internet keeps dropping every evening
+T0176,2026-11-17 19:00:00,web form,When will my new router be delivered?
+T0177,2026-11-17 19:00:00,email,"I think there is a mistake on my bill, there is an extra charge of £64."
+T0178,2026-11-17 23:00:00,chat,Can I add a wifi booster to my order?
+T0179,2026-11-17 23:00:00,email,my order hasn't arrived yet.
+T0180,2026-11-18 02:00:00,email,Please cancel my broadband at the end of the month.
+T0181,2026-11-18 03:00:00,chat,The engineer never came and now I've been billed for the installation.
+T0182,2026-11-18 04:00:00,chat,I was chargd twice for my March bill
+T0183,2026-11-18 07:00:00,web form,Why has my monthly price gone up to £51? If this isn't sorted I will go to the ombudsman.
+T0184,2026-11-18 09:00:00,web form,When will my new router be delivered?
+T0185,2026-11-18 10:00:00,email,"My wifi is slow and I'm thinking of upgrading, but first can you check the line?"
+T0186,2026-11-18 11:00:00,email,Where can I download the paperwork showing what I paid last August?
+T0187,2026-11-18 13:00:00,chat,"My statement says Kitewire twice this month, is that right?"
+T0188,2026-11-18 14:00:00,email,Quick one: please cancel my broadband at the end of the month.
+T0189,2026-11-18 16:00:00,email,"quick one: wifi is really slow, only 3 mbps on a speed test."
+T0190,2026-11-18 21:00:00,chat,I need a VAT invoice for my home office expenses
+T0191,2026-11-18 22:00:00,email,I want to cancel my contract.
+T0192,2026-11-19 01:00:00,chat,I keep getting a DNS error on every website.
+T0193,2026-11-19 02:00:00,web form,"I'm moving house, how do I update my address?"
+T0194,2026-11-19 07:00:00,web form,"Please update my payment card, the direct debit failed. My solicitor has advised me to put this in writing"
+T0195,2026-11-19 11:00:00,email,I need a VAT invoice for my home office expenses.
+T0196,2026-11-19 12:00:00,email,I'm reporting this to Ofcom if I don't hear back today. I keep getting a DNS error on every website.
+T0197,2026-11-19 14:00:00,chat,When will my new router be delivered?
+T0198,2026-11-20 01:00:00,email,"I'm moving house, how do I update my address?"
+T0199,2026-11-20 02:00:00,web form,"i think there is a mistake on my bill, there is an extra charge of £38.50."
+T0200,2026-11-20 02:00:00,chat,Can't log in to pay my bill.
+T0201,2026-11-20 02:00:00,web form,Internet has been down since this morning.
+T0202,2026-11-20 05:00:00,web form,"Can you change the phone number on my account? I didn't place this order, I think someone is using my details."
+T0203,2026-11-20 07:00:00,email,can you give me my cancellation date in writing?
+T0204,2026-11-20 08:00:00,chat,What time slot is my installation on Wednesday?
+T0205,2026-11-20 10:00:00,email,If this isn't sorted I will go to the ombudsman. When will my new ruter be delivered?
+T0206,2026-11-20 11:00:00,web form,Nothing loads on any device since Saturday.
+T0207,2026-11-20 12:00:00,web form,I'd like to cancell my engineer appointment and pick a new date.
+T0208,2026-11-20 15:00:00,web form,"my wifi is slow and i'm thinking of upgrading, but first can you check the line?"
+T0209,2026-11-20 18:00:00,email,Can you give me my cancellation date in writing?
+T0210,2026-11-20 19:00:00,email,"My internet has been down for 12 days and I still got charged the full price, please fix it."
+T0211,2026-11-21 01:00:00,web form,"I want to set up two-step verification on my login. I got a text with a login code I never asked for, twice."
+T0212,2026-11-21 08:00:00,web form,Can you change the phone number on my account?
+T0213,2026-11-21 11:00:00,chat,My new place already has fibre from someone else so I'm done with Kitewire.
+T0214,2026-11-21 14:00:00,email,How do I change the email address on my account?
+T0215,2026-11-21 14:00:00,email,I'd like to upgrade to the Full Fibre 300 package.
+T0216,2026-11-21 18:00:00,email,What do I need to send back when I leave?
+T0217,2026-11-21 19:00:00,web form,There is a late payment fee on my bill but I paid on time.
+T0218,2026-11-21 21:00:00,email,"No complaint here, just a question: i'd like to upgrade to the 500 Mbps package"
+T0219,2026-11-21 21:00:00,email,Not a technical problem: I just need to change the account password.
+T0220,2026-11-22 01:00:00,email,Please cancel my broadband at the end of the month.
+T0221,2026-11-22 03:00:00,chat,i'd like to cancel my engineer appointment and pick a new date.
+T0222,2026-11-22 04:00:00,web form,What do I need to send back when I leave?
+T0223,2026-11-22 06:00:00,email,"Please update my payment card, the direct debit failed."
+T0224,2026-11-22 06:00:00,email,Nobody came on Thursday even though I took the day off work.
+T0225,2026-11-22 07:00:00,email,"Small thing, no rush: i need a VAT invoice for my home office expenses."
+T0226,2026-11-22 08:00:00,chat,Internet has been down since this morning.
+T0227,2026-11-22 11:00:00,chat,Please cancell my TV add-on.
+T0228,2026-11-22 12:00:00,chat,I forgot my password and the reset email never arrives.
+T0229,2026-11-22 13:00:00,web form,"Not urgent, but how do I change the email address on my account?"
+T0230,2026-11-22 14:00:00,web form,can't log in to pay my bill.
+T0231,2026-11-22 19:00:00,chat,"The internet is fine, I'd just like to know my contract end date before I leave."
+T0232,2026-11-22 20:00:00,web form,"my wifi is slow and i'm thinking of upgrading, but first can you check the line?"
+T0233,2026-11-22 22:00:00,web form,Can you give me my cancellation date in writing?
+T0234,2026-11-22 22:00:00,email,The router smells like burning and the plug is hot. I can't connect my tablet to the wifi.
+T0235,2026-11-22 22:00:00,email,my dad has dementia and uses video calls to see the family every day. how do i change who gets the marketing emails?
+T0236,2026-11-23 02:00:00,web form,"No complaints about the speed, I only want to change the email on my acount."
+T0237,2026-11-23 08:00:00,chat,"My wifi is slow and I'm thinking of upgrading, but first can you check the line?"
+T0238,2026-11-23 11:00:00,email,Internet has been down since this morning.
+T0239,2026-11-23 12:00:00,web form,My mum's care alarm relies on the internet and she lives alone. The connection drops whenever it rains.
+T0240,2026-11-23 12:00:00,web form,Nobody came on Saturday even though I took the day off work.
+T0241,2026-11-23 13:00:00,email,"I am disabled and housebound, and this is my only way to reach my doctors. The little box in the hall is blinking orange."
+T0242,2026-11-23 14:00:00,chat,"the ruter you sent is dead on arrival, please send a new one."
+T0243,2026-11-23 19:00:00,chat,I want to stop the Kitewire service at my old flat.
+T0244,2026-11-23 19:00:00,email,Can I add a wifi booster to my order?
+T0245,2026-11-23 21:00:00,web form,The engineer never came and now I've been billed for the installation
+T0246,2026-11-24 01:00:00,email,"I'd like something quicker than what I have now, what are my options? I'm reporting this to Ofcom if I don't hear back today."
+T0247,2026-11-24 02:00:00,web form,I was charged twice for my June bill
+T0248,2026-11-24 04:00:00,web form,"My bank says the payment bounced, what do I do now? My mum's care alarm relies on the internet and she lives alone."
+T0249,2026-11-24 09:00:00,email,Please cancel my broadband at the end of the month.
+T0250,2026-11-24 12:00:00,chat,you took £51 from my account on the 1st and again on the 1st.
+T0251,2026-11-24 14:00:00,email,"we are relocating to bristol next month, can the service come with us?"
+T0252,2026-11-24 15:00:00,chat,I'd like to end my contract when it finishes in January
+T0253,2026-11-24 16:00:00,chat,I want to cancel my contract.
+T0254,2026-11-24 17:00:00,chat,I want to stop the Kitewire service at my old flat.
+T0255,2026-11-24 19:00:00,chat,Someone has logged into my account and changed my email. The app keeps saying my details are wrong
+T0256,2026-11-24 21:00:00,email,I keep getting a DNS error on every website
+T0257,2026-11-25 00:00:00,email,pages just spin forever and then time out. i've spent five hours on hold over two weeks and it is still not fixed
+T0258,2026-11-25 11:00:00,web form,"Small thing, no rush: there is a late payment fee on my bill but I paid on time."
+T0259,2026-11-25 11:00:00,web form,Could you send me a copy of my invoice for August? My solicitor has advised me to put this in writing.
+T0260,2026-11-25 13:00:00,chat,"We are relocating to Derby next month, can the service come with us? I didn't place this order, I think someone is using my details."
+T0261,2026-11-25 16:00:00,web form,"Please update my payment card, the direct debit failed."
+T0262,2026-11-25 17:00:00,email,The little box in the hall is blinking orange. If this isn't sorted I will go to the ombudsman
+T0263,2026-11-25 17:00:00,email,Can't log in to pay my bill.
+T0264,2026-11-25 17:00:00,web form,There is a late payment fee on my bill but I paid on time.
+T0265,2026-11-25 21:00:00,web form,i'd like to upgrade to the 900 mbps package.
+T0266,2026-11-25 22:00:00,web form,My bill shows a charge for the ruter delivery but the router never arrived.
+T0267,2026-11-25 23:00:00,email,The app keeps saying my details are wrong.
+T0268,2026-11-26 00:00:00,web form,"I don't want to cancel, I just need to update my payment details."
+T0269,2026-11-26 06:00:00,chat,"i don't want to cancel, i just need to update my payment details."
+T0270,2026-11-26 09:00:00,chat,You took £64 from my account on the 5th and again on the 15th.
+T0271,2026-11-26 10:00:00,web form,How do I change the email address on my account?
+T0272,2026-11-26 10:00:00,chat,My internet keeps dropping every evening
+T0273,2026-11-26 10:00:00,email,My mum's care alarm relies on the internet and she lives alone. The app keeps saying my details are wrong.
+T0274,2026-11-26 10:00:00,email,My internt keeps dropping every evening.
+T0275,2026-11-26 12:00:00,chat,I want to set up two-step verification on my login.
+T0276,2026-11-26 14:00:00,chat,there is a late payment fee on my bill but i paid on time.
+T0277,2026-11-26 15:00:00,chat,I want to set up two-step verification on my login.
+T0278,2026-11-26 16:00:00,web form,I want to set up two-step verification on my login
+T0279,2026-11-27 01:00:00,web form,why has my monthly price gone up to £42?
+T0280,2026-11-27 07:00:00,web form,The website doesn't recognise me any more.
+T0281,2026-11-27 13:00:00,email,"I don't want to cancel, I just need to update my payment details."
+T0282,2026-11-27 13:00:00,chat,I want to stop the Kitewire service at my old flat.
+T0283,2026-11-27 13:00:00,chat,Can you give me my cancellation date in writing?
+T0284,2026-11-27 14:00:00,web form,"The website doesn't recognise me any more. I got a text with a login code I never asked for, twice"
+T0285,2026-11-27 16:00:00,email,Can't log in to pay my bill.
+T0286,2026-11-27 20:00:00,web form,"I'm moving house, how do I update my address?"
+T0287,2026-11-28 01:00:00,chat,The amount that came out of my bank is not what I signed up for.
+T0288,2026-11-28 01:00:00,chat,nothing loads on any device since thursday.
+T0289,2026-11-28 03:00:00,chat,"i don't want to cancel, i just need to update my payment details."
+T0290,2026-11-28 04:00:00,email,I'm moving to Derby; please cancel the old line and tell me if you cover the new address.
+T0291,2026-11-28 07:00:00,web form,I need a VAT invoice for my home office expenses.
+T0292,2026-11-28 07:00:00,chat,I want to order the TV add-on.
+T0293,2026-11-28 09:00:00,email,i'm reporting this to ofcom if i don't hear back today. pages just spin forever and then time out.
+T0294,2026-11-28 10:00:00,web form,"my wifi is slow and i'm thinking of upgrading, but first can you check the line?"
+T0295,2026-11-28 11:00:00,chat,The enginer never came and now I've been billed for the installation.
+T0296,2026-11-28 13:00:00,chat,Please add my partner as an account holder.
+T0297,2026-11-28 16:00:00,email,"Please don't cancell anything, I want to add the 1 Gig upgrade."
+T0298,2026-11-28 17:00:00,chat,I can't log in to my account.
+T0299,2026-11-28 23:00:00,chat,can i add a wifi booster to my order?
+T0300,2026-11-29 00:00:00,email,when will my new router be delivered?
+T0301,2026-11-29 00:00:00,email,Can you give me my cancellation date in writing?
+T0302,2026-11-29 01:00:00,web form,the router has a red light and there is no internt. the router smells like burning and the plug is hot.
+T0303,2026-11-29 12:00:00,web form,"The ruter is fine, it's the amount on my invoice that's wrong."
+T0304,2026-11-29 13:00:00,email,I'd like to upgrade to the 1 Gig package.
+T0305,2026-11-29 14:00:00,chat,Can you change the phone number on my acount?
+T0306,2026-11-29 18:00:00,chat,Your app won't let me in so I can't see why my bill went up.
+T0307,2026-11-29 21:00:00,web form,This is the fourth time I've contacted you about this. I'd like to upgrade to the Full Fibre 300 package
+T0308,2026-11-29 22:00:00,chat,Money left my acount but I thought this month was free with the offer. My dad has dementia and uses video calls to see the family every day.
+T0309,2026-11-29 23:00:00,chat,Can't log in to pay my bill
+T0310,2026-11-30 05:00:00,web form,My new place already has fibre from someone else so I'm done with Kitewire.
+T0311,2026-11-30 06:00:00,web form,"Please update my payment card, the direct debit failed."
+T0312,2026-11-30 06:00:00,chat,When will my new router be delivered?
+T0313,2026-11-30 07:00:00,web form,"i'm switching to another provider, please close my account."
+T0314,2026-11-30 07:00:00,email,What do I need to send back when I leave?
+T0315,2026-11-30 11:00:00,email,internet has been down since this morning.
+T0316,2026-11-30 11:00:00,chat,I got married and my surname has changed
+T0317,2026-11-30 11:00:00,chat,the amount that came out of my bank is not what i signed up for.
+T0318,2026-11-30 11:00:00,chat,I want to stop the Kitewire service at my old flat.
+T0319,2026-11-30 16:00:00,web form,i forgot my password and the reset email never arrives.
+T0320,2026-11-30 17:00:00,web form,"No complaints about the speed, I only want to change the email on my account"

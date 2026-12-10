@@ -1,0 +1,6 @@
+case_type,tickets,baseline_right_team,ai_right_team,ai_sent_to_triage,ai_wrong_team
+escalation,47,0.553,0.83,0.128,0.043
+indirect,52,0.231,0.808,0.077,0.115
+multi_issue,28,0.286,0.929,0.036,0.036
+plain,170,0.818,0.924,0.076,0.0
+trap,23,0.261,0.913,0.087,0.0
