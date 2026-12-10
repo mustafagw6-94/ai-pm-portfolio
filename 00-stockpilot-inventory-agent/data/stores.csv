@@ -1,0 +1,6 @@
+store_id,airport,city,country,retailer,avg_weekly_passengers,seasonality_profile,serving_warehouse
+LHR-T5,London Heathrow T5,London,UK,WHSmith,300000,hub,WH-UK
+CDG-2E,Paris Charles de Gaulle T2E,Paris,France,Lagardère Travel Retail,260000,hub,WH-EU
+FRA-T1,Frankfurt T1,Frankfurt,Germany,Gebr. Heinemann,240000,hub,WH-EU
+PMI-MAIN,Palma de Mallorca,Palma,Spain,Avolta,150000,leisure,WH-EU
+DUB-T2,Dublin T2,Dublin,Ireland,ARI (Aer Rianta International),110000,mixed,WH-UK

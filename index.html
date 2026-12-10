@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mustafa AI product portfolio</title>
+<meta name="claude:search" content="A product manager's portfolio of small AI products, each tested against a simple non-AI baseline. A chart compares baseline and AI results for every project, followed by case studies with problem, results, trade-offs and the product decision. Styled like a white page cut into green and pink blocks, like a medicine box label.">
+<meta name="description" content="AI product management portfolio: AI products tested against the simple alternative, with results, trade-offs and product decisions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a PM's evidence file, confident and exact
+   IDEA a medicine box label: every product states what it does, its dose (cost) and its side effects (limits)
+   PICTURE dumbbell chart of baseline vs AI for every project, drawn large under the title
+   COLOUR white ground, emerald #00a86b block, pale pink #ffd6e0 decision boxes, black ink; night #04140d
+   TYPE Schibsted Grotesk 800 for titles and figures, Schibsted Grotesk 400 for text
+   LAYOUT title band then full-width chart; project blocks below as boxed panels; stacks on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0f0d,#eaf5ef);--soft:light-dark(#4a5450,#a9bdb3);--line:light-dark(#0b0f0d,#cfe3d8);--hair:light-dark(#d9dfdc,#1f3a2e);--em:#00a86b;--emd:light-dark(#007a4e,#3fd39a);--pink:light-dark(#ffd6e0,#4a2430);--pinkink:light-dark(#3a0f1c,#ffe3ea);--panel:light-dark(#f4f7f5,#0a2219);--base:light-dark(#8c9691,#6f8579)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(28px,3.6vw,38px)}
+h3{font-size:20px;letter-spacing:-.01em}
+p{margin:0 0 12px;max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+nav b{font-weight:800;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;padding:6px 0}
+nav a:hover,nav a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.hero{border-bottom:2px solid var(--line)}
+.lede{font-size:19px;color:var(--soft);margin-top:14px;max-width:60ch}
+.chip{display:inline-block;background:var(--em);color:#fff;font-weight:700;font-size:14px;padding:4px 10px;border-radius:3px;margin-bottom:16px}
+.chart{margin-top:30px;border:2px solid var(--line)}
+.chart header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:14px 18px;background:var(--em);color:#fff}
+.chart header h3{font-size:18px}
+.key{display:flex;gap:18px;font-size:14px;font-weight:500;align-items:center}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.key .kb{background:#fff;opacity:.55}.key .ka{background:#fff;box-shadow:0 0 0 2px #04140d inset}
+.rows{padding:8px 18px 18px}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:6px 24px;align-items:center;padding:14px 0;border-bottom:1px solid var(--hair)}
+.row:last-child{border-bottom:0}
+.rl b{display:block;font-weight:700}
+.rl span{font-size:14px;color:var(--soft)}
+.track{position:relative;height:46px}
+.track::before{content:"";position:absolute;left:0;right:0;top:22px;height:2px;background:var(--hair)}
+.gap{position:absolute;top:19px;height:8px;background:var(--em);opacity:.35;border-radius:4px;transform-origin:left;animation:grow .9s ease-out both}
+.dot{position:absolute;top:13px;width:20px;height:20px;margin-left:-10px;border-radius:50%}
+.dot.b{background:var(--base)}
+.dot.a{background:var(--em);border:3px solid var(--ink)}
+.v{position:absolute;top:-4px;font-size:14px;font-weight:700;white-space:nowrap;transform:translateX(-50%)}
+.v.b{color:var(--soft);font-weight:500}
+.v.a{color:var(--emd);font-size:16px;font-weight:800}
+.axis{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:24px;font-size:13px;color:var(--soft);padding:0 18px 12px}
+.axis div{display:flex;justify-content:space-between}
+.note{font-size:14px;color:var(--soft);padding:0 18px 16px}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.gap{animation:none}}
+.method{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:2px solid var(--line);margin-top:22px}
+.method div{padding:16px;border-right:1px solid var(--hair)}
+.method div:last-child{border-right:0;background:var(--pink);color:var(--pinkink)}
+.method b{display:block;font-size:18px;font-weight:800;margin-bottom:4px}
+.method span{font-size:14.5px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.proj{border:2px solid var(--line);margin-top:40px}
+.ph{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 24px;padding:20px 22px;border-bottom:2px solid var(--line);align-items:start}
+.ph h3{font-size:clamp(24px,3vw,30px)}
+.ph .one{font-size:17px;color:var(--soft);margin:8px 0 0}
+.big{text-align:right}
+.big b{display:block;font-size:clamp(34px,5vw,48px);font-weight:800;line-height:1;color:var(--emd);white-space:nowrap}
+.big span{font-size:13.5px;color:var(--soft)}
+.pb{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.pb>div{padding:20px 22px}
+.pb>div+div{border-left:1px solid var(--hair)}
+.lbl{font-weight:700;font-size:15px;margin:18px 0 6px}
+.lbl:first-child{margin-top:0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--hair);vertical-align:top}
+th{font-weight:700;border-bottom:2px solid var(--line)}
+td.n,th.n{text-align:right;white-space:nowrap}
+td.ai{font-weight:800;color:var(--emd)}
+.dec{background:var(--pink);color:var(--pinkink);padding:16px 18px;border-radius:3px}
+.dec b{display:block;font-size:17px;font-weight:800;line-height:1.3;margin-bottom:8px}
+.dec ul{margin:0;padding-left:20px}
+.dec li{margin:3px 0}
+.lim{font-size:14.5px;color:var(--soft);border-top:1px solid var(--hair);margin-top:16px;padding-top:12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{font-size:13px;border:1px solid var(--hair);padding:2px 8px;border-radius:3px}
+.links{display:flex;flex-wrap:wrap;gap:10px;padding:14px 22px;border-top:2px solid var(--line);background:var(--panel)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid var(--line);font-weight:700;text-decoration:none;border-radius:3px;background:var(--bg)}
+.btn.p{background:var(--em);border-color:var(--em);color:#fff}
+.btn:hover,.btn:focus-visible{outline:3px solid var(--em);outline-offset:2px}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:0;border:2px solid var(--line);margin-top:22px}
+.next div{padding:16px;border-right:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.next b{display:block;font-weight:700}
+.next span{font-size:14.5px;color:var(--soft)}
+.next em{display:inline-block;font-style:normal;font-size:13px;font-weight:700;background:var(--pink);color:var(--pinkink);padding:1px 7px;border-radius:3px;margin-bottom:8px}
+.prin{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:22px}
+.prin div{border-top:4px solid var(--em);padding-top:12px}
+.prin b{display:block;font-size:18px;font-weight:800;margin-bottom:6px}
+footer{background:var(--em);color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{font-weight:700}
+footer p{margin:0}
+@media(max-width:900px){.method{grid-template-columns:repeat(2,minmax(0,1fr))}.method div{border-bottom:1px solid var(--hair)}.method div:last-child{grid-column:1/-1}.pb{grid-template-columns:minmax(0,1fr)}.pb>div+div{border-left:0;border-top:1px solid var(--hair)}.intro{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.row,.axis{grid-template-columns:minmax(0,1fr)}.axis>span{display:none}.ph{grid-template-columns:minmax(0,1fr)}.big{text-align:left}.prin{grid-template-columns:minmax(0,1fr)}table{font-size:13px}th,td{padding:6px 4px}nav b{width:100%}}
+@media print{nav,.links{display:none}body{font-size:12pt}.band{padding:16px 0}.proj{break-inside:avoid-page;margin-top:16px}.gap{animation:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="wrap">
+  <b>Mustafa · AI Product Manager</b>
+  <a href="#projects">Projects</a>
+  <a href="#method">How I work</a>
+  <a href="#next">Coming next</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<header class="band hero"><div class="wrap">
+  <span class="chip">AI product portfolio</span>
+  <h1>Every AI product here had to beat the simple alternative first</h1>
+  <p class="lede">I build small AI products end to end, measure them against what a team would do today without AI, and make the call: ship, don't ship, or ship with guardrails.</p>
+  <figure class="chart" style="margin-inline:0;margin-bottom:0">
+    <header><h3>Baseline vs AI, same test, same answer key</h3><div class="key"><span><i class="kb"></i>Simple baseline</span><span><i class="ka"></i>My AI product</span></div></header>
+    <div class="rows" id="rows"></div>
+    <div class="axis"><span></span><div><span>0%</span><span>50%</span><span>100%</span></div></div>
+    <p class="note">All three projects use synthetic data with planted answers, so every result can be checked. The 100% review score is an upper bound; each case study says what to expect on real data.</p>
+  </figure>
+</div></header>
+
+<section class="band" id="method" style="border-bottom:2px solid var(--line)"><div class="wrap">
+  <div class="intro">
+    <h2>Same five questions for every project</h2>
+    <p style="color:var(--soft)">The model is the easy part. The product work is choosing a fair baseline, measuring honestly, and deciding what the team should do with the result.</p>
+  </div>
+  <div class="method">
+    <div><b>Problem</b><span>Who has it and what it costs today, in hours, money or lost customers.</span></div>
+    <div><b>Prototype</b><span>A working app, built in days, with the design rules that matter for quality.</span></div>
+    <div><b>Baseline</b><span>The simple non-AI approach a team already uses. A fair bar, not a straw man.</span></div>
+    <div><b>Results</b><span>Side by side on one answer key, with cost, speed, trade-offs and limits.</span></div>
+    <div><b>Decision</b><span>Ship, don't ship or ship with guardrails, plus the launch test and success metrics.</span></div>
+  </div>
+  <div class="prin">
+    <div><b>AI recommends, people decide</b><span>No project lets the AI act alone: a PM approves the roadmap, a person approves every order.</span></div>
+    <div><b>Design for the failure</b><span>Each decision names how the AI goes wrong and the guardrail that catches it.</span></div>
+    <div><b>Honest numbers</b><span>Every result says where it may be optimistic and what real-data test would confirm it.</span></div>
+  </div>
+</div></section>
+
+<main class="band" id="projects"><div class="wrap">
+  <h2>Finished projects</h2>
+  <div id="plist"></div>
+</div></main>
+
+<section class="band" id="next" style="border-top:2px solid var(--line)"><div class="wrap">
+  <div class="intro">
+    <h2>Coming next</h2>
+    <p style="color:var(--soft)">Five more projects, built and judged the same way. Each will be added here when its results are in.</p>
+  </div>
+  <div class="next" id="nlist"></div>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap">
+  <div>
+    <h2 style="font-size:28px;margin-bottom:8px">Let's talk about the product decisions</h2>
+    <p>Code, data and full case studies for every project are on GitHub.</p>
+  </div>
+  <p><a href="https://github.com/mustafagw6-94">github.com/mustafagw6-94</a></p>
+</div></footer>
+
+<script>
+{
+// Change this if the GitHub repository gets a different name.
+const REPO = 'https://github.com/mustafagw6-94/ai-pm-portfolio/tree/main/';
+
+// Hero chart: one row per headline metric. b = baseline %, a = AI %.
+const CHART = [
+  {name:'StockPilot', metric:'Forecast accuracy (100% minus error)', b:34, a:84},
+  {name:'Customer Review Analysis', metric:'Theme tagged correctly', b:60, a:100, flag:'*'},
+  {name:'Smart FAQ Search', metric:'Right article shown first', b:48, a:70},
+  {name:'Smart FAQ Search', metric:'Right article in top 3', b:65, a:90}
+];
+
+// Finished projects. To add one: copy an entry, change the text, move it out of NEXT.
+const PROJECTS = [
+  {
+    id:'stockpilot', folder:'00-stockpilot-inventory-agent',
+    title:'StockPilot: AI inventory agent',
+    one:'Warns a travel retail brand 2 to 3 months before a product runs out at an airport store, explains why, and drafts the reorder for a person to approve.',
+    big:'84%', bigl:'forecast accuracy, vs 34% for the old rule',
+    tags:['AI agent','Claude with 4 tools','Forecasting','Streamlit'],
+    problem:'A brand selling perfume, beauty, liquor and chocolate in 5 European airport shops reorders from the last 4 weeks of sales. Orders take 6 to 8 weeks to arrive, so it runs out before every peak: 12.9% of demand is lost, about €2.2M a year.',
+    built:'A seasonal forecast (last year’s sales per 1,000 passengers × the passenger outlook), weekly stock projection with Critical, High and Watch alerts, and a Claude agent that briefs the account manager and drafts orders. It reads numbers only through tools and never sends an order.',
+    rows:[['Forecast error (WAPE, 13 weeks)','66.1%','16.2%'],['Stock-outs flagged 9 weeks early','no alerts','26 of 26'],['Reorders flagged before Christmas','n/a','€350k'],['Running cost','Free','Cents per question']],
+    trade:'The head start is the product: run on 7 Dec most alerts are too late (Critical); run on 5 Oct most were still fixable (High). The AI is the interface, not the maths. Risk: false alarms and over-trusted drafts.',
+    decision:'Pilot with one brand on real data for one season. A person approves every order.',
+    guard:['Go only if real-data error is under 30% and 80% of stock-outs are flagged 6+ weeks ahead','Agent may only quote numbers from its tools; 20 answers spot-checked a month','Log rejected alerts; tune safety stock if over 30% are rejected','Target: lost sales from 12.9% to under 6%'],
+    lim:'Synthetic data with a built-in problem, so the gap is cleaner than real life. 26 of 26 measures recall; some December alerts can’t be checked yet.'
+  },
+  {
+    id:'reviews', folder:'01-customer-review-analysis',
+    title:'Customer review analysis',
+    one:'Turns hundreds of app-store reviews into a ranked, evidence-backed product roadmap in minutes instead of hours.',
+    big:'100%*', bigl:'theme accuracy, vs 60% for keywords',
+    tags:['LLM classification','Claude Opus 5.5','Roadmap scoring','Streamlit'],
+    problem:'A fitness app PM gets hundreds of reviews a month. Reading and tagging 1,000 by hand takes 5.6 hours, so roadmaps get set on gut feel. Keyword searches are the usual shortcut, and they miscount.',
+    built:'Claude tags each of 237 reviews with a theme, sentiment and a specific issue ("Garmin not syncing since 5.2"). A score of recent mentions × pain × trend ranks themes into Now, Next and Later.',
+    rows:[['Theme accuracy','60%','100%*'],['Sentiment accuracy','77%','96%'],['Sync complaints found (of 36)','28','36'],['Roadmap "Now" correct','No','Yes'],['Cost per 1,000 reviews','$0','~$1 (Opus) / ~$0.03 (Haiku)']],
+    trade:'The keyword baseline still caught the #1 issue, but it sent the pricing problem driving cancellations to Next and over-counted one theme 3×. Claude costs about $1 per 1,000 reviews and is less explainable, so it needs spot-checks.',
+    decision:'Ship as a weekly "Voice of the Customer" report. AI recommends, the PM decides. Keep keywords as a free real-time alarm.',
+    guard:['Go only at 85%+ theme accuracy on 200 hand-labelled real reviews','Test Haiku; switch if within 3 points (30× cheaper)','PM spot-checks 25 tags a week; pause below 90% agreement','Target: weekly insight time from 5.6 hours to under 30 minutes'],
+    lim:'* Labels were made in the same session that wrote the synthetic reviews, so 100% is an upper bound. Expect it to drop on real reviews.'
+  },
+  {
+    id:'faq', folder:'02-smart-faq-search',
+    title:'Smart FAQ search',
+    one:'Helps customers find the right help article even when they don’t use the "right" words, so fewer of them contact support.',
+    big:'90%', bigl:'right article in top 3, vs 65% for keywords',
+    tags:['Semantic search','Local embeddings (WordLlama)','A/B test design','Streamlit'],
+    problem:'Customers type "money back when", articles say "When will I get my refund?". Keyword search misses, and each failed search that becomes a support contact costs about £4.',
+    built:'Each of 52 help articles is turned into an embedding that captures meaning; 206 test questions (short, typos, paraphrases, unanswerable) are matched by meaning. Free, offline, under 1 ms a search.',
+    rows:[['Right article first','48%','70%'],['Right article in top 3','65%','90%'],['Paraphrased questions right first','8%','37%'],['Unanswerable sent to support','52%','24%'],['Support contacts a month (est.)','4,200','2,384']],
+    trade:'Semantic search wins wherever customers use their own words, at no running cost. The new risk: it never says "I don’t know". Gift wrapping confidently returns "Can I return a gift?". A hybrid with keywords added complexity for no gain.',
+    decision:'Ship semantic search showing the top 3 results, "Contact support" always visible, via a 4-week A/B test. Don’t ship the hybrid.',
+    guard:['Go only at 80%+ top-3 accuracy on 500 real search-log questions','No single "instant answer" until right-first passes 85%','Weekly content-gap report turns misses into new articles','Estimated impact: about 1,800 fewer contacts a month, ~£87k a year'],
+    lim:'Questions and articles were written together and cut-offs tuned on the same set, so numbers are optimistic. Expect the gap to shrink on real traffic.'
+  }
+];
+
+const NEXT = [
+  ['Support ticket routing','AI routing vs rules, and when to hand off to a human'],
+  ['Conversation recap assistant','Summary accuracy, missing details and hallucinations'],
+  ['Movie recommendations','Personalised vs popularity ranking'],
+  ['Alt-text assistant','Generated image descriptions vs a simple baseline'],
+  ['Spam review queue','Detection accuracy vs human review capacity']
+];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+document.getElementById('rows').innerHTML = CHART.map(r => `
+  <div class="row">
+    <div class="rl"><b>${esc(r.name)}</b><span>${esc(r.metric)}</span></div>
+    <div class="track" role="img" aria-label="${esc(r.metric)}: baseline ${r.b}%, AI ${r.a}%">
+      <div class="gap" style="left:${r.b}%;width:${r.a - r.b}%"></div>
+      <div class="dot b" style="left:${r.b}%"></div>
+      <div class="dot a" style="left:${r.a}%"></div>
+      <span class="v b" style="left:${Math.max(r.b, 6)}%">${r.b}%</span>
+      <span class="v a" style="left:${Math.min(r.a, 95)}%">${r.a}%${r.flag || ''}</span>
+    </div>
+  </div>`).join('');
+
+document.getElementById('plist').innerHTML = PROJECTS.map(p => `
+  <article class="proj" id="${esc(p.id)}">
+    <div class="ph">
+      <div><h3>${esc(p.title)}</h3><p class="one">${esc(p.one)}</p>
+        <div class="tags">${p.tags.map(t => `<span>${esc(t)}</span>`).join('')}</div></div>
+      <div class="big"><b>${esc(p.big)}</b><span>${esc(p.bigl)}</span></div>
+    </div>
+    <div class="pb">
+      <div>
+        <p class="lbl">Problem</p><p>${esc(p.problem)}</p>
+        <p class="lbl">What I built</p><p>${esc(p.built)}</p>
+        <p class="lbl">Baseline vs AI</p>
+        <div class="scroll"><table><thead><tr><th>Measure</th><th class="n">Baseline</th><th class="n">AI</th></tr></thead>
+        <tbody>${p.rows.map(r => `<tr><td>${esc(r[0])}</td><td class="n">${esc(r[1])}</td><td class="n ai">${esc(r[2])}</td></tr>`).join('')}</tbody></table></div>
+      </div>
+      <div>
+        <p class="lbl">Trade-off</p><p>${esc(p.trade)}</p>
+        <p class="lbl">Product decision</p>
+        <div class="dec"><b>${esc(p.decision)}</b><ul>${p.guard.map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>
+        <p class="lim">${esc(p.lim)}</p>
+      </div>
+    </div>
+    <div class="links">
+      <a class="btn p" href="${REPO + p.folder}">Full case study</a>
+      <a class="btn" href="${REPO + p.folder}/app">Code</a>
+    </div>
+  </article>`).join('');
+
+document.getElementById('nlist').innerHTML = NEXT.map(n => `<div><em>Coming soon</em><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join('');
+}
+</script>
+</body>
+</html>

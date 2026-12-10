@@ -1,0 +1,62 @@
+{
+  "articles": 52,
+  "questions": 206,
+  "questions_with_answer": 181,
+  "questions_without_answer": 25,
+  "thresholds": {
+    "keyword": 3.41,
+    "semantic": 0.19,
+    "hybrid": 0.12
+  },
+  "keyword": {
+    "right_article_first": 0.475,
+    "right_article_in_top3": 0.652,
+    "zero_results": 20,
+    "paraphrase_right_first": 0.077,
+    "with_cutoff": {
+      "good_outcome": 0.466,
+      "right_first": 0.459,
+      "handed_off": 0.177,
+      "wrong_answer_shown": 0.365,
+      "no_answer_questions_caught": 0.52
+    },
+    "support_contacts_per_month_estimate": 4200
+  },
+  "semantic": {
+    "right_article_first": 0.702,
+    "right_article_in_top3": 0.895,
+    "zero_results": 0,
+    "paraphrase_right_first": 0.365,
+    "with_cutoff": {
+      "good_outcome": 0.646,
+      "right_first": 0.702,
+      "handed_off": 0.028,
+      "wrong_answer_shown": 0.271,
+      "no_answer_questions_caught": 0.24
+    },
+    "support_contacts_per_month_estimate": 2384
+  },
+  "hybrid": {
+    "right_article_first": 0.691,
+    "right_article_in_top3": 0.856,
+    "zero_results": 0,
+    "paraphrase_right_first": 0.365,
+    "with_cutoff": {
+      "good_outcome": 0.617,
+      "right_first": 0.691,
+      "handed_off": 0.0,
+      "wrong_answer_shown": 0.309,
+      "no_answer_questions_caught": 0.08
+    },
+    "support_contacts_per_month_estimate": 2472
+  },
+  "impact_estimate": {
+    "assumptions": {
+      "searches_per_month": 20000,
+      "contact_rate_if_failed": 0.4,
+      "cost_per_contact_gbp": 4.0
+    },
+    "contacts_avoided_per_month_semantic_vs_keyword": 1816,
+    "gbp_saved_per_year_semantic_vs_keyword": 87168
+  }
+}

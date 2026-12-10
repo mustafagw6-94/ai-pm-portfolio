@@ -1,0 +1,9 @@
+theme,total_mentions,recent_mentions,trend_x,pain,priority_score,rank,bucket
+wearable_sync,36,24,3.0,0.92,66.0,1,Now
+pricing_subscription,31,14,1.9,0.85,22.8,2,Now
+feature_request,22,10,1.92,0.66,12.7,3,Next
+workout_content,21,6,0.92,0.93,5.1,4,Next
+battery_performance,16,5,1.05,0.75,3.9,5,Later
+usability,17,5,0.96,0.79,3.8,6,Later
+crashes_bugs,25,6,0.73,0.8,3.5,7,Later
+account_login,15,4,0.84,0.87,2.9,8,Later

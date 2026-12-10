@@ -1,0 +1,238 @@
+review_id,date,platform,app_version,stars,text
+R0001,2026-06-01,Android,5.0,2,"Hard to navigate, I spend more time searching than training."
+R0002,2026-06-01,iOS,5.0,5,Great workouts and nice community.
+R0003,2026-06-02,iOS,5.0,3,"Love the workouts, but says my email isn't registered even though I pay for it. Support hasn't answered in a week."
+R0004,2026-06-02,Android,5.0,3,"Love the workouts, but drains my battery in an hour."
+R0005,2026-06-02,iOS,5.0,5,Worth every penny.
+R0006,2026-06-03,iOS,5.0,5,"Clean, simple and it just works. Keep it up."
+R0007,2026-06-03,iOS,5.0,1,"White screen on launch, have to kill it and reopen. Not acceptable for a paid app."
+R0008,2026-06-04,iOS,5.0,1,The watch and the app clearly aren't talking to each other. Fix this please.
+R0009,2026-06-04,iOS,5.0,1,Need more low-impact options for people with bad knees.
+R0010,2026-06-05,Android,5.0,5,Excellent variety of classes. Thank you!
+R0011,2026-06-08,iOS,5.0,1,Phone gets hot whenever the app is open. No other app does this.
+R0012,2026-06-09,iOS,5.0,2,Rest timer resets randomly which ruins the session. Reported it twice already. Fix this please.
+R0013,2026-06-10,iOS,5.0,4,Worth every penny.
+R0014,2026-06-11,Android,5.0,4,"Classes are fun, but my runs from the watch just don't show up anymore. Started after the latest update."
+R0015,2026-06-12,iOS,5.0,5,Helped me lose 8 kilos this year.
+R0016,2026-06-13,Android,5.0,4,"My daily habit now, highly recommend. Thank you!"
+R0017,2026-06-13,Android,5.0,5,Worth every penny.
+R0018,2026-06-14,Android,5.0,5,Helped me lose 8 kilos this year.
+R0019,2026-06-14,iOS,5.0,3,"Apple Health integration only imports steps, not my workouts. Started after the latest update. Not acceptable for a paid app."
+R0020,2026-06-14,iOS,5.0,2,Font is tiny and the buttons are too close together. The old version was much better.
+R0021,2026-06-18,iOS,5.0,5,Finally an app that keeps me consistent. Thank you!
+R0022,2026-06-20,iOS,5.0,1,"Can't log in, password reset email never arrives. Disappointed."
+R0023,2026-06-21,iOS,5.0,4,"The trainers are brilliant, however freezes halfway through a workout and I lose everything."
+R0024,2026-06-21,iOS,5.0,1,Kills my phone even running in the background.
+R0025,2026-06-21,Android,5.0,1,"Please refresh the routines, they're getting stale. Fix this please."
+R0026,2026-06-21,iOS,5.0,3,Been a loyal user for 3 years and same five yoga sessions for months now. Otherwise the app is solid.
+R0027,2026-06-24,iOS,5.0,2,"Classes are fun, but please refresh the routines, they're getting stale."
+R0028,2026-06-24,Android,5.0,5,Takes six taps to start a session now. The old version was much better.
+R0029,2026-06-25,Android,5.0,4,Would love a way to share plans with friends.
+R0030,2026-06-26,iOS,5.0,5,"My daily habit now, highly recommend."
+R0031,2026-06-26,Android,5.0,3,"Love the workouts, but keeps force closing on Android 15."
+R0032,2026-06-26,iOS,5.0,3,"Great app overall, but grandfather loyal users in, the increase is insulting. No email warning about the change either."
+R0033,2026-06-27,Android,5.0,1,Please let me export my data to a spreadsheet. Would happily pay for this. Very frustrating.
+R0034,2026-06-29,iOS,5.0,2,My card was billed twice this month.
+R0035,2026-06-29,Android,5.0,5,Great workouts and nice community.
+R0036,2026-07-03,iOS,5.0,1,Not worth the money anymore. Will cancel at renewal. Very frustrating.
+R0037,2026-07-03,iOS,5.0,1,Trainers are great but there are barely any strength programs. Otherwise the app is solid. Disappointed.
+R0038,2026-07-03,Android,5.0,3,Exercise library is tiny compared to other apps. Otherwise the app is solid. Very frustrating.
+R0039,2026-07-03,iOS,5.0,5,Got me back into running after years off.
+R0040,2026-07-04,iOS,5.0,3,"Did a 10k this morning and the app has no record of it, the watch does. Not acceptable for a paid app."
+R0041,2026-07-06,iOS,5.0,4,Been a loyal user for 3 years and why is the start button hidden under a scroll?
+R0042,2026-07-06,iOS,5.0,5,Helped me lose 8 kilos this year. Thank you!
+R0043,2026-07-07,Android,5.0,1,"White screen on launch, have to kill it and reopen. Disappointed."
+R0044,2026-07-08,iOS,5.0,1,Exercise library is tiny compared to other apps.
+R0045,2026-07-10,iOS,5.0,5,Helped me lose 8 kilos this year.
+R0046,2026-07-10,Android,5.0,1,"Apple Health integration only imports steps, not my workouts. Started after the latest update."
+R0047,2026-07-11,Android,5.0,2,Please let me export my data to a spreadsheet. Otherwise love it.
+R0048,2026-07-13,iOS,5.0,3,"The trainers are brilliant, however my Garmin stopped syncing with the app."
+R0049,2026-07-14,iOS,5.1,2,Been a loyal user for 3 years and lags so badly the videos stutter.
+R0050,2026-07-14,iOS,5.1,2,"The trainers are brilliant, however white screen on launch, have to kill it and reopen."
+R0051,2026-07-15,iOS,5.1,3,Keeps logging me out every day. Support hasn't answered in a week.
+R0052,2026-07-17,Android,5.1,2,Keeps force closing on Android 15. Happens on two different phones. Fix this please.
+R0053,2026-07-21,iOS,5.1,5,"My daily habit now, highly recommend. Keep it up."
+R0054,2026-07-21,Android,5.1,1,The interface is cluttered with ads for other plans.
+R0055,2026-07-21,Android,5.1,2,Lags so badly the videos stutter. No other app does this.
+R0056,2026-07-22,iOS,5.1,1,"Running plans jump in distance too fast, I got injured."
+R0057,2026-07-24,Android,5.1,4,"Great app overall, but the interface is cluttered with ads for other plans."
+R0058,2026-07-24,Android,5.1,5,Excellent variety of classes. Keep it up.
+R0059,2026-07-25,iOS,5.1,5,"Clean, simple and it just works. Thank you!"
+R0060,2026-07-26,Android,5.1,1,Not worth the money anymore. 1 star until it's fixed.
+R0061,2026-07-27,iOS,5.1,2,Wish I could use it without internet on hikes.
+R0062,2026-07-27,iOS,5.1,5,"Love the trainers, super motivating."
+R0063,2026-07-28,Android,5.1,5,"Clean, simple and it just works."
+R0064,2026-07-29,iOS,5.1,5,Great workouts and nice community.
+R0065,2026-07-29,iOS,5.1,5,Helped me lose 8 kilos this year.
+R0066,2026-07-29,iOS,5.1,5,Every update makes me enter my details again.
+R0067,2026-07-30,iOS,5.1,5,"Love the trainers, super motivating. Keep it up."
+R0068,2026-07-30,iOS,5.1,5,Finally an app that keeps me consistent. Keep it up.
+R0069,2026-07-30,iOS,5.1,1,"Can't log in, password reset email never arrives. Support hasn't answered in a week."
+R0070,2026-07-31,Android,5.1,4,"The trainers are brilliant, however freezes halfway through a workout and I lose everything."
+R0071,2026-08-01,iOS,5.1,1,Drains my battery in an hour. 1 star until it's fixed.
+R0072,2026-08-02,iOS,5.1,5,Excellent variety of classes.
+R0073,2026-08-02,iOS,5.1,2,Exercise library is tiny compared to other apps. Otherwise the app is solid.
+R0074,2026-08-03,iOS,5.1,1,"Sync is stuck on 'waiting for device' forever. Tried reinstalling, no luck."
+R0075,2026-08-03,iOS,5.1,1,"Please refresh the routines, they're getting stale. Very frustrating."
+R0076,2026-08-04,iOS,5.1,4,Helped me lose 8 kilos this year. Thank you!
+R0077,2026-08-05,Android,5.1,2,My card was billed twice this month.
+R0078,2026-08-06,iOS,5.1,5,Got me back into running after years off. Keep it up.
+R0079,2026-08-06,iOS,5.1,1,Love paying 50% more for the exact same app. Great move. No email warning about the change either.
+R0080,2026-08-07,iOS,5.1,2,"Running plans jump in distance too fast, I got injured. Disappointed."
+R0081,2026-08-08,iOS,5.1,1,Get an error message whenever I save a custom routine. Reported it twice already.
+R0082,2026-08-10,Android,5.1,4,Got me back into running after years off. Keep it up.
+R0083,2026-08-10,Android,5.1,2,"Please refresh the routines, they're getting stale. Otherwise the app is solid. Not acceptable for a paid app."
+R0084,2026-08-11,iOS,5.1,2,The timer just stops counting mid-set.
+R0085,2026-08-11,Android,5.1,5,"Love the trainers, super motivating. Keep it up."
+R0086,2026-08-13,Android,5.1,3,Wish I could use it without internet on hikes. Otherwise love it.
+R0087,2026-08-14,iOS,5.1,1,Keeps logging me out every day.
+R0088,2026-08-14,iOS,5.1,4,"The trainers are brilliant, however menus moved around after the redesign and nothing makes sense."
+R0089,2026-08-15,iOS,5.1,3,"Been a loyal user for 3 years and can't log in, password reset email never arrives. Support hasn't answered in a week."
+R0090,2026-08-15,iOS,5.1,5,Helped me lose 8 kilos this year. Keep it up.
+R0091,2026-08-16,Android,5.1,2,Can you add rest-day reminders? Very frustrating.
+R0092,2026-08-17,iOS,5.1,3,"Classes are fun, but phone is dead before I finish my long run. No other app does this."
+R0093,2026-08-18,iOS,5.1,4,Worth every penny.
+R0094,2026-08-18,iOS,5.1,4,"Classes are fun, but hard to navigate, I spend more time searching than training. The old version was much better."
+R0095,2026-08-20,Android,5.1,4,"Clean, simple and it just works."
+R0096,2026-08-21,iOS,5.1,2,Kills my phone even running in the background. Very frustrating.
+R0097,2026-08-22,iOS,5.1,5,Great workouts and nice community.
+R0098,2026-08-22,iOS,5.1,4,Best fitness app I've used.
+R0099,2026-08-22,iOS,5.1,3,"My runs from the watch just don't show up anymore. Tried reinstalling, no luck."
+R0100,2026-08-24,iOS,5.1,3,"Great app overall, but the app quits on its own when I switch to music."
+R0101,2026-08-25,iOS,5.1,1,The watch and the app clearly aren't talking to each other.
+R0102,2026-08-29,iOS,5.1,2,Why is the start button hidden under a scroll? Disappointed.
+R0103,2026-08-29,iOS,5.1,1,Rest timer resets randomly which ruins the session. Very frustrating.
+R0104,2026-08-29,iOS,5.1,2,Would love to download workouts for flights.
+R0105,2026-08-31,Android,5.1,5,Excellent variety of classes. Keep it up.
+R0106,2026-09-01,iOS,5.1,1,Super slow to load anything. Disappointed.
+R0107,2026-09-01,iOS,5.1,2,Every update makes me enter my details again.
+R0108,2026-09-03,iOS,5.1,5,Finally an app that keeps me consistent.
+R0109,2026-09-03,iOS,5.1,4,Great workouts and nice community.
+R0110,2026-09-03,iOS,5.1,3,Need an option to save classes for when I'm travelling. Would happily pay for this.
+R0111,2026-09-03,Android,5.1,5,Helped me lose 8 kilos this year. Keep it up.
+R0112,2026-09-04,iOS,5.1,5,Workouts recorded on my wrist vanish before they reach my phone. Disappointed.
+R0113,2026-09-06,iOS,5.1,3,"Been a loyal user for 3 years and white screen on launch, have to kill it and reopen."
+R0114,2026-09-07,iOS,5.1,1,"The new layout is confusing, can't find my saved workouts."
+R0115,2026-09-07,iOS,5.1,1,Lost two years of workout history after switching phones. Disappointed.
+R0116,2026-09-07,iOS,5.1,1,Half the plans are now behind a paywall. Not acceptable for a paid app.
+R0117,2026-09-08,Android,5.1,4,"Been a loyal user for 3 years and my workout history only updates if I reinstall, so the wearable link is useless. Tried reinstalling, no luck."
+R0118,2026-09-08,iOS,5.1,1,Exercise library is tiny compared to other apps. Fix this please.
+R0119,2026-09-09,iOS,5.1,1,Classes feel repetitive after the first month. Otherwise the app is solid.
+R0120,2026-09-10,iOS,5.1,2,"The trainers are brilliant, however lots of glitches since the last update. Reported it twice already."
+R0121,2026-09-11,iOS,5.1,4,"Classes are fun, but takes six taps to start a session now. The old version was much better."
+R0122,2026-09-12,iOS,5.1,3,"Love the workouts, but love paying 50% more for the exact same app. Great move."
+R0123,2026-09-13,iOS,5.1,1,"Exercise videos won't load, just spin forever. 1 star until it's fixed."
+R0124,2026-09-14,Android,5.1,2,Love paying 50% more for the exact same app. Great move. No email warning about the change either.
+R0125,2026-09-14,iOS,5.1,3,Been a loyal user for 3 years and charged me after I cancelled and support won't refund it.
+R0126,2026-09-14,Android,5.1,2,Keeps force closing on Android 15. Reported it twice already.
+R0127,2026-09-15,iOS,5.1,5,"Clean, simple and it just works."
+R0128,2026-09-15,Android,5.1,4,Wish I could use it without internet on hikes. Would happily pay for this.
+R0129,2026-09-16,iOS,5.1,2,My card was billed twice this month. Not acceptable for a paid app.
+R0130,2026-09-17,iOS,5.1,1,Tried to cancel and the app hides the option three menus deep.
+R0131,2026-09-17,Android,5.1,2,Where did the history tab go? The old version was much better.
+R0132,2026-09-17,iOS,5.1,1,Have to unpair and re-pair my Fitbit before every session. Fix this please.
+R0133,2026-09-18,iOS,5.1,4,"Great app overall, but love paying 50% more for the exact same app. Great move."
+R0134,2026-09-19,iOS,5.1,1,Tried to cancel and the app hides the option three menus deep.
+R0135,2026-09-20,iOS,5.1,5,Finally an app that keeps me consistent.
+R0136,2026-09-22,iOS,5.1,3,Would love to download workouts for flights.
+R0137,2026-09-22,Android,5.1,5,Best fitness app I've used. Thank you!
+R0138,2026-09-25,iOS,5.1,2,Love paying 50% more for the exact same app. Great move. Very frustrating.
+R0139,2026-09-25,Android,5.1,3,"Great app overall, but my progress was wiped after the account merge. Support hasn't answered in a week."
+R0140,2026-09-26,iOS,5.1,1,Not worth the money anymore.
+R0141,2026-09-26,iOS,5.1,4,Finally an app that keeps me consistent.
+R0142,2026-09-29,Android,5.1,2,Need an option to save classes for when I'm travelling.
+R0143,2026-09-29,Android,5.1,3,"The trainers are brilliant, however lags so badly the videos stutter."
+R0144,2026-09-30,iOS,5.1,4,"Classes are fun, but same five yoga sessions for months now. Otherwise the app is solid."
+R0145,2026-10-01,iOS,5.1,4,"The trainers are brilliant, however exercise videos won't load, just spin forever. Reported it twice already."
+R0146,2026-10-01,iOS,5.1,3,"The trainers are brilliant, however kills my phone even running in the background. No other app does this."
+R0147,2026-10-02,iOS,5.1,2,Charged me after I cancelled and support won't refund it. Looking at alternatives.
+R0148,2026-10-02,iOS,5.1,2,Signed in with Apple and it created a brand new empty account. Support hasn't answered in a week. Very frustrating.
+R0149,2026-10-03,iOS,5.1,1,Lots of glitches since the last update. Not acceptable for a paid app.
+R0150,2026-10-04,iOS,5.1,2,Please let me export my data to a spreadsheet. Very frustrating.
+R0151,2026-10-05,iOS,5.1,2,Rest timer resets randomly which ruins the session. Very frustrating.
+R0152,2026-10-07,Android,5.2,5,"Grandfather loyal users in, the increase is insulting. Looking at alternatives. 1 star until it's fixed."
+R0153,2026-10-07,Android,5.2,1,Please let me export my data to a spreadsheet. Otherwise love it. Very frustrating.
+R0154,2026-10-07,iOS,5.2,1,"Did a 10k this morning and the app has no record of it, the watch does. Tried reinstalling, no luck."
+R0155,2026-10-07,iOS,5.2,3,Three weeks of rides missing because the tracker data never arrived. Started after the latest update.
+R0156,2026-10-08,iOS,5.2,2,My runs from the watch just don't show up anymore. Started after the latest update.
+R0157,2026-10-08,iOS,5.2,3,"Love the workouts, but the app quits on its own when I switch to music."
+R0158,2026-10-08,Android,5.2,4,Can you add rest-day reminders?
+R0159,2026-10-08,Android,5.2,3,"Great app overall, but my Garmin stopped syncing with the app. Since 5.2 it's been useless."
+R0160,2026-10-09,iOS,5.2,2,"Gym has no wifi, so I can't load anything. Let us download sessions. Would happily pay for this."
+R0161,2026-10-10,Android,5.2,2,Bluetooth connection to my watch drops every few minutes. Since 5.2 it's been useless. Not acceptable for a paid app.
+R0162,2026-10-10,iOS,5.2,2,Pairing my watch fails every single time.
+R0163,2026-10-10,iOS,5.2,5,Helped me lose 8 kilos this year.
+R0164,2026-10-13,Android,5.2,2,"Hard to navigate, I spend more time searching than training. Fix this please."
+R0165,2026-10-13,Android,5.2,3,"Love the workouts, but fantastic, another hike in the monthly fee. Cancelled. No email warning about the change either."
+R0166,2026-10-14,Android,5.2,2,Classes feel repetitive after the first month. Otherwise the app is solid. 1 star until it's fixed.
+R0167,2026-10-14,Android,5.2,3,Heart rate data from my band never comes through now. Started after the latest update.
+R0168,2026-10-15,iOS,5.2,1,Tried to cancel and the app hides the option three menus deep.
+R0169,2026-10-17,iOS,5.2,5,"Love the trainers, super motivating. Keep it up."
+R0170,2026-10-18,iOS,5.2,4,"The trainers are brilliant, however exercise videos won't load, just spin forever. Reported it twice already."
+R0171,2026-10-18,iOS,5.2,2,The subscription went from 7.99 to 11.99 with no new features.
+R0172,2026-10-19,iOS,5.2,4,"The trainers are brilliant, however font is tiny and the buttons are too close together. The old version was much better."
+R0173,2026-10-20,iOS,5.2,4,Been a loyal user for 3 years and tried to cancel and the app hides the option three menus deep.
+R0174,2026-10-20,iOS,5.2,4,Worth every penny. Keep it up.
+R0175,2026-10-20,iOS,5.2,5,"Love the trainers, super motivating. Keep it up."
+R0176,2026-10-21,iOS,5.2,5,Helped me lose 8 kilos this year. Thank you!
+R0177,2026-10-22,iOS,5.2,2,"Love the workouts, but super slow to load anything."
+R0178,2026-10-23,iOS,5.2,2,"Battery usage is ridiculous, 40% in one run."
+R0179,2026-10-23,iOS,5.2,1,Heart rate data from my band never comes through now.
+R0180,2026-10-23,Android,5.2,5,Tried to cancel and the app hides the option three menus deep. Not acceptable for a paid app.
+R0181,2026-10-24,iOS,5.2,5,"Clean, simple and it just works. Keep it up."
+R0182,2026-10-24,Android,5.2,2,"My workout history only updates if I reinstall, so the wearable link is useless. Since 5.2 it's been useless."
+R0183,2026-10-24,iOS,5.2,2,Keeps logging me out every day. Not acceptable for a paid app.
+R0184,2026-10-27,Android,5.2,2,Need more low-impact options for people with bad knees. Otherwise the app is solid.
+R0185,2026-10-27,iOS,5.2,2,The watch and the app clearly aren't talking to each other. Started after the latest update.
+R0186,2026-10-29,Android,5.2,3,"Gym has no wifi, so I can't load anything. Let us download sessions. Otherwise love it."
+R0187,2026-10-29,iOS,5.2,4,"Love the workouts, but charged me after I cancelled and support won't refund it."
+R0188,2026-10-30,iOS,5.2,2,Three weeks of rides missing because the tracker data never arrived. Since 5.2 it's been useless.
+R0189,2026-10-31,Android,5.2,1,Exercise library is tiny compared to other apps.
+R0190,2026-11-01,iOS,5.2,1,Can't justify 12 a month when free YouTube workouts exist. 1 star until it's fixed.
+R0191,2026-11-01,Android,5.2,1,Lots of glitches since the last update.
+R0192,2026-11-02,iOS,5.2,1,Add offline downloads and this is a 5-star app. Otherwise love it. Fix this please.
+R0193,2026-11-02,Android,5.2,2,Lost two years of workout history after switching phones.
+R0194,2026-11-02,iOS,5.2,2,Bluetooth connection to my watch drops every few minutes. Since 5.2 it's been useless.
+R0195,2026-11-03,iOS,5.2,1,Classes feel repetitive after the first month.
+R0196,2026-11-03,iOS,5.2,4,"Great app overall, but keeps logging me out every day."
+R0197,2026-11-05,iOS,5.2,2,"The new layout is confusing, can't find my saved workouts."
+R0198,2026-11-05,iOS,5.2,1,Half the plans are now behind a paywall. Fix this please.
+R0199,2026-11-05,Android,5.2,1,The app quits on its own when I switch to music.
+R0200,2026-11-06,Android,5.2,5,Worth every penny. Thank you!
+R0201,2026-11-07,iOS,5.2,5,Got me back into running after years off. Thank you!
+R0202,2026-11-07,iOS,5.2,2,Pairing my watch fails every single time. Worked fine until recently.
+R0203,2026-11-08,iOS,5.2,1,Bluetooth connection to my watch drops every few minutes. Since 5.2 it's been useless.
+R0204,2026-11-09,iOS,5.2,4,"Classes are fun, but kills my phone even running in the background."
+R0205,2026-11-09,Android,5.2,2,The beginner plans are way too hard for actual beginners. Otherwise the app is solid. 1 star until it's fixed.
+R0206,2026-11-09,iOS,5.2,1,"Please add an offline mode, I train in a basement gym with no signal. Would happily pay for this. Very frustrating."
+R0207,2026-11-09,Android,5.2,1,Love paying 50% more for the exact same app. Great move.
+R0208,2026-11-09,Android,5.2,4,Great workouts and nice community.
+R0209,2026-11-10,iOS,5.2,2,"The trainers are brilliant, however kills my phone even running in the background."
+R0210,2026-11-10,iOS,5.2,1,Keeps logging me out every day.
+R0211,2026-11-10,iOS,5.2,1,"Running plans jump in distance too fast, I got injured. Otherwise the app is solid."
+R0212,2026-11-11,iOS,5.2,2,Wish I could use it without internet on hikes. Would happily pay for this. Fix this please.
+R0213,2026-11-11,Android,5.2,5,Great workouts and nice community. Thank you!
+R0214,2026-11-12,Android,5.2,3,My runs from the watch just don't show up anymore. Fix this please.
+R0215,2026-11-12,Android,5.2,4,"Great app overall, but sync is stuck on 'waiting for device' forever. Since 5.2 it's been useless."
+R0216,2026-11-13,Android,5.2,1,My Garmin stopped syncing with the app. Since 5.2 it's been useless. Not acceptable for a paid app.
+R0217,2026-11-13,Android,5.2,2,"Exercise videos won't load, just spin forever. Not acceptable for a paid app."
+R0218,2026-11-13,iOS,5.2,3,"Fantastic, another hike in the monthly fee. Cancelled. No email warning about the change either. Disappointed."
+R0219,2026-11-13,iOS,5.2,5,Helped me lose 8 kilos this year.
+R0220,2026-11-15,Android,5.2,4,Been a loyal user for 3 years and have to unpair and re-pair my Fitbit before every session. Since 5.2 it's been useless.
+R0221,2026-11-16,iOS,5.2,2,Phone is dead before I finish my long run. No other app does this.
+R0222,2026-11-16,iOS,5.2,2,The watch and the app clearly aren't talking to each other.
+R0223,2026-11-17,iOS,5.2,4,"Love the workouts, but why is the start button hidden under a scroll?"
+R0224,2026-11-17,Android,5.2,3,"Was a happy member for years, the new price pushed me out. Looking at alternatives. 1 star until it's fixed."
+R0225,2026-11-17,iOS,5.2,3,"The trainers are brilliant, however my card was billed twice this month. Looking at alternatives."
+R0226,2026-11-19,iOS,5.2,3,Why is the start button hidden under a scroll? The old version was much better.
+R0227,2026-11-20,Android,5.2,2,My Garmin stopped syncing with the app. Since 5.2 it's been useless. 1 star until it's fixed.
+R0228,2026-11-21,iOS,5.2,2,Keeps force closing on Android 15. Reported it twice already.
+R0229,2026-11-23,iOS,5.2,1,Heart rate data from my band never comes through now. Not acceptable for a paid app.
+R0230,2026-11-24,iOS,5.2,1,Heart rate data from my band never comes through now. Since 5.2 it's been useless. Not acceptable for a paid app.
+R0231,2026-11-25,Android,5.2,2,Workouts recorded on my wrist vanish before they reach my phone. Since 5.2 it's been useless.
+R0232,2026-11-25,iOS,5.2,5,"Did a 10k this morning and the app has no record of it, the watch does. Not acceptable for a paid app."
+R0233,2026-11-27,Android,5.2,4,"Please add an offline mode, I train in a basement gym with no signal."
+R0234,2026-11-29,iOS,5.2,2,Need an option to save classes for when I'm travelling.
+R0235,2026-11-29,iOS,5.2,3,"The trainers are brilliant, however way too expensive now for what you get. Will cancel at renewal."
+R0236,2026-11-29,iOS,5.2,4,Finally an app that keeps me consistent. Keep it up.
+R0237,2026-11-30,iOS,5.2,3,Would love to download workouts for flights. Otherwise love it.

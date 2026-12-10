@@ -1,0 +1,128 @@
+review_id,date,stars,text,gold_theme,base_theme,ai_theme,gold_sentiment,base_sentiment,ai_sentiment
+R0002,2026-06-01,5,Great workouts and nice community.,praise,workout_content,praise,positive,positive,positive
+R0003,2026-06-02,3,"Love the workouts, but says my email isn't registered even though I pay for it. Support hasn't answered in a week.",account_login,workout_content,account_login,mixed,mixed,mixed
+R0005,2026-06-02,5,Worth every penny.,praise,pricing_subscription,praise,positive,positive,positive
+R0007,2026-06-03,1,"White screen on launch, have to kill it and reopen. Not acceptable for a paid app.",crashes_bugs,unclassified,crashes_bugs,negative,negative,negative
+R0009,2026-06-04,1,Need more low-impact options for people with bad knees.,workout_content,unclassified,workout_content,negative,negative,negative
+R0010,2026-06-05,5,Excellent variety of classes. Thank you!,praise,workout_content,praise,positive,positive,positive
+R0012,2026-06-09,2,Rest timer resets randomly which ruins the session. Reported it twice already. Fix this please.,crashes_bugs,unclassified,crashes_bugs,negative,negative,negative
+R0013,2026-06-10,4,Worth every penny.,praise,pricing_subscription,praise,positive,positive,positive
+R0014,2026-06-11,4,"Classes are fun, but my runs from the watch just don't show up anymore. Started after the latest update.",wearable_sync,wearable_sync,wearable_sync,mixed,positive,mixed
+R0017,2026-06-13,5,Worth every penny.,praise,pricing_subscription,praise,positive,positive,positive
+R0019,2026-06-14,3,"Apple Health integration only imports steps, not my workouts. Started after the latest update. Not acceptable for a paid app.",wearable_sync,workout_content,wearable_sync,negative,mixed,negative
+R0023,2026-06-21,4,"The trainers are brilliant, however freezes halfway through a workout and I lose everything.",crashes_bugs,workout_content,crashes_bugs,mixed,positive,mixed
+R0024,2026-06-21,1,Kills my phone even running in the background.,battery_performance,unclassified,battery_performance,negative,negative,negative
+R0027,2026-06-24,2,"Classes are fun, but please refresh the routines, they're getting stale.",workout_content,workout_content,workout_content,mixed,negative,mixed
+R0028,2026-06-24,5,Takes six taps to start a session now. The old version was much better.,usability,praise,usability,negative,positive,negative
+R0029,2026-06-25,4,Would love a way to share plans with friends.,feature_request,workout_content,feature_request,mixed,positive,mixed
+R0031,2026-06-26,3,"Love the workouts, but keeps force closing on Android 15.",crashes_bugs,workout_content,crashes_bugs,mixed,mixed,mixed
+R0032,2026-06-26,3,"Great app overall, but grandfather loyal users in, the increase is insulting. No email warning about the change either.",pricing_subscription,account_login,pricing_subscription,mixed,mixed,mixed
+R0035,2026-06-29,5,Great workouts and nice community.,praise,workout_content,praise,positive,positive,positive
+R0037,2026-07-03,1,Trainers are great but there are barely any strength programs. Otherwise the app is solid. Disappointed.,workout_content,workout_content,workout_content,negative,negative,mixed
+R0038,2026-07-03,3,Exercise library is tiny compared to other apps. Otherwise the app is solid. Very frustrating.,workout_content,workout_content,workout_content,negative,mixed,mixed
+R0040,2026-07-04,3,"Did a 10k this morning and the app has no record of it, the watch does. Not acceptable for a paid app.",wearable_sync,wearable_sync,wearable_sync,negative,mixed,negative
+R0041,2026-07-06,4,Been a loyal user for 3 years and why is the start button hidden under a scroll?,usability,usability,usability,mixed,positive,mixed
+R0043,2026-07-07,1,"White screen on launch, have to kill it and reopen. Disappointed.",crashes_bugs,unclassified,crashes_bugs,negative,negative,negative
+R0046,2026-07-10,1,"Apple Health integration only imports steps, not my workouts. Started after the latest update.",wearable_sync,workout_content,wearable_sync,negative,negative,negative
+R0047,2026-07-11,2,Please let me export my data to a spreadsheet. Otherwise love it.,feature_request,feature_request,feature_request,mixed,negative,mixed
+R0049,2026-07-14,2,Been a loyal user for 3 years and lags so badly the videos stutter.,battery_performance,battery_performance,battery_performance,mixed,negative,mixed
+R0050,2026-07-14,2,"The trainers are brilliant, however white screen on launch, have to kill it and reopen.",crashes_bugs,workout_content,crashes_bugs,mixed,negative,mixed
+R0051,2026-07-15,3,Keeps logging me out every day. Support hasn't answered in a week.,account_login,account_login,account_login,negative,mixed,negative
+R0054,2026-07-21,1,The interface is cluttered with ads for other plans.,usability,workout_content,usability,negative,negative,negative
+R0057,2026-07-24,4,"Great app overall, but the interface is cluttered with ads for other plans.",usability,workout_content,usability,mixed,positive,mixed
+R0058,2026-07-24,5,Excellent variety of classes. Keep it up.,praise,workout_content,praise,positive,positive,positive
+R0061,2026-07-27,2,Wish I could use it without internet on hikes.,feature_request,feature_request,feature_request,mixed,negative,mixed
+R0062,2026-07-27,5,"Love the trainers, super motivating.",praise,workout_content,praise,positive,positive,positive
+R0064,2026-07-29,5,Great workouts and nice community.,praise,workout_content,praise,positive,positive,positive
+R0066,2026-07-29,5,Every update makes me enter my details again.,account_login,praise,account_login,negative,positive,negative
+R0067,2026-07-30,5,"Love the trainers, super motivating. Keep it up.",praise,workout_content,praise,positive,positive,positive
+R0070,2026-07-31,4,"The trainers are brilliant, however freezes halfway through a workout and I lose everything.",crashes_bugs,workout_content,crashes_bugs,mixed,positive,mixed
+R0072,2026-08-02,5,Excellent variety of classes.,praise,workout_content,praise,positive,positive,positive
+R0073,2026-08-02,2,Exercise library is tiny compared to other apps. Otherwise the app is solid.,workout_content,workout_content,workout_content,negative,negative,mixed
+R0079,2026-08-06,1,Love paying 50% more for the exact same app. Great move. No email warning about the change either.,pricing_subscription,account_login,pricing_subscription,negative,negative,negative
+R0084,2026-08-11,2,The timer just stops counting mid-set.,crashes_bugs,unclassified,crashes_bugs,negative,negative,negative
+R0085,2026-08-11,5,"Love the trainers, super motivating. Keep it up.",praise,workout_content,praise,positive,positive,positive
+R0088,2026-08-14,4,"The trainers are brilliant, however menus moved around after the redesign and nothing makes sense.",usability,usability,usability,mixed,positive,mixed
+R0092,2026-08-17,3,"Classes are fun, but phone is dead before I finish my long run. No other app does this.",battery_performance,workout_content,battery_performance,mixed,mixed,mixed
+R0093,2026-08-18,4,Worth every penny.,praise,pricing_subscription,praise,positive,positive,positive
+R0094,2026-08-18,4,"Classes are fun, but hard to navigate, I spend more time searching than training. The old version was much better.",usability,workout_content,usability,mixed,positive,mixed
+R0096,2026-08-21,2,Kills my phone even running in the background. Very frustrating.,battery_performance,unclassified,battery_performance,negative,negative,negative
+R0097,2026-08-22,5,Great workouts and nice community.,praise,workout_content,praise,positive,positive,positive
+R0099,2026-08-22,3,"My runs from the watch just don't show up anymore. Tried reinstalling, no luck.",wearable_sync,wearable_sync,wearable_sync,negative,mixed,negative
+R0103,2026-08-29,1,Rest timer resets randomly which ruins the session. Very frustrating.,crashes_bugs,unclassified,crashes_bugs,negative,negative,negative
+R0104,2026-08-29,2,Would love to download workouts for flights.,feature_request,workout_content,feature_request,mixed,negative,mixed
+R0105,2026-08-31,5,Excellent variety of classes. Keep it up.,praise,workout_content,praise,positive,positive,positive
+R0107,2026-09-01,2,Every update makes me enter my details again.,account_login,unclassified,account_login,negative,negative,negative
+R0109,2026-09-03,4,Great workouts and nice community.,praise,workout_content,praise,positive,positive,positive
+R0110,2026-09-03,3,Need an option to save classes for when I'm travelling. Would happily pay for this.,feature_request,workout_content,feature_request,mixed,mixed,mixed
+R0112,2026-09-04,5,Workouts recorded on my wrist vanish before they reach my phone. Disappointed.,wearable_sync,workout_content,wearable_sync,negative,positive,negative
+R0113,2026-09-06,3,"Been a loyal user for 3 years and white screen on launch, have to kill it and reopen.",crashes_bugs,unclassified,crashes_bugs,mixed,mixed,mixed
+R0115,2026-09-07,1,Lost two years of workout history after switching phones. Disappointed.,account_login,workout_content,account_login,negative,negative,negative
+R0117,2026-09-08,4,"Been a loyal user for 3 years and my workout history only updates if I reinstall, so the wearable link is useless. Tried reinstalling, no luck.",wearable_sync,wearable_sync,wearable_sync,mixed,positive,mixed
+R0119,2026-09-09,1,Classes feel repetitive after the first month. Otherwise the app is solid.,workout_content,pricing_subscription,workout_content,negative,negative,mixed
+R0120,2026-09-10,2,"The trainers are brilliant, however lots of glitches since the last update. Reported it twice already.",crashes_bugs,workout_content,crashes_bugs,mixed,negative,mixed
+R0121,2026-09-11,4,"Classes are fun, but takes six taps to start a session now. The old version was much better.",usability,workout_content,usability,mixed,positive,mixed
+R0122,2026-09-12,3,"Love the workouts, but love paying 50% more for the exact same app. Great move.",pricing_subscription,workout_content,pricing_subscription,mixed,mixed,mixed
+R0124,2026-09-14,2,Love paying 50% more for the exact same app. Great move. No email warning about the change either.,pricing_subscription,account_login,pricing_subscription,negative,negative,negative
+R0128,2026-09-15,4,Wish I could use it without internet on hikes. Would happily pay for this.,feature_request,feature_request,feature_request,mixed,positive,mixed
+R0130,2026-09-17,1,Tried to cancel and the app hides the option three menus deep.,pricing_subscription,usability,pricing_subscription,negative,negative,negative
+R0131,2026-09-17,2,Where did the history tab go? The old version was much better.,usability,unclassified,usability,negative,negative,negative
+R0133,2026-09-18,4,"Great app overall, but love paying 50% more for the exact same app. Great move.",pricing_subscription,praise,pricing_subscription,mixed,positive,mixed
+R0134,2026-09-19,1,Tried to cancel and the app hides the option three menus deep.,pricing_subscription,usability,pricing_subscription,negative,negative,negative
+R0136,2026-09-22,3,Would love to download workouts for flights.,feature_request,workout_content,feature_request,mixed,mixed,mixed
+R0138,2026-09-25,2,Love paying 50% more for the exact same app. Great move. Very frustrating.,pricing_subscription,unclassified,pricing_subscription,negative,negative,negative
+R0142,2026-09-29,2,Need an option to save classes for when I'm travelling.,feature_request,workout_content,feature_request,mixed,negative,mixed
+R0143,2026-09-29,3,"The trainers are brilliant, however lags so badly the videos stutter.",battery_performance,workout_content,battery_performance,mixed,mixed,mixed
+R0144,2026-09-30,4,"Classes are fun, but same five yoga sessions for months now. Otherwise the app is solid.",workout_content,workout_content,workout_content,mixed,positive,mixed
+R0145,2026-10-01,4,"The trainers are brilliant, however exercise videos won't load, just spin forever. Reported it twice already.",crashes_bugs,workout_content,crashes_bugs,mixed,positive,mixed
+R0146,2026-10-01,3,"The trainers are brilliant, however kills my phone even running in the background. No other app does this.",battery_performance,workout_content,battery_performance,mixed,mixed,mixed
+R0151,2026-10-05,2,Rest timer resets randomly which ruins the session. Very frustrating.,crashes_bugs,unclassified,crashes_bugs,negative,negative,negative
+R0152,2026-10-07,5,"Grandfather loyal users in, the increase is insulting. Looking at alternatives. 1 star until it's fixed.",pricing_subscription,praise,pricing_subscription,negative,positive,negative
+R0153,2026-10-07,1,Please let me export my data to a spreadsheet. Otherwise love it. Very frustrating.,feature_request,feature_request,feature_request,negative,negative,mixed
+R0155,2026-10-07,3,Three weeks of rides missing because the tracker data never arrived. Started after the latest update.,wearable_sync,wearable_sync,wearable_sync,negative,mixed,negative
+R0157,2026-10-08,3,"Love the workouts, but the app quits on its own when I switch to music.",crashes_bugs,workout_content,crashes_bugs,mixed,mixed,mixed
+R0158,2026-10-08,4,Can you add rest-day reminders?,feature_request,feature_request,feature_request,mixed,positive,mixed
+R0160,2026-10-09,2,"Gym has no wifi, so I can't load anything. Let us download sessions. Would happily pay for this.",feature_request,feature_request,feature_request,mixed,negative,mixed
+R0166,2026-10-14,2,Classes feel repetitive after the first month. Otherwise the app is solid. 1 star until it's fixed.,workout_content,pricing_subscription,workout_content,negative,negative,negative
+R0167,2026-10-14,3,Heart rate data from my band never comes through now. Started after the latest update.,wearable_sync,unclassified,wearable_sync,negative,mixed,negative
+R0168,2026-10-15,1,Tried to cancel and the app hides the option three menus deep.,pricing_subscription,usability,pricing_subscription,negative,negative,negative
+R0169,2026-10-17,5,"Love the trainers, super motivating. Keep it up.",praise,workout_content,praise,positive,positive,positive
+R0170,2026-10-18,4,"The trainers are brilliant, however exercise videos won't load, just spin forever. Reported it twice already.",crashes_bugs,workout_content,crashes_bugs,mixed,positive,mixed
+R0172,2026-10-19,4,"The trainers are brilliant, however font is tiny and the buttons are too close together. The old version was much better.",usability,workout_content,usability,mixed,positive,mixed
+R0173,2026-10-20,4,Been a loyal user for 3 years and tried to cancel and the app hides the option three menus deep.,pricing_subscription,usability,pricing_subscription,mixed,positive,mixed
+R0174,2026-10-20,4,Worth every penny. Keep it up.,praise,pricing_subscription,praise,positive,positive,positive
+R0175,2026-10-20,5,"Love the trainers, super motivating. Keep it up.",praise,workout_content,praise,positive,positive,positive
+R0177,2026-10-22,2,"Love the workouts, but super slow to load anything.",battery_performance,workout_content,battery_performance,mixed,negative,mixed
+R0179,2026-10-23,1,Heart rate data from my band never comes through now.,wearable_sync,unclassified,wearable_sync,negative,negative,negative
+R0180,2026-10-23,5,Tried to cancel and the app hides the option three menus deep. Not acceptable for a paid app.,pricing_subscription,usability,pricing_subscription,negative,positive,negative
+R0184,2026-10-27,2,Need more low-impact options for people with bad knees. Otherwise the app is solid.,workout_content,unclassified,workout_content,negative,negative,mixed
+R0187,2026-10-29,4,"Love the workouts, but charged me after I cancelled and support won't refund it.",pricing_subscription,pricing_subscription,pricing_subscription,mixed,positive,mixed
+R0190,2026-11-01,1,Can't justify 12 a month when free YouTube workouts exist. 1 star until it's fixed.,pricing_subscription,workout_content,pricing_subscription,negative,negative,negative
+R0192,2026-11-02,1,Add offline downloads and this is a 5-star app. Otherwise love it. Fix this please.,feature_request,feature_request,feature_request,negative,negative,mixed
+R0193,2026-11-02,2,Lost two years of workout history after switching phones.,account_login,workout_content,account_login,negative,negative,negative
+R0195,2026-11-03,1,Classes feel repetitive after the first month.,workout_content,pricing_subscription,workout_content,negative,negative,negative
+R0196,2026-11-03,4,"Great app overall, but keeps logging me out every day.",account_login,account_login,account_login,mixed,positive,mixed
+R0200,2026-11-06,5,Worth every penny. Thank you!,praise,pricing_subscription,praise,positive,positive,positive
+R0204,2026-11-09,4,"Classes are fun, but kills my phone even running in the background.",battery_performance,workout_content,battery_performance,mixed,positive,mixed
+R0207,2026-11-09,1,Love paying 50% more for the exact same app. Great move.,pricing_subscription,unclassified,pricing_subscription,negative,negative,negative
+R0208,2026-11-09,4,Great workouts and nice community.,praise,workout_content,praise,positive,positive,positive
+R0209,2026-11-10,2,"The trainers are brilliant, however kills my phone even running in the background.",battery_performance,workout_content,battery_performance,mixed,negative,mixed
+R0211,2026-11-10,1,"Running plans jump in distance too fast, I got injured. Otherwise the app is solid.",workout_content,workout_content,workout_content,negative,negative,mixed
+R0212,2026-11-11,2,Wish I could use it without internet on hikes. Would happily pay for this. Fix this please.,feature_request,feature_request,feature_request,negative,negative,mixed
+R0213,2026-11-11,5,Great workouts and nice community. Thank you!,praise,workout_content,praise,positive,positive,positive
+R0214,2026-11-12,3,My runs from the watch just don't show up anymore. Fix this please.,wearable_sync,wearable_sync,wearable_sync,negative,mixed,negative
+R0215,2026-11-12,4,"Great app overall, but sync is stuck on 'waiting for device' forever. Since 5.2 it's been useless.",wearable_sync,wearable_sync,wearable_sync,mixed,positive,mixed
+R0218,2026-11-13,3,"Fantastic, another hike in the monthly fee. Cancelled. No email warning about the change either. Disappointed.",pricing_subscription,pricing_subscription,pricing_subscription,negative,mixed,negative
+R0220,2026-11-15,4,Been a loyal user for 3 years and have to unpair and re-pair my Fitbit before every session. Since 5.2 it's been useless.,wearable_sync,wearable_sync,wearable_sync,mixed,positive,mixed
+R0221,2026-11-16,2,Phone is dead before I finish my long run. No other app does this.,battery_performance,unclassified,battery_performance,negative,negative,negative
+R0223,2026-11-17,4,"Love the workouts, but why is the start button hidden under a scroll?",usability,workout_content,usability,mixed,positive,mixed
+R0224,2026-11-17,3,"Was a happy member for years, the new price pushed me out. Looking at alternatives. 1 star until it's fixed.",pricing_subscription,pricing_subscription,pricing_subscription,negative,mixed,negative
+R0225,2026-11-17,3,"The trainers are brilliant, however my card was billed twice this month. Looking at alternatives.",pricing_subscription,workout_content,pricing_subscription,mixed,mixed,mixed
+R0226,2026-11-19,3,Why is the start button hidden under a scroll? The old version was much better.,usability,usability,usability,negative,mixed,negative
+R0229,2026-11-23,1,Heart rate data from my band never comes through now. Not acceptable for a paid app.,wearable_sync,unclassified,wearable_sync,negative,negative,negative
+R0230,2026-11-24,1,Heart rate data from my band never comes through now. Since 5.2 it's been useless. Not acceptable for a paid app.,wearable_sync,unclassified,wearable_sync,negative,negative,negative
+R0231,2026-11-25,2,Workouts recorded on my wrist vanish before they reach my phone. Since 5.2 it's been useless.,wearable_sync,workout_content,wearable_sync,negative,negative,negative
+R0232,2026-11-25,5,"Did a 10k this morning and the app has no record of it, the watch does. Not acceptable for a paid app.",wearable_sync,wearable_sync,wearable_sync,negative,positive,negative
+R0233,2026-11-27,4,"Please add an offline mode, I train in a basement gym with no signal.",feature_request,feature_request,feature_request,mixed,positive,mixed
+R0234,2026-11-29,2,Need an option to save classes for when I'm travelling.,feature_request,workout_content,feature_request,mixed,negative,mixed
+R0237,2026-11-30,3,Would love to download workouts for flights. Otherwise love it.,feature_request,workout_content,feature_request,mixed,mixed,mixed

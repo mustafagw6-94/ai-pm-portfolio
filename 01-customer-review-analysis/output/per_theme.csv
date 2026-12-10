@@ -1,0 +1,10 @@
+theme,gold_count,base_recall,base_precision,ai_recall,ai_precision
+wearable_sync,36,0.78,1.0,1.0,1.0
+crashes_bugs,25,0.4,1.0,1.0,1.0
+pricing_subscription,31,0.52,0.64,1.0,1.0
+workout_content,21,0.76,0.23,1.0,1.0
+usability,17,0.53,0.64,1.0,1.0
+battery_performance,16,0.44,1.0,1.0,1.0
+account_login,15,0.67,0.77,1.0,1.0
+feature_request,22,0.68,1.0,1.0,1.0
+praise,54,0.59,0.89,1.0,1.0

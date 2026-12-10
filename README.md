@@ -1,0 +1,44 @@
+# AI Product Management Portfolio · Mustafa
+
+Small AI products, each built end to end and judged the same way. The question in every project is not "can AI do it?" but **"is it measurably better than the simple alternative, at what cost, and what should the product team do about it?"**
+
+**Website version:** open [`index.html`](index.html), or the GitHub Pages link once it is published.
+
+## Results at a glance
+
+| # | Project | Simple alternative | AI result | Decision |
+|---|---|---|---|---|
+| 00 | [StockPilot: AI Inventory Agent](00-stockpilot-inventory-agent/) | "Last 4 weeks" reorder rule: 34% forecast accuracy | **84%** forecast accuracy; flagged 26 of 26 stock-outs 9 weeks early | Pilot with one brand; a person approves every order |
+| 01 | [Customer Review Analysis](01-customer-review-analysis/) | Keyword rules + star ratings: 60% theme accuracy, wrong roadmap | **100%** theme accuracy (upper bound), right roadmap | Ship as a weekly PM report; AI recommends, PM decides |
+| 02 | [Smart FAQ Search](02-smart-faq-search/) | Keyword search: right article first 48% | **70%** right first, **90%** in top 3 | Ship top 3 results via A/B test; "Contact support" always visible |
+
+All data is synthetic, with known answers planted so every result can be checked. Each case study says what would change on real data.
+
+## How every project is written
+
+1. **Problem**: who has it and what it costs today
+2. **Prototype**: what was built
+3. **Baseline**: the simple non-AI approach it has to beat
+4. **Results**: measured side by side, with trade-offs and limitations
+5. **Product decision**: ship, don't ship, or ship with guardrails
+
+## All projects
+
+| # | Project | Comparison | Status |
+|---|---|---|---|
+| 00 | [StockPilot: AI Inventory Agent](00-stockpilot-inventory-agent/) | Seasonal forecast + Claude agent vs "last 4 weeks" rule | ✅ Done |
+| 01 | [Customer Review Analysis](01-customer-review-analysis/) | Claude tagging vs keyword rules + stars → roadmap | ✅ Done |
+| 02 | [Smart FAQ Search](02-smart-faq-search/) | Semantic vs keyword search for a help centre | ✅ Done |
+| 03 | Support Ticket Routing | AI routing vs rules; when to hand off to a human | Coming soon |
+| 04 | Conversation Recap Assistant | Summary accuracy, missing details, hallucinations | Coming soon |
+| 05 | Movie Recommendation System | Personalised vs popularity ranking | Coming soon |
+| 06 | Alt-Text Assistant | Generated image descriptions vs a simple baseline | Coming soon |
+| 07 | Spam Review Queue | Detection accuracy vs human review capacity | Coming soon |
+
+**Stack:** Python, Claude (Anthropic API), a local embedding model (WordLlama) and Streamlit. Every project's demo runs without an API key.
+
+## Adding a project
+
+1. Copy [`_template/CASE_STUDY_TEMPLATE.md`](_template/CASE_STUDY_TEMPLATE.md) into a new `NN-project-name/` folder as `README.md`, and add a `RUN.md`.
+2. Update both tables above.
+3. In `index.html`, find the `PROJECTS` list near the bottom, copy one entry, and change its text. Move the project out of the `NEXT` list.

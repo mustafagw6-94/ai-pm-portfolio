@@ -1,0 +1,207 @@
+question_id,question,gold_faq_id,question_type,keyword_top3,keyword_score,semantic_top3,semantic_score,hybrid_top3,hybrid_score,keyword_outcome,keyword_rank1_correct,keyword_top3_correct,semantic_outcome,semantic_rank1_correct,semantic_top3_correct,hybrid_outcome,hybrid_rank1_correct,hybrid_top3_correct
+Q001,my refnd is less than i epxected,F26,typo,F26|F01|F02,9.3319,F26|F22|F28,0.3882,F26|F22|F28,0.5051,right_first,True,True,right_first,True,True,right_first,True,True
+Q002,How do I return an item?,F20,keyword,F19|F20|F21,5.0598,F20|F19|F21,0.8305,F20|F19|F21,0.7055,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q003,build furniture,F47,short,F47|F44|F10,2.9903,F47|F44|F10,0.3321,F47|F44|F10,0.3072,handed_off,True,True,right_first,True,True,right_first,True,True
+Q004,faulty,F45,short,F45|F01|F02,3.7578,F45|F07|F37,0.3736,F45|F07|F37,0.3555,right_first,True,True,right_first,True,True,right_first,True,True
+Q005,trial,F43,short,F43|F01|F02,6.6986,F43|F29|F30,0.613,F43|F29|F30,0.5966,right_first,True,True,right_first,True,True,right_first,True,True
+Q006,What payment methods do you accept?,F27,keyword,F27|F31|F28,13.0565,F27|F28|F30,0.8033,F27|F28|F31,0.8623,right_first,True,True,right_first,True,True,right_first,True,True
+Q007,"My aunt bought me a jumper I don't like, can I give it back?",F24,paraphrase,F46|F17|F26,4.6097,F26|F22|F24,0.318,F46|F26|F22,0.2942,wrong_answer,False,False,wrong_answer,False,True,wrong_answer,False,False
+Q008,cheaper elsewhere,F33,short,,0.0,F33|F32|F52,0.2583,F33|F32|F52,0.1808,handed_off,False,False,right_first,True,True,right_first,True,True
+Q009,Can I change the size on my order?,F03,keyword,F03|F23|F04,8.6328,F03|F02|F04,0.7316,F03|F02|F04,0.7279,right_first,True,True,right_first,True,True,right_first,True,True
+Q010,My bank shows two identical amounts for one purchase,F29,paraphrase,F29|F22|F28,7.3966,F33|F29|F06,0.2871,F29|F33|F22,0.3542,right_first,True,True,wrong_answer,False,True,right_first,True,True
+Q011,Do you have a student discount?,F52,keyword,F52|F01|F02,13.0205,F52|F33|F09,0.8651,F52|F33|F09,0.9056,right_first,True,True,right_first,True,True,right_first,True,True
+Q012,How can I track my order?,F01,keyword,F01|F14|F04,5.4926,F01|F04|F03,0.8563,F01|F04|F14,0.7367,right_first,True,True,right_first,True,True,right_first,True,True
+Q013,My parcel says delivered but I haven't received it,F13,keyword,F13|F12|F18,14.1642,F13|F04|F12,0.7791,F13|F12|F04,0.8454,right_first,True,True,right_first,True,True,right_first,True,True
+Q014,can i ceck out witout an account?,F40,typo,F40|F38|F46,5.72,F40|F38|F36,0.2488,F40|F38|F46,0.3171,right_first,True,True,right_first,True,True,right_first,True,True
+Q015,ways to pay,F27,short,F30|F25|F27,4.2799,F27|F30|F25,0.4185,F27|F30|F25,0.3781,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q016,update email,F35,short,F39|F35|F04,3.8707,F35|F39|F04,0.5369,F35|F39|F04,0.4701,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q017,Can I check out without an account?,F40,keyword,F40|F38|F05,12.9783,F40|F38|F36,0.7653,F40|F38|F36,0.8357,right_first,True,True,right_first,True,True,right_first,True,True
+Q018,do you offer an assembbly servcie?,F47,typo,F47|F33|F23,3.7687,F47|F52|F12,0.3287,F47|F33|F52,0.3243,right_first,True,True,right_first,True,True,right_first,True,True
+Q019,My promo code isn't working,F50,keyword,F50|F49|F10,11.7568,F50|F49|F22,0.7534,F50|F49|F22,0.8213,right_first,True,True,right_first,True,True,right_first,True,True
+Q020,Can I order by phone?,NONE,no_answer,F02|F09|F05,1.4319,F02|F03|F05,0.5713,F02|F03|F05,0.4357,correct_no_match,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q021,hacked,F38,short,,0.0,F37|F16|F34,0.2436,F37|F16|F34,0.1705,handed_off,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q022,still waiting,F14,short,F13|F39|F29,5.1172,F13|F14|F10,0.1899,F13|F14|F10,0.2608,wrong_answer,False,False,handed_off,False,True,wrong_answer,False,True
+Q023,Do you offer gift wrapping?,NONE,no_answer,F24|F51|F47,4.9152,F24|F33|F51,0.5992,F24|F51|F33,0.5423,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q024,vat,F32,short,F32|F08|F01,5.7929,F32|F08|F51,0.6009,F32|F08|F51,0.5654,right_first,True,True,right_first,True,True,right_first,True,True
+Q025,How do I make a warranty claim?,F45,keyword,F45|F44|F01,15.1021,F45|F44|F08,0.7796,F45|F44|F08,0.8457,right_first,True,True,right_first,True,True,right_first,True,True
+Q026,Do you offer an assembly service?,F47,keyword,F47|F33|F23,14.6639,F47|F33|F12,0.798,F47|F33|F12,0.8586,right_first,True,True,right_first,True,True,right_first,True,True
+Q027,i recevied the wronng item,F07,typo,F17|F19|F21,2.1307,F08|F07|F24,0.3817,F08|F07|F20,0.2672,handed_off,False,False,wrong_answer,False,True,wrong_answer,False,True
+Q028,"These jeans are too small, can I swap them for a bigger pair?",F23,paraphrase,F48|F01|F02,3.6805,F23|F33|F24,0.231,F23|F48|F33,0.1617,wrong_answer,False,False,right_first,True,True,right_first,True,True
+Q029,Is there a ShopNest credit card?,NONE,no_answer,F27|F51|F31,5.1465,F31|F51|F27,0.3475,F31|F51|F27,0.331,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q030,buy now pay later,F30,short,F30|F25|F27,4.2799,F25|F30|F33,0.3744,F30|F25|F27,0.3545,right_first,True,True,wrong_answer,False,True,right_first,True,True
+Q031,my proo code isn't workign,F50,typo,F49|F50|F20,5.3489,F50|F49|F38,0.5047,F50|F49|F20,0.4636,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q032,Do you do interior design consultations?,NONE,no_answer,,0.0,F12|F47|F24,0.1924,F12|F47|F24,0.1347,correct_no_match,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q033,Do you have a loyalty points scheme?,NONE,no_answer,F16|F25|F48,3.4057,F16|F33|F52,0.2386,F16|F25|F33,0.2522,correct_no_match,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q034,Can I grab my package from a shop near work instead of home?,F16,paraphrase,F02|F10|F16,3.6063,F16|F21|F25,0.3505,F16|F25|F50,0.3304,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q035,card not working,F28,short,F50|F51|F31,4.1856,F31|F51|F50,0.4732,F31|F51|F50,0.4189,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q036,"I sent the parcel back a week ago, where's my money?",F22,paraphrase,F17|F46|F22,5.6695,F13|F05|F02,0.4505,F13|F46|F22,0.393,wrong_answer,False,True,wrong_answer,False,False,wrong_answer,False,True
+Q037,When will my stuff turn up if I buy today?,F10,paraphrase,F37|F01|F02,3.535,F46|F22|F14,0.3365,F46|F22|F14,0.2356,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q038,"I picked the wrong colour by mistake just now, can I fix that?",F03,paraphrase,F07|F23|F16,5.0663,F07|F45|F03,0.4977,F07|F23|F03,0.475,wrong_answer,False,False,wrong_answer,False,True,wrong_answer,False,True
+Q039,I want to stop paying the monthly fee for free delivery,F42,paraphrase,F30|F25|F11,6.1308,F11|F25|F43,0.592,F11|F25|F43,0.5459,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q040,restock,F46,short,F46|F01|F02,3.6805,F46|F37|F21,0.313,F46|F37|F21,0.3111,right_first,True,True,right_first,True,True,right_first,True,True
+Q041,Where do I type in my discount?,F49,paraphrase,F52|F01|F02,6.2586,F52|F51|F36,0.5192,F52|F51|F36,0.5199,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q042,What is NestPlus?,F41,keyword,F41|F42|F43,3.6002,F41|F42|F43,0.8058,F41|F42|F43,0.6541,right_first,True,True,right_first,True,True,right_first,True,True
+Q043,I need proof of purchase with VAT for my company expenses,F08,paraphrase,F08|F44|F32,8.4354,F32|F08|F44,0.4903,F32|F08|F44,0.488,right_first,True,True,wrong_answer,False,True,wrong_answer,False,True
+Q044,Is shipping free or do I pay extra?,F11,paraphrase,F25|F30|F27,11.3258,F25|F11|F18,0.6495,F25|F11|F30,0.7378,wrong_answer,False,False,wrong_answer,False,True,wrong_answer,False,True
+Q045,Is there a free trial of NestPlus?,F43,keyword,F43|F41|F25,12.8404,F43|F41|F42,0.887,F43|F41|F42,0.9209,right_first,True,True,right_first,True,True,right_first,True,True
+Q046,Can I add a note for the courier?,NONE,no_answer,F08|F45|F49,2.9261,F15|F27|F03,0.2346,F25|F04|F15,0.1907,correct_no_match,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q047,do your prooducts come with a wraranty?,F44,typo,F44|F46|F01,5.1805,F44|F45|F26,0.3807,F44|F46|F45,0.396,right_first,True,True,right_first,True,True,right_first,True,True
+Q048,Are you hiring? How do I apply for a job?,NONE,no_answer,F52|F01|F02,3.9227,F48|F35|F45,0.1892,F52|F48|F35,0.1692,wrong_answer,False,False,correct_no_match,False,False,wrong_answer,False,False
+Q049,Tracking shows it arrived but there's nothing at my door,F13,paraphrase,F14|F01|F17,4.7868,F01|F06|F14,0.5194,F01|F14|F17,0.4722,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q050,do you deilver internatonally?,F12,typo,,0.0,F12|F18|F48,0.3853,F12|F18|F48,0.2697,handed_off,False,False,right_first,True,True,right_first,True,True
+Q051,Is there a minimum order value?,F09,keyword,F09|F50|F02,13.0848,F09|F06|F02,0.8776,F09|F02|F06,0.9143,right_first,True,True,right_first,True,True,right_first,True,True
+Q052,"I got an email saying my purchase was called off, what happened?",F05,paraphrase,F39|F13|F35,6.417,F05|F39|F35,0.3861,F39|F05|F35,0.4109,wrong_answer,False,False,right_first,True,True,wrong_answer,False,True
+Q053,What size is the king bed frame?,NONE,no_answer,F23|F03|F01,5.0663,F10|F23|F01,0.146,F23|F03|F10,0.22,wrong_answer,False,False,correct_no_match,False,False,wrong_answer,False,False
+Q054,My account is locked,F37,keyword,F37|F36|F03,7.7519,F37|F38|F34,0.8939,F37|F38|F36,0.8195,right_first,True,True,right_first,True,True,right_first,True,True
+Q055,How many days do I have to send something back?,F19,paraphrase,F46|F29|F14,4.6097,F10|F22|F19,0.4562,F10|F22|F19,0.3688,wrong_answer,False,False,wrong_answer,False,True,wrong_answer,False,True
+Q056,Do you deliver on weekends?,F18,keyword,F18|F12|F13,10.4946,F18|F12|F10,0.8718,F18|F12|F10,0.8726,right_first,True,True,right_first,True,True,right_first,True,True
+Q057,Can I reserve an item and pay later in store?,NONE,no_answer,F30|F25|F27,4.2799,F40|F31|F27,0.3461,F30|F27|F25,0.3213,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q058,It was supposed to come on Tuesday and it's now Friday,F14,paraphrase,F44|F46|F01,5.1805,F18|F10|F13,0.307,F46|F18|F44,0.2314,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q059,How do I become an affiliate?,NONE,no_answer,,0.0,F08|F49|F20,0.1685,F08|F49|F20,0.118,correct_no_match,False,False,correct_no_match,False,False,correct_no_match,False,False
+Q060,Box came with only two of the three things I bought,F06,paraphrase,F26|F12|F49,5.8676,F07|F17|F44,0.1965,F26|F49|F07,0.1802,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q061,Do you offer price matching?,F33,keyword,F33|F47|F28,15.5333,F33|F32|F11,0.8634,F33|F47|F32,0.9044,right_first,True,True,right_first,True,True,right_first,True,True
+Q062,"It's cheaper on another website, will you lower yours?",F33,paraphrase,,0.0,F33|F52|F46,0.2382,F33|F52|F46,0.1667,handed_off,False,False,right_first,True,True,right_first,True,True
+Q063,Do you sell refurbished laptops?,NONE,no_answer,,0.0,F44|F03|F06,0.3385,F44|F03|F06,0.237,correct_no_match,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q064,How much does delivery cost?,F11,keyword,F11|F25|F15,12.7646,F11|F10|F18,0.8815,F11|F10|F25,0.917,right_first,True,True,right_first,True,True,right_first,True,True
+Q065,My card keeps getting rejected at checkout,F28,paraphrase,F44|F51|F31,3.6805,F51|F31|F28,0.4329,F51|F31|F28,0.3914,wrong_answer,False,False,wrong_answer,False,True,wrong_answer,False,True
+Q066,Is it safe to save my card?,F31,keyword,F31|F13|F51,12.1818,F31|F51|F48,0.8451,F31|F51|F40,0.8916,right_first,True,True,right_first,True,True,right_first,True,True
+Q067,"I'm only home in the mornings, can I pick when it comes?",F15,paraphrase,F12|F16|F41,3.5148,F16|F09|F15,0.2366,F16|F12|F25,0.2506,wrong_answer,False,False,wrong_answer,False,True,wrong_answer,False,False
+Q068,How do I get an invoice for my order?,F08,keyword,F08|F32|F02,6.4851,F08|F01|F02,0.7053,F08|F01|F02,0.6559,right_first,True,True,right_first,True,True,right_first,True,True
+Q069,double charge,F29,short,F09|F02|F01,3.4359,F29|F25|F11,0.4631,F29|F25|F09,0.3242,wrong_answer,False,False,right_first,True,True,right_first,True,True
+Q070,Do I need to spend a certain amount before I can buy?,F09,paraphrase,F50|F17|F08,3.4006,F09|F33|F52,0.3365,F09|F33|F49,0.2356,handed_off,False,False,right_first,True,True,right_first,True,True
+Q071,The discount I got in the email won't apply,F50,paraphrase,F52|F39|F35,10.1813,F52|F39|F35,0.5287,F52|F39|F35,0.6246,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q072,marked delivered not here,F13,short,F13|F18|F12,8.192,F13|F10|F18,0.3831,F13|F18|F12,0.4729,right_first,True,True,right_first,True,True,right_first,True,True
+Q073,click and collect,F16,short,F16|F39|F01,8.6994,F16|F39|F01,0.31,F16|F39|F01,0.4345,right_first,True,True,right_first,True,True,right_first,True,True
+Q074,I want you to remove all my data and close everything,F36,paraphrase,F23|F31|F32,3.535,F36|F39|F31,0.4644,F36|F31|F38,0.3251,wrong_answer,False,False,right_first,True,True,right_first,True,True
+Q075,How do I contact the press office?,NONE,no_answer,F28|F01|F02,3.2171,F35|F39|F51,0.3317,F35|F39|F51,0.2322,correct_no_match,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q076,non returnable,F21,short,,0.0,F19|F24|F20,0.4757,F19|F24|F20,0.333,handed_off,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q077,my parcel says delivereed but i hvaen't received it,F13,typo,F13|F07|F24,10.5153,F13|F04|F12,0.5899,F13|F04|F12,0.6758,right_first,True,True,right_first,True,True,right_first,True,True
+Q078,Do you sell groceries?,NONE,no_answer,,0.0,F33|F44|F46,0.2601,F33|F44|F46,0.182,correct_no_match,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q079,shipping time,F10,short,F15|F25|F01,5.7861,F10|F15|F25,0.5517,F15|F25|F10,0.4823,wrong_answer,False,False,right_first,True,True,wrong_answer,False,True
+Q080,parcel status,F01,short,F52|F13|F12,3.9227,F13|F02|F05,0.5425,F13|F12|F02,0.4574,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q081,Do you have a referral code for friends?,NONE,no_answer,F49|F50|F20,5.3489,F49|F50|F47,0.3893,F49|F50|F47,0.4062,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q082,How do I change my email address?,F35,keyword,F35|F04|F34,12.4887,F35|F04|F39,0.9192,F35|F04|F34,0.9434,right_first,True,True,right_first,True,True,right_first,True,True
+Q083,You only gave me back part of what I paid,F26,paraphrase,F42|F26|F46,6.3205,F25|F26|F45,0.2583,F26|F42|F46,0.3044,wrong_answer,False,True,wrong_answer,False,True,right_first,True,True
+Q084,My order is late,F14,keyword,F14|F02|F09,6.2975,F14|F06|F02,0.7757,F14|F06|F02,0.7004,right_first,True,True,right_first,True,True,right_first,True,True
+Q085,stop emails,F39,short,F39|F35|F46,3.8707,F39|F35|F05,0.64,F39|F35|F05,0.5448,right_first,True,True,right_first,True,True,right_first,True,True
+Q086,What are your customer service opening hours?,NONE,no_answer,F47|F21|F32,5.4476,F10|F47|F21,0.2832,F47|F21|F08,0.3301,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q087,How do I exchange for a different size?,F23,keyword,F23|F03|F01,15.1905,F23|F35|F39,0.6283,F23|F35|F39,0.7398,right_first,True,True,right_first,True,True,right_first,True,True
+Q088,I have a new inbox and want updates sent there,F35,paraphrase,F23|F14|F17,5.9806,F14|F04|F35,0.2402,F14|F35|F04,0.2583,wrong_answer,False,False,wrong_answer,False,True,wrong_answer,False,True
+Q089,Can I return a gift?,F24,keyword,F24|F21|F51,7.2501,F24|F21|F19,0.8981,F24|F21|F19,0.8099,right_first,True,True,right_first,True,True,right_first,True,True
+Q090,send back,F20,short,F46|F17|F35,4.6097,F26|F20|F24,0.3789,F26|F46|F20,0.3254,wrong_answer,False,False,wrong_answer,False,True,wrong_answer,False,True
+Q091,return window,F19,short,F19|F20|F21,2.9743,F20|F19|F24,0.4544,F20|F19|F24,0.3913,handed_off,True,True,wrong_answer,False,True,wrong_answer,False,True
+Q092,how do i cacnel my nestplus memberhip?,F42,typo,F41|F42|F43,3.6002,F42|F41|F43,0.3974,F42|F41|F43,0.3598,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q093,Is the oak dining table suitable for outdoor use?,NONE,no_answer,F49|F25|F04,4.4109,F48|F15|F18,0.1334,F49|F48|F25,0.1647,wrong_answer,False,False,correct_no_match,False,False,wrong_answer,False,False
+Q094,Can I spread the cost of a sofa over a few months?,F30,paraphrase,F11|F19|F41,7.8703,F30|F11|F33,0.2437,F11|F42|F25,0.3575,wrong_answer,False,False,right_first,True,True,wrong_answer,False,False
+Q095,How long is the TV guaranteed for?,F44,paraphrase,F10|F01|F02,4.5473,F10|F45|F44,0.2816,F10|F45|F44,0.3108,wrong_answer,False,False,wrong_answer,False,True,wrong_answer,False,True
+Q096,The lamp came smashed to pieces,F17,paraphrase,F26|F01|F02,3.1602,F17|F07|F23,0.2213,F17|F07|F26,0.1549,handed_off,False,False,right_first,True,True,right_first,True,True
+Q097,Can I choose a delivery time slot?,F15,keyword,F15|F11|F10,17.9679,F15|F10|F18,0.8703,F15|F10|F04,0.9092,right_first,True,True,right_first,True,True,right_first,True,True
+Q098,Do prices include VAT?,F32,keyword,F32|F08|F01,18.3101,F32|F33|F11,0.9192,F32|F33|F08,0.9434,right_first,True,True,right_first,True,True,right_first,True,True
+Q099,Do I have to register to buy something?,F40,paraphrase,,0.0,F33|F47|F44,0.3388,F33|F47|F44,0.2372,handed_off,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q100,can i chose a delivry time slot?,F15,typo,F15|F01|F02,11.5723,F15|F02|F03,0.4914,F15|F02|F03,0.6333,right_first,True,True,right_first,True,True,right_first,True,True
+Q101,order cancelled why,F05,short,F02|F05|F42,5.9395,F05|F02|F03,0.8537,F05|F02|F42,0.7412,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q102,i was chargde tiwce,F29,typo,,0.0,F29|F43|F28,0.3229,F29|F43|F28,0.2261,handed_off,False,False,right_first,True,True,right_first,True,True
+Q103,Do your products come with a warranty?,F44,keyword,F44|F46|F45,15.2767,F44|F45|F25,0.8885,F44|F45|F46,0.922,right_first,True,True,right_first,True,True,right_first,True,True
+Q104,Can I sell my own products on ShopNest?,NONE,no_answer,F44|F33|F27,4.4631,F46|F03|F02,0.2737,F46|F44|F33,0.2704,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q105,How do I use a promo code?,F49,keyword,F49|F50|F25,14.7168,F49|F50|F51,0.8876,F49|F50|F20,0.9213,right_first,True,True,right_first,True,True,right_first,True,True
+Q106,partial refund,F26,short,F26|F22|F24,6.1274,F26|F22|F19,0.688,F26|F22|F19,0.6348,right_first,True,True,right_first,True,True,right_first,True,True
+Q107,"There are orders I didn't make, I think I've been hacked",F38,paraphrase,F45|F38|F37,6.3145,F16|F38|F03,0.2948,F38|F45|F37,0.3109,wrong_answer,False,True,wrong_answer,False,True,right_first,True,True
+Q108,return postage cost,F25,short,F25|F11|F19,5.7449,F25|F11|F20,0.5237,F25|F11|F20,0.5102,right_first,True,True,right_first,True,True,right_first,True,True
+Q109,guest checkout,F40,short,F40|F47|F52,7.1945,F40|F51|F25,0.4172,F40|F47|F16,0.4719,right_first,True,True,right_first,True,True,right_first,True,True
+Q110,My item arrived damaged,F17,keyword,F17|F26|F10,9.4515,F17|F07|F06,0.7601,F17|F07|F06,0.7684,right_first,True,True,right_first,True,True,right_first,True,True
+Q111,code invalid,F50,short,F49|F50|F20,5.3489,F49|F50|F34,0.4543,F49|F50|F34,0.4517,wrong_answer,False,True,wrong_answer,False,True,wrong_answer,False,True
+Q112,"The chair I want is sold out, will you get more?",F46,paraphrase,F22|F46|F23,3.7578,F46|F33|F09,0.2947,F46|F22|F05,0.2964,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q113,Where is my stuff right now?,F01,paraphrase,F07|F01|F02,3.535,F19|F20|F21,0.3131,F19|F07|F20,0.2192,wrong_answer,False,True,wrong_answer,False,False,wrong_answer,False,False
+Q114,Is sending things back free?,F25,paraphrase,F46|F07|F43,4.6097,F25|F19|F21,0.4329,F25|F46|F43,0.3658,wrong_answer,False,False,right_first,True,True,right_first,True,True
+Q115,someoen else used my acconut,F38,typo,F38|F37|F50,7.5542,F38|F49|F50,0.217,F38|F37|F50,0.3408,right_first,True,True,right_first,True,True,right_first,True,True
+Q116,locked out,F37,short,F37|F46|F40,5.0663,F37|F34|F16,0.7386,F37|F34|F38,0.6437,right_first,True,True,right_first,True,True,right_first,True,True
+Q117,I want to cancel my order,F02,keyword,F02|F05|F23,5.9395,F02|F05|F03,0.8342,F02|F05|F42,0.7324,right_first,True,True,right_first,True,True,right_first,True,True
+Q118,forgot login,F34,short,F34|F01|F02,3.535,F34|F37|F38,0.5218,F34|F37|F38,0.4536,right_first,True,True,right_first,True,True,right_first,True,True
+Q119,sunday delivery,F18,short,F18|F11|F15,6.2943,F18|F10|F11,0.5902,F18|F10|F11,0.5705,right_first,True,True,right_first,True,True,right_first,True,True
+Q120,It says too many attempts and won't let me in,F37,paraphrase,F13|F30|F37,4.3802,F07|F37|F22,0.1868,F37|F13|F07,0.2095,wrong_answer,False,True,handed_off,False,True,right_first,True,True
+Q121,Someone else used my account,F38,keyword,F38|F37|F42,14.0706,F38|F37|F36,0.6357,F38|F37|F36,0.745,right_first,True,True,right_first,True,True,right_first,True,True
+Q122,Is your packaging plastic free?,NONE,no_answer,F19|F43|F17,3.1531,F25|F43|F48,0.3104,F43|F25|F19,0.2884,correct_no_match,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q123,Do you price your items in euros?,NONE,no_answer,F33|F17|F19,6.6364,F33|F32|F25,0.4386,F33|F32|F23,0.4729,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q124,Which items can't be returned?,F21,keyword,F19|F20|F21,5.0598,F21|F19|F20,0.8105,F21|F19|F20,0.6843,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q125,Can I try the membership before paying for it?,F43,paraphrase,F49|F30|F25,4.5138,F42|F30|F25,0.4003,F42|F30|F25,0.3692,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q126,"I'm moving house, can the package go somewhere else?",F04,paraphrase,F38|F37|F35,3.9973,F04|F12|F25,0.2526,F01|F04|F35,0.1978,wrong_answer,False,False,right_first,True,True,wrong_answer,False,True
+Q127,can i pay in innstalments?,F30,typo,F30|F25|F27,4.2799,F30|F27|F28,0.3034,F30|F27|F25,0.3194,right_first,True,True,right_first,True,True,right_first,True,True
+Q128,Can I pay in instalments?,F30,keyword,F30|F25|F27,10.4663,F30|F27|F28,0.7953,F30|F27|F25,0.8184,right_first,True,True,right_first,True,True,right_first,True,True
+Q129,Are your products tested on animals?,NONE,no_answer,F44|F46|F01,4.4631,F44|F50|F43,0.2544,F44|F46|F50,0.2897,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q130,do you have a stuent disconut?,F52,typo,,0.0,F52|F36|F02,0.1916,F52|F36|F02,0.1341,handed_off,False,False,right_first,True,True,right_first,True,True
+Q131,how do i rturn an item?,F20,typo,F17|F19|F21,2.1307,F20|F23|F07,0.4305,F20|F23|F07,0.3524,handed_off,False,False,right_first,True,True,right_first,True,True
+Q132,How do I check my gift card balance?,F51,keyword,F51|F24|F21,16.738,F51|F24|F31,0.9192,F51|F24|F27,0.9434,right_first,True,True,right_first,True,True,right_first,True,True
+Q133,Can someone put the wardrobe together for me?,F47,paraphrase,F38|F37|F01,3.9973,F16|F47|F40,0.1526,F38|F37|F16,0.1417,wrong_answer,False,False,handed_off,False,True,wrong_answer,False,False
+Q134,do you recycel old eletricals?,F48,typo,F48|F01|F02,6.047,F48|F13|F24,0.5267,F48|F13|F24,0.5198,right_first,True,True,right_first,True,True,right_first,True,True
+Q135,Can you send a package to my sister in France?,F12,paraphrase,F35|F14|F07,2.4151,F12|F30|F13,0.2374,F12|F06|F30,0.1662,handed_off,False,False,right_first,True,True,right_first,True,True
+Q136,Why was my payment declined?,F28,keyword,F28|F31|F27,9.8788,F28|F05|F27,0.8344,F28|F05|F27,0.8311,right_first,True,True,right_first,True,True,right_first,True,True
+Q137,Can you take my old fridge away when you bring the new one?,F48,paraphrase,F48|F10|F35,16.8388,F48|F03|F02,0.4219,F48|F10|F22,0.5953,right_first,True,True,right_first,True,True,right_first,True,True
+Q138,is it safe to save my card?,F31,typo,F31|F13|F51,12.1818,F31|F51|F28,0.837,F31|F51|F28,0.8859,right_first,True,True,right_first,True,True,right_first,True,True
+Q139,Can I leave a review for a product?,NONE,no_answer,F44|F46|F01,4.4631,F02|F46|F03,0.2795,F46|F02|F44,0.2454,wrong_answer,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q140,You sent me a blue kettle but I bought a toaster,F07,paraphrase,F17|F01|F02,3.2171,F45|F47|F44,0.1607,F17|F45|F47,0.138,handed_off,False,False,handed_off,False,False,wrong_answer,False,False
+Q141,dont want it anymore,F02,short,F23|F01|F02,3.535,F42|F36|F41,0.1981,F42|F36|F41,0.1386,wrong_answer,False,True,wrong_answer,False,False,wrong_answer,False,False
+Q142,uni discount,F52,short,F52|F01|F02,6.2586,F52|F36|F33,0.6278,F52|F36|F33,0.5959,right_first,True,True,right_first,True,True,right_first,True,True
+Q143,Can I pay with PayPal or Apple Pay?,F27,paraphrase,F27|F30|F25,13.6125,F27|F30|F28,0.4785,F27|F30|F25,0.635,right_first,True,True,right_first,True,True,right_first,True,True
+Q144,Do you keep my bank details secure?,F31,paraphrase,F28|F44|F22,6.4983,F31|F28|F37,0.4054,F28|F31|F35,0.373,wrong_answer,False,False,right_first,True,True,wrong_answer,False,True
+Q145,What do I get if I pay for the monthly membership?,F41,paraphrase,F30|F25|F42,4.2799,F42|F25|F41,0.4869,F42|F25|F30,0.4298,wrong_answer,False,False,wrong_answer,False,True,wrong_answer,False,False
+Q146,an item is mising from my odrer,F06,typo,F17|F19|F21,2.1307,F07|F06|F17,0.372,F07|F06|F17,0.3114,handed_off,False,False,wrong_answer,False,True,wrong_answer,False,True
+Q147,edit purchase,F03,short,F04|F03|F33,2.9698,F03|F35|F36,0.2585,F03|F44|F33,0.2538,handed_off,False,True,right_first,True,True,right_first,True,True
+Q148,How much is left on my voucher card?,F51,paraphrase,F11|F51|F31,4.9228,F51|F31|F32,0.4374,F51|F31|F11,0.3946,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q149,Do you have a physical store I can visit?,NONE,no_answer,,0.0,F40|F24|F21,0.2638,F40|F24|F21,0.1847,correct_no_match,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q150,I was charged twice,F29,keyword,F29|F43|F05,8.8162,F29|F43|F26,0.7658,F29|F43|F26,0.7565,right_first,True,True,right_first,True,True,right_first,True,True
+Q151,Please stop sending me sales newsletters,F39,paraphrase,F41|F35|F14,3.7578,F39|F05|F07,0.3602,F39|F07|F06,0.2521,wrong_answer,False,False,right_first,True,True,right_first,True,True
+Q152,ship abroad,F12,short,F12|F06|F01,3.5148,F12|F13|F25,0.5268,F12|F06|F13,0.4567,right_first,True,True,right_first,True,True,right_first,True,True
+Q153,card security,F31,short,F51|F31|F38,3.5353,F31|F51|F37,0.5447,F31|F51|F38,0.469,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q154,receipt,F08,short,F08|F24|F01,4.597,F08|F24|F22,0.6205,F08|F24|F22,0.5493,right_first,True,True,right_first,True,True,right_first,True,True
+Q155,Do you deliver internationally?,F12,keyword,F12|F18|F13,10.0519,F12|F18|F11,0.8419,F12|F18|F13,0.8406,right_first,True,True,right_first,True,True,right_first,True,True
+Q156,voucher,F49,short,,0.0,F32|F21|F08,0.306,F32|F21|F08,0.2142,handed_off,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q157,Will an out-of-stock item come back?,F46,keyword,F46|F05|F44,19.654,F46|F21|F24,0.85,F46|F26|F05,0.895,right_first,True,True,right_first,True,True,right_first,True,True
+Q158,Is tax already in the price shown?,F32,paraphrase,F33|F50|F01,6.6364,F33|F32|F25,0.455,F33|F32|F25,0.4844,wrong_answer,False,False,wrong_answer,False,True,wrong_answer,False,True
+Q159,Do I have to pay for return shipping?,F25,keyword,F25|F30|F27,11.4055,F25|F20|F11,0.7873,F25|F20|F19,0.8363,right_first,True,True,right_first,True,True,right_first,True,True
+Q160,Can I collect from a locker or pickup point?,F16,keyword,F16|F25|F48,19.9007,F16|F01|F40,0.8621,F16|F01|F48,0.9035,right_first,True,True,right_first,True,True,right_first,True,True
+Q161,wrong address,F04,short,F07|F35|F04,5.0663,F35|F04|F07,0.4609,F35|F04|F07,0.4334,wrong_answer,False,True,wrong_answer,False,True,wrong_answer,False,True
+Q162,An item is missing from my order,F06,keyword,F06|F17|F07,7.956,F06|F14|F07,0.8652,F06|F07|F14,0.8046,right_first,True,True,right_first,True,True,right_first,True,True
+Q163,When will I get my refund?,F22,keyword,F26|F22|F24,2.9672,F22|F26|F19,0.8644,F22|F26|F24,0.6745,handed_off,False,True,right_first,True,True,right_first,True,True
+Q164,How do I unsubscribe from marketing emails?,F39,keyword,F39|F35|F46,15.9647,F39|F35|F36,0.9534,F39|F35|F05,0.9674,right_first,True,True,right_first,True,True,right_first,True,True
+Q165,How do I delete my account?,F36,keyword,F36|F37|F38,9.0331,F36|F35|F38,0.8823,F36|F38|F35,0.8435,right_first,True,True,right_first,True,True,right_first,True,True
+Q166,swap,F23,short,,0.0,F23|F03|F32,0.2178,F23|F03|F32,0.1525,handed_off,False,False,right_first,True,True,right_first,True,True
+Q167,which iems caan't be returned?,F21,typo,F19|F20|F21,2.9743,F20|F21|F19,0.2793,F20|F19|F21,0.2687,handed_off,False,True,wrong_answer,False,True,wrong_answer,False,True
+Q168,"I changed my mind, can I stop the purchase before it ships?",F02,paraphrase,F12|F33|F06,3.5148,F03|F02|F05,0.3502,F03|F04|F06,0.2451,wrong_answer,False,False,wrong_answer,False,True,wrong_answer,False,False
+Q169,Will the courier come on a Saturday?,F18,paraphrase,F44|F46|F18,5.1805,F18|F15|F13,0.3428,F18|F13|F14,0.3501,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q170,What is your returns policy?,F19,keyword,F19|F20|F21,8.1839,F19|F20|F22,0.8223,F19|F20|F22,0.7802,right_first,True,True,right_first,True,True,right_first,True,True
+Q171,unwanted present,F24,short,,0.0,F24|F21|F20,0.2897,F24|F21|F20,0.2028,handed_off,False,False,right_first,True,True,right_first,True,True
+Q172,I received the wrong item,F07,keyword,F07|F13|F37,10.6079,F07|F17|F06,0.8712,F07|F17|F06,0.875,right_first,True,True,right_first,True,True,right_first,True,True
+Q173,how long does deilvery take?,F10,typo,F10|F22|F48,8.307,F10|F01|F47,0.3931,F10|F17|F48,0.4829,right_first,True,True,right_first,True,True,right_first,True,True
+Q174,how do i dlete my accunt?,F36,typo,,0.0,F01|F35|F36,0.2048,F01|F35|F36,0.1434,handed_off,False,False,wrong_answer,False,True,wrong_answer,False,True
+Q175,what is nestpls?,F41,typo,,0.0,F41|F21|F20,0.2392,F41|F21|F20,0.1675,handed_off,False,False,right_first,True,True,right_first,True,True
+Q176,dispose old washing machine,F48,short,F48|F01|F02,6.047,F48|F36|F24,0.4458,F48|F36|F24,0.4632,right_first,True,True,right_first,True,True,right_first,True,True
+Q177,nestplus benefits,F41,short,F42|F41|F43,7.9312,F41|F42|F43,0.5688,F42|F41|F43,0.537,wrong_answer,False,True,right_first,True,True,wrong_answer,False,True
+Q178,"I want to send these shoes back, what are the steps?",F20,paraphrase,F46|F23|F37,4.6097,F23|F20|F26,0.3015,F23|F46|F26,0.2994,wrong_answer,False,False,wrong_answer,False,True,wrong_answer,False,False
+Q179,postage price,F11,short,F33|F01|F02,6.6364,F11|F33|F25,0.5028,F33|F11|F25,0.4436,wrong_answer,False,False,right_first,True,True,wrong_answer,False,True
+Q180,something not in box,F06,short,F49|F13|F42,3.4006,F21|F50|F06,0.1976,F49|F50|F06,0.1722,handed_off,False,False,wrong_answer,False,True,wrong_answer,False,True
+Q181,pick a day,F15,short,F16|F15|F10,4.637,F16|F15|F10,0.3985,F16|F15|F10,0.3949,wrong_answer,False,True,wrong_answer,False,True,wrong_answer,False,True
+Q182,"My blender stopped working after 6 months, what now?",F45,paraphrase,F29|F10|F03,4.0853,F22|F45|F03,0.2918,F22|F03|F10,0.2883,wrong_answer,False,False,wrong_answer,False,True,wrong_answer,False,False
+Q183,My refund is less than I expected,F26,keyword,F26|F22|F24,16.965,F26|F22|F19,0.8597,F26|F22|F24,0.9018,right_first,True,True,right_first,True,True,right_first,True,True
+Q184,end subscription,F42,short,F43|F42|F01,3.2885,F39|F42|F43,0.382,F42|F43|F39,0.3324,handed_off,False,True,wrong_answer,False,True,right_first,True,True
+Q185,gift card money left,F51,short,F51|F24|F21,8.0429,F51|F24|F31,0.6741,F51|F24|F31,0.673,right_first,True,True,right_first,True,True,right_first,True,True
+Q186,Can I get a quote for a bulk office order?,NONE,no_answer,F02|F09|F05,1.4319,F02|F03|F11,0.3419,F02|F03|F11,0.2751,correct_no_match,False,False,wrong_answer,False,False,wrong_answer,False,False
+Q187,Who is the CEO of ShopNest?,NONE,no_answer,F27|F01|F02,3.4006,F46|F40|F05,0.1358,F27|F46|F40,0.1535,correct_no_match,False,False,correct_no_match,False,False,wrong_answer,False,False
+Q188,I can't remember how to get into my account,F34,paraphrase,F36|F37|F38,2.9861,F37|F34|F38,0.4181,F37|F36|F38,0.3598,handed_off,False,False,wrong_answer,False,True,wrong_answer,False,False
+Q189,can i reutrn a gift?,F24,typo,F24|F51|F21,4.9152,F24|F21|F51,0.557,F24|F51|F21,0.5128,right_first,True,True,right_first,True,True,right_first,True,True
+Q190,Can I send back earrings I've already worn?,F21,paraphrase,F46|F21|F50,4.6097,F24|F21|F20,0.3137,F46|F21|F26,0.2989,wrong_answer,False,True,wrong_answer,False,True,wrong_answer,False,True
+Q191,money back when,F22,short,F46|F22|F17,4.6097,F22|F26|F24,0.4434,F22|F26|F46,0.4043,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q192,guarantee,F44,short,F46|F01|F02,3.6805,F44|F45|F25,0.4582,F44|F45|F46,0.3208,wrong_answer,False,False,right_first,True,True,right_first,True,True
+Q193,How do I change the delivery address?,F04,keyword,F04|F35|F03,10.7391,F04|F35|F10,0.8264,F04|F35|F10,0.847,right_first,True,True,right_first,True,True,right_first,True,True
+Q194,How long does delivery take?,F10,keyword,F10|F11|F15,10.8881,F10|F15|F11,0.8794,F10|F15|F11,0.8878,right_first,True,True,right_first,True,True,right_first,True,True
+Q195,smallest amount i can buy,F09,short,,0.0,F09|F51|F23,0.3206,F09|F51|F23,0.2244,handed_off,False,False,right_first,True,True,right_first,True,True
+Q196,Why did you cancel my order?,F05,keyword,F02|F05|F42,5.9395,F05|F02|F03,0.862,F05|F02|F42,0.747,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q197,close account,F36,short,F36|F37|F38,2.9861,F37|F38|F36,0.4267,F37|F38|F36,0.3658,handed_off,True,True,wrong_answer,False,True,wrong_answer,False,True
+Q198,not what i ordered,F07,short,F14|F06|F24,2.2837,F07|F06|F05,0.4106,F06|F07|F05,0.3284,handed_off,False,False,right_first,True,True,wrong_answer,False,True
+Q199,"I'm at university, do I get anything off?",F52,paraphrase,F20|F52|F25,3.5021,F52|F12|F18,0.3763,F52|F39|F20,0.3312,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q200,How do I cancel my NestPlus membership?,F42,keyword,F42|F41|F43,10.6596,F42|F41|F43,0.8826,F42|F41|F43,0.8843,right_first,True,True,right_first,True,True,right_first,True,True
+Q201,How do I reset my password?,F34,keyword,F34|F37|F38,9.0162,F34|F37|F38,0.8709,F34|F37|F38,0.835,right_first,True,True,right_first,True,True,right_first,True,True
+Q202,can i chnage the size on my orer?,F03,typo,F23|F03|F01,5.0663,F30|F23|F40,0.1359,F23|F03|F30,0.2214,wrong_answer,False,True,handed_off,False,False,wrong_answer,False,True
+Q203,broken when it came,F17,short,F26|F01|F02,3.1602,F17|F45|F07,0.2957,F17|F45|F07,0.207,handed_off,False,False,right_first,True,True,right_first,True,True
+Q204,Do you recycle old electricals?,F48,keyword,F48|F44|F01,16.437,F48|F44|F24,0.8797,F48|F44|F24,0.9158,right_first,True,True,right_first,True,True,right_first,True,True
+Q205,do you offer prie mathcing?,F33,typo,F47|F33|F23,3.7687,F33|F52|F09,0.3189,F33|F47|F52,0.3147,wrong_answer,False,True,right_first,True,True,right_first,True,True
+Q206,Do you have an app for Android?,NONE,no_answer,,0.0,F40|F31|F33,0.1693,F40|F31|F33,0.1185,correct_no_match,False,False,correct_no_match,False,False,correct_no_match,False,False

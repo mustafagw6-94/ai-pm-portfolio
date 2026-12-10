@@ -1,0 +1,21 @@
+sku,product_name,category,unit_cost_eur,retail_price_eur,case_pack,base_rate,xmas_uplift,summer_uplift
+FR-001,Eau de Parfum Rose 50ml,Fragrance,38,89,6,1.6,0.9,0.2
+FR-002,Eau de Toilette Citrus 100ml,Fragrance,32,75,6,1.9,0.7,0.4
+FR-003,Eau de Parfum Oud 75ml,Fragrance,55,135,6,0.8,1.0,0.1
+FR-004,Men's Aftershave Cedar 100ml,Fragrance,29,68,6,1.4,0.8,0.2
+FR-005,Fragrance Travel Set 3x10ml,Fragrance,18,45,12,2.4,0.6,0.5
+BE-001,Hydrating Face Cream 50ml,Beauty,21,52,12,1.3,0.5,0.3
+BE-002,Lipstick Duo Gift Set,Beauty,14,36,12,1.7,1.1,0.2
+BE-003,SPF50 Sun Lotion 200ml,Beauty,9,24,12,1.0,-0.4,1.8
+BE-004,Mascara Volume Black,Beauty,8,26,24,2.2,0.4,0.3
+BE-005,Skincare Travel Kit,Beauty,16,39,12,1.5,0.5,0.6
+LQ-001,Single Malt Whisky 1L,Liquor,31,69,6,1.8,0.9,0.1
+LQ-002,London Dry Gin 1L,Liquor,17,39,6,2.0,0.6,0.5
+LQ-003,Champagne Brut 75cl,Liquor,24,55,6,1.2,1.4,0.2
+LQ-004,Premium Vodka 1L,Liquor,15,35,6,1.6,0.6,0.3
+LQ-005,Aperitivo Spritz 1L,Liquor,10,24,6,1.1,-0.2,1.2
+CO-001,Milk Chocolate Bar 400g,Confectionery,4,12,24,5.0,0.7,0.3
+CO-002,Assorted Pralines 250g,Confectionery,7,19,12,3.2,1.3,0.1
+CO-003,Swiss Nougat Bar 360g,Confectionery,4,11,24,4.4,0.6,0.4
+CO-004,Gummy Bears Travel Tub 1kg,Confectionery,5,14,12,2.6,0.4,0.8
+CO-005,Easter Chocolate Egg 300g,Confectionery,5,16,12,0.3,0.0,0.0

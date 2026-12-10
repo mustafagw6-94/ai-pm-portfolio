@@ -1,0 +1,126 @@
+severity,alert_type,store_id,airport,retailer,sku,product_name,category,stock_now,breach_week,weeks_until_breach,projected_stock_at_breach,safety_stock,runs_out,ship_from,lead_time_weeks,order_by_week,suggested_order_qty,order_value_eur
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,BE-002,Lipstick Duo Gift Set,Beauty,73,2026-12-07,0,0,164,True,WH-EU,8,2026-12-07,168,2352
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,BE-004,Mascara Volume Black,Beauty,184,2026-12-07,0,113,136,False,WH-EU,8,2026-12-07,24,192
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,CO-001,Milk Chocolate Bar 400g,Confectionery,365,2026-12-07,0,164,400,False,WH-EU,8,2026-12-07,240,960
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,CO-002,Assorted Pralines 250g,Confectionery,0,2026-12-07,0,0,166,True,WH-EU,8,2026-12-07,168,1176
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,FR-001,Eau de Parfum Rose 50ml,Fragrance,0,2026-12-07,0,0,136,True,WH-EU,8,2026-12-07,138,5244
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,FR-002,Eau de Toilette Citrus 100ml,Fragrance,125,2026-12-07,0,33,177,False,WH-EU,8,2026-12-07,150,4800
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,FR-003,Eau de Parfum Oud 75ml,Fragrance,53,2026-12-07,0,23,52,False,WH-EU,8,2026-12-07,30,1650
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,FR-004,Men's Aftershave Cedar 100ml,Fragrance,101,2026-12-07,0,42,118,False,WH-EU,8,2026-12-07,78,2262
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,LQ-001,Single Malt Whisky 1L,Liquor,35,2026-12-07,0,0,136,True,WH-EU,8,2026-12-07,138,4278
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,LQ-003,Champagne Brut 75cl,Liquor,25,2026-12-07,0,0,104,True,WH-EU,8,2026-12-07,108,2592
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,LQ-004,Premium Vodka 1L,Liquor,138,2026-12-07,0,82,115,False,WH-EU,8,2026-12-07,36,540
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),BE-001,Hydrating Face Cream 50ml,Beauty,36,2026-12-07,0,16,40,False,WH-UK,6,2026-12-07,24,504
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),BE-002,Lipstick Duo Gift Set,Beauty,0,2026-12-07,0,0,34,True,WH-UK,6,2026-12-07,36,504
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),CO-001,Milk Chocolate Bar 400g,Confectionery,150,2026-12-07,0,66,135,False,WH-UK,6,2026-12-07,72,288
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),CO-002,Assorted Pralines 250g,Confectionery,17,2026-12-07,0,0,100,True,WH-UK,6,2026-12-07,108,756
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),CO-003,Swiss Nougat Bar 360g,Confectionery,0,2026-12-07,0,76,112,False,WH-UK,6,2026-12-07,48,192
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),FR-001,Eau de Parfum Rose 50ml,Fragrance,0,2026-12-07,0,20,43,False,WH-UK,6,2026-12-07,24,912
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),FR-003,Eau de Parfum Oud 75ml,Fragrance,32,2026-12-07,0,21,21,False,WH-UK,6,2026-12-07,6,330
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),FR-004,Men's Aftershave Cedar 100ml,Fragrance,0,2026-12-07,0,0,39,True,WH-UK,6,2026-12-07,42,1218
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),FR-005,Fragrance Travel Set 3x10ml,Fragrance,86,2026-12-07,0,48,74,False,WH-UK,6,2026-12-07,36,648
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),LQ-001,Single Malt Whisky 1L,Liquor,0,2026-12-07,0,10,52,False,WH-UK,6,2026-12-07,42,1302
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),LQ-003,Champagne Brut 75cl,Liquor,31,2026-12-07,0,10,33,False,WH-UK,6,2026-12-07,24,576
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,BE-002,Lipstick Duo Gift Set,Beauty,46,2026-12-07,0,0,134,True,WH-EU,8,2026-12-07,144,2016
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,CO-001,Milk Chocolate Bar 400g,Confectionery,385,2026-12-07,0,200,367,False,WH-EU,8,2026-12-07,168,672
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,CO-002,Assorted Pralines 250g,Confectionery,0,2026-12-07,0,0,160,True,WH-EU,8,2026-12-07,168,1176
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,FR-001,Eau de Parfum Rose 50ml,Fragrance,53,2026-12-07,0,0,142,True,WH-EU,8,2026-12-07,144,5472
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,FR-003,Eau de Parfum Oud 75ml,Fragrance,0,2026-12-07,0,0,53,True,WH-EU,8,2026-12-07,54,2970
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,FR-004,Men's Aftershave Cedar 100ml,Fragrance,91,2026-12-07,0,30,120,False,WH-EU,8,2026-12-07,90,2610
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,LQ-001,Single Malt Whisky 1L,Liquor,75,2026-12-07,0,0,163,True,WH-EU,8,2026-12-07,168,5208
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,LQ-003,Champagne Brut 75cl,Liquor,151,2026-12-07,0,85,96,False,WH-EU,8,2026-12-07,12,288
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,BE-001,Hydrating Face Cream 50ml,Beauty,46,2026-12-07,0,0,94,True,WH-UK,6,2026-12-07,96,2016
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,BE-002,Lipstick Duo Gift Set,Beauty,9,2026-12-07,0,0,133,True,WH-UK,6,2026-12-07,144,2016
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,BE-004,Mascara Volume Black,Beauty,208,2026-12-07,0,121,176,False,WH-UK,6,2026-12-07,72,576
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,BE-005,Skincare Travel Kit,Beauty,56,2026-12-07,0,0,140,True,WH-UK,6,2026-12-07,144,2304
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,CO-001,Milk Chocolate Bar 400g,Confectionery,99,2026-12-07,0,0,436,True,WH-UK,6,2026-12-07,456,1824
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,CO-002,Assorted Pralines 250g,Confectionery,0,2026-12-07,0,88,286,False,WH-UK,6,2026-12-07,204,1428
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,CO-003,Swiss Nougat Bar 360g,Confectionery,191,2026-12-07,0,0,396,True,WH-UK,6,2026-12-07,408,1632
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,FR-001,Eau de Parfum Rose 50ml,Fragrance,38,2026-12-07,0,0,132,True,WH-UK,6,2026-12-07,132,5016
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,FR-002,Eau de Toilette Citrus 100ml,Fragrance,0,2026-12-07,0,52,174,False,WH-UK,6,2026-12-07,126,4032
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,FR-003,Eau de Parfum Oud 75ml,Fragrance,16,2026-12-07,0,0,86,True,WH-UK,6,2026-12-07,90,4950
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,FR-004,Men's Aftershave Cedar 100ml,Fragrance,0,2026-12-07,0,10,150,False,WH-UK,6,2026-12-07,144,4176
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,FR-005,Fragrance Travel Set 3x10ml,Fragrance,127,2026-12-07,0,21,207,False,WH-UK,6,2026-12-07,192,3456
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,LQ-001,Single Malt Whisky 1L,Liquor,0,2026-12-07,0,59,184,False,WH-UK,6,2026-12-07,126,3906
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,LQ-002,London Dry Gin 1L,Liquor,54,2026-12-07,0,0,162,True,WH-UK,6,2026-12-07,168,2856
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,LQ-003,Champagne Brut 75cl,Liquor,0,2026-12-07,0,0,158,True,WH-UK,6,2026-12-07,162,3888
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,LQ-004,Premium Vodka 1L,Liquor,79,2026-12-07,0,10,140,False,WH-UK,6,2026-12-07,132,1980
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,BE-001,Hydrating Face Cream 50ml,Beauty,137,2026-12-14,1,49,99,False,WH-EU,8,2026-12-07,60,1260
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,CO-003,Swiss Nougat Bar 360g,Confectionery,675,2026-12-14,1,339,362,False,WH-EU,8,2026-12-07,24,96
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,FR-005,Fragrance Travel Set 3x10ml,Fragrance,272,2026-12-14,1,96,192,False,WH-EU,8,2026-12-07,96,1728
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),BE-004,Mascara Volume Black,Beauty,88,2026-12-14,1,33,54,False,WH-UK,6,2026-12-07,24,192
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),BE-005,Skincare Travel Kit,Beauty,73,2026-12-14,1,35,40,False,WH-UK,6,2026-12-07,12,192
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),FR-002,Eau de Toilette Citrus 100ml,Fragrance,0,2026-12-14,1,32,57,False,WH-UK,6,2026-12-07,30,960
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),LQ-002,London Dry Gin 1L,Liquor,110,2026-12-14,1,53,61,False,WH-UK,6,2026-12-07,12,204
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),LQ-004,Premium Vodka 1L,Liquor,16,2026-12-14,1,24,45,False,WH-UK,6,2026-12-07,24,360
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,BE-004,Mascara Volume Black,Beauty,250,2026-12-14,1,116,146,False,WH-EU,8,2026-12-07,48,384
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,CO-003,Swiss Nougat Bar 360g,Confectionery,592,2026-12-14,1,256,324,False,WH-EU,8,2026-12-07,72,288
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,FR-002,Eau de Toilette Citrus 100ml,Fragrance,222,2026-12-14,1,80,146,False,WH-EU,8,2026-12-07,66,2112
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,LQ-004,Premium Vodka 1L,Liquor,212,2026-12-14,1,82,109,False,WH-EU,8,2026-12-07,30,450
+Critical,Expedite or transfer,LHR-T5,London Heathrow T5,WHSmith,CO-004,Gummy Bears Travel Tub 1kg,Confectionery,342,2026-12-14,1,142,211,False,WH-UK,6,2026-12-07,72,360
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,BE-005,Skincare Travel Kit,Beauty,239,2026-12-21,2,90,102,False,WH-EU,8,2026-12-07,12,192
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,LQ-002,London Dry Gin 1L,Liquor,382,2026-12-21,2,148,148,False,WH-EU,8,2026-12-07,6,102
+Critical,Expedite or transfer,DUB-T2,Dublin T2,ARI (Aer Rianta International),CO-004,Gummy Bears Travel Tub 1kg,Confectionery,145,2026-12-21,2,40,68,False,WH-UK,6,2026-12-07,36,180
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,BE-005,Skincare Travel Kit,Beauty,235,2026-12-21,2,78,103,False,WH-EU,8,2026-12-07,36,576
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,FR-005,Fragrance Travel Set 3x10ml,Fragrance,338,2026-12-21,2,82,192,False,WH-EU,8,2026-12-07,120,2160
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,BE-001,Hydrating Face Cream 50ml,Beauty,222,2026-12-28,3,65,70,False,WH-EU,8,2026-12-07,12,252
+Critical,Expedite or transfer,FRA-T1,Frankfurt T1,Gebr. Heinemann,LQ-002,London Dry Gin 1L,Liquor,401,2026-12-28,3,94,175,False,WH-EU,8,2026-12-07,84,1428
+Critical,Expedite or transfer,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,CO-004,Gummy Bears Travel Tub 1kg,Confectionery,595,2027-01-04,4,157,171,False,WH-EU,8,2026-12-07,24,120
+High,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),BE-002,Lipstick Duo Gift Set,Beauty,0,2027-01-18,6,0,27,True,WH-UK,6,2026-12-07,96,1344
+High,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),BE-004,Mascara Volume Black,Beauty,88,2027-01-18,6,15,37,False,WH-UK,6,2026-12-07,120,960
+High,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),BE-005,Skincare Travel Kit,Beauty,73,2027-01-18,6,3,26,False,WH-UK,6,2026-12-07,84,1344
+High,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),CO-002,Assorted Pralines 250g,Confectionery,17,2027-01-18,6,12,61,False,WH-UK,6,2026-12-07,168,1176
+High,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),CO-004,Gummy Bears Travel Tub 1kg,Confectionery,145,2027-01-18,6,0,52,True,WH-UK,6,2026-12-07,156,780
+High,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),LQ-005,Aperitivo Spritz 1L,Liquor,78,2027-01-18,6,10,17,False,WH-UK,6,2026-12-07,42,420
+High,Reorder,LHR-T5,London Heathrow T5,WHSmith,BE-004,Mascara Volume Black,Beauty,208,2027-01-18,6,0,117,True,WH-UK,6,2026-12-07,360,2880
+High,Reorder,LHR-T5,London Heathrow T5,WHSmith,BE-005,Skincare Travel Kit,Beauty,56,2027-01-18,6,36,80,False,WH-UK,6,2026-12-07,204,3264
+High,Reorder,LHR-T5,London Heathrow T5,WHSmith,CO-002,Assorted Pralines 250g,Confectionery,0,2027-01-18,6,100,168,False,WH-UK,6,2026-12-07,408,2856
+High,Reorder,LHR-T5,London Heathrow T5,WHSmith,CO-004,Gummy Bears Travel Tub 1kg,Confectionery,342,2027-01-18,6,11,155,False,WH-UK,6,2026-12-07,444,2220
+High,Reorder,LHR-T5,London Heathrow T5,WHSmith,FR-001,Eau de Parfum Rose 50ml,Fragrance,38,2027-01-18,6,42,82,False,WH-UK,6,2026-12-07,198,7524
+High,Reorder,LHR-T5,London Heathrow T5,WHSmith,FR-002,Eau de Toilette Citrus 100ml,Fragrance,0,2027-01-18,6,41,124,False,WH-UK,6,2026-12-07,324,10368
+High,Reorder,LHR-T5,London Heathrow T5,WHSmith,FR-004,Men's Aftershave Cedar 100ml,Fragrance,0,2027-01-18,6,64,72,False,WH-UK,6,2026-12-07,150,4350
+High,Reorder,LHR-T5,London Heathrow T5,WHSmith,LQ-001,Single Malt Whisky 1L,Liquor,0,2027-01-18,6,58,94,False,WH-UK,6,2026-12-07,228,7068
+High,Reorder,LHR-T5,London Heathrow T5,WHSmith,LQ-005,Aperitivo Spritz 1L,Liquor,227,2027-01-18,6,46,61,False,WH-UK,6,2026-12-07,144,1440
+High,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),CO-003,Swiss Nougat Bar 360g,Confectionery,0,2027-01-25,7,56,67,False,WH-UK,6,2026-12-14,192,768
+High,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),LQ-002,London Dry Gin 1L,Liquor,110,2027-01-25,7,20,35,False,WH-UK,6,2026-12-14,84,1428
+High,Reorder,LHR-T5,London Heathrow T5,WHSmith,FR-005,Fragrance Travel Set 3x10ml,Fragrance,127,2027-01-25,7,132,139,False,WH-UK,6,2026-12-14,288,5184
+High,Reorder,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,BE-004,Mascara Volume Black,Beauty,184,2027-02-01,8,67,98,False,WH-EU,8,2026-12-07,240,1920
+High,Reorder,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,CO-003,Swiss Nougat Bar 360g,Confectionery,675,2027-02-01,8,130,208,False,WH-EU,8,2026-12-07,504,2016
+High,Reorder,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,CO-004,Gummy Bears Travel Tub 1kg,Confectionery,595,2027-02-01,8,65,112,False,WH-EU,8,2026-12-07,300,1500
+High,Reorder,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,LQ-002,London Dry Gin 1L,Liquor,382,2027-02-01,8,72,102,False,WH-EU,8,2026-12-07,246,4182
+High,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),FR-005,Fragrance Travel Set 3x10ml,Fragrance,86,2027-02-01,8,23,48,False,WH-UK,6,2026-12-21,132,2376
+High,Reorder,FRA-T1,Frankfurt T1,Gebr. Heinemann,BE-001,Hydrating Face Cream 50ml,Beauty,222,2027-02-01,8,49,65,False,WH-EU,8,2026-12-07,144,3024
+High,Reorder,FRA-T1,Frankfurt T1,Gebr. Heinemann,BE-004,Mascara Volume Black,Beauty,250,2027-02-01,8,0,105,True,WH-EU,8,2026-12-07,336,2688
+High,Reorder,FRA-T1,Frankfurt T1,Gebr. Heinemann,BE-005,Skincare Travel Kit,Beauty,235,2027-02-01,8,55,63,False,WH-EU,8,2026-12-07,144,2304
+High,Reorder,FRA-T1,Frankfurt T1,Gebr. Heinemann,CO-004,Gummy Bears Travel Tub 1kg,Confectionery,772,2027-02-01,8,85,112,False,WH-EU,8,2026-12-07,264,1320
+High,Reorder,LHR-T5,London Heathrow T5,WHSmith,BE-002,Lipstick Duo Gift Set,Beauty,9,2027-02-01,8,48,86,False,WH-UK,6,2026-12-21,216,3024
+High,Reorder,LHR-T5,London Heathrow T5,WHSmith,CO-003,Swiss Nougat Bar 360g,Confectionery,191,2027-02-01,8,191,228,False,WH-UK,6,2026-12-21,552,2208
+High,Reorder,LHR-T5,London Heathrow T5,WHSmith,LQ-002,London Dry Gin 1L,Liquor,54,2027-02-01,8,76,123,False,WH-UK,6,2026-12-21,306,5202
+High,Reorder,LHR-T5,London Heathrow T5,WHSmith,LQ-004,Premium Vodka 1L,Liquor,79,2027-02-01,8,63,85,False,WH-UK,6,2026-12-21,210,3150
+High,Reorder,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,BE-005,Skincare Travel Kit,Beauty,239,2027-02-08,9,43,84,False,WH-EU,8,2026-12-14,216,3456
+High,Reorder,FRA-T1,Frankfurt T1,Gebr. Heinemann,CO-001,Milk Chocolate Bar 400g,Confectionery,385,2027-02-08,9,131,246,False,WH-EU,8,2026-12-14,600,2400
+High,Reorder,FRA-T1,Frankfurt T1,Gebr. Heinemann,FR-004,Men's Aftershave Cedar 100ml,Fragrance,91,2027-02-08,9,41,70,False,WH-EU,8,2026-12-14,156,4524
+High,Reorder,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,BE-001,Hydrating Face Cream 50ml,Beauty,137,2027-02-15,10,40,63,False,WH-EU,8,2026-12-21,156,3276
+High,Reorder,FRA-T1,Frankfurt T1,Gebr. Heinemann,LQ-002,London Dry Gin 1L,Liquor,401,2027-02-15,10,42,90,False,WH-EU,8,2026-12-21,234,3978
+Watch,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),FR-001,Eau de Parfum Rose 50ml,Fragrance,0,2027-02-08,9,17,34,False,WH-UK,6,2026-12-28,84,3192
+Watch,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),LQ-004,Premium Vodka 1L,Liquor,16,2027-02-08,9,12,35,False,WH-UK,6,2026-12-28,96,1440
+Watch,Reorder,LHR-T5,London Heathrow T5,WHSmith,BE-001,Hydrating Face Cream 50ml,Beauty,46,2027-02-08,9,72,76,False,WH-UK,6,2026-12-28,156,3276
+Watch,Reorder,LHR-T5,London Heathrow T5,WHSmith,CO-001,Milk Chocolate Bar 400g,Confectionery,99,2027-02-08,9,248,280,False,WH-UK,6,2026-12-28,600,2400
+Watch,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),CO-001,Milk Chocolate Bar 400g,Confectionery,150,2027-02-15,10,62,99,False,WH-UK,6,2027-01-04,264,1056
+Watch,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),FR-002,Eau de Toilette Citrus 100ml,Fragrance,0,2027-02-15,10,33,38,False,WH-UK,6,2027-01-04,84,2688
+Watch,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),FR-004,Men's Aftershave Cedar 100ml,Fragrance,0,2027-02-15,10,20,26,False,WH-UK,6,2027-01-04,60,1740
+Watch,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),LQ-001,Single Malt Whisky 1L,Liquor,0,2027-02-15,10,19,35,False,WH-UK,6,2027-01-04,84,2604
+Watch,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),LQ-003,Champagne Brut 75cl,Liquor,31,2027-02-15,10,15,21,False,WH-UK,6,2027-01-04,48,1152
+Watch,Reorder,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,FR-002,Eau de Toilette Citrus 100ml,Fragrance,125,2027-02-22,11,80,86,False,WH-EU,8,2026-12-28,180,5760
+Watch,Reorder,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,FR-005,Fragrance Travel Set 3x10ml,Fragrance,272,2027-02-22,11,119,125,False,WH-EU,8,2026-12-28,264,4752
+Watch,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),FR-003,Eau de Parfum Oud 75ml,Fragrance,32,2027-02-22,11,10,10,False,WH-UK,6,2027-01-11,24,1320
+Watch,Reorder,FRA-T1,Frankfurt T1,Gebr. Heinemann,CO-003,Swiss Nougat Bar 360g,Confectionery,592,2027-02-22,11,94,194,False,WH-EU,8,2026-12-28,504,2016
+Watch,Reorder,FRA-T1,Frankfurt T1,Gebr. Heinemann,FR-005,Fragrance Travel Set 3x10ml,Fragrance,338,2027-02-22,11,98,108,False,WH-EU,8,2026-12-28,228,4104
+Watch,Reorder,FRA-T1,Frankfurt T1,Gebr. Heinemann,LQ-004,Premium Vodka 1L,Liquor,212,2027-02-22,11,69,74,False,WH-EU,8,2026-12-28,156,2340
+Watch,Reorder,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,CO-001,Milk Chocolate Bar 400g,Confectionery,365,2027-03-01,12,181,256,False,WH-EU,8,2027-01-04,600,2400
+Watch,Reorder,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,FR-003,Eau de Parfum Oud 75ml,Fragrance,53,2027-03-01,12,28,41,False,WH-EU,8,2027-01-04,96,5280
+Watch,Reorder,CDG-2E,Paris Charles de Gaulle T2E,Lagardère Travel Retail,LQ-004,Premium Vodka 1L,Liquor,138,2027-03-01,12,80,84,False,WH-EU,8,2027-01-04,174,2610
+Watch,Reorder,DUB-T2,Dublin T2,ARI (Aer Rianta International),BE-003,SPF50 Sun Lotion 200ml,Beauty,104,2027-03-01,12,12,21,False,WH-UK,6,2027-01-18,60,540
+Watch,Reorder,FRA-T1,Frankfurt T1,Gebr. Heinemann,FR-002,Eau de Toilette Citrus 100ml,Fragrance,222,2027-03-01,12,53,90,False,WH-EU,8,2027-01-04,216,6912
+Watch,Reorder,FRA-T1,Frankfurt T1,Gebr. Heinemann,FR-003,Eau de Parfum Oud 75ml,Fragrance,0,2027-03-01,12,26,32,False,WH-EU,8,2027-01-04,72,3960
+Watch,Reorder,PMI-MAIN,Palma de Mallorca,Avolta,LQ-003,Champagne Brut 75cl,Liquor,215,2027-03-01,12,15,26,False,WH-EU,8,2027-01-04,66,1584

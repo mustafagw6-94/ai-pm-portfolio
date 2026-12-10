@@ -1,0 +1,45 @@
+{
+  "reviews": 237,
+  "baseline": {
+    "theme_accuracy": 0.603,
+    "sentiment_accuracy": 0.772,
+    "negative_reviews_missed": 6,
+    "unclassified": 20,
+    "top3": [
+      "wearable_sync",
+      "feature_request",
+      "pricing_subscription"
+    ],
+    "top3_matches_gold": 3,
+    "now_bucket_correct": false
+  },
+  "ai": {
+    "theme_accuracy": 1.0,
+    "sentiment_accuracy": 0.962,
+    "negative_reviews_missed": 0,
+    "unclassified": 0,
+    "top3": [
+      "wearable_sync",
+      "pricing_subscription",
+      "feature_request"
+    ],
+    "top3_matches_gold": 3,
+    "now_bucket_correct": true
+  },
+  "gold_top3": [
+    "wearable_sync",
+    "pricing_subscription",
+    "feature_request"
+  ],
+  "sync_reviews_found": {
+    "gold": 36,
+    "baseline": 28,
+    "ai": 36
+  },
+  "cost_usd_per_1000_reviews_estimate": {
+    "baseline": 0.0,
+    "claude-opus-5-5": 1.02,
+    "claude-haiku-5-5": 0.03,
+    "manual_pm_hours": 5.6
+  }
+}
