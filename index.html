@@ -155,7 +155,7 @@ footer p{margin:0}
 </div></section>
 
 <main class="band" id="projects"><div class="wrap">
-  <h2>Finished projects</h2>
+  <h2>Eight projects, from problem to product decision</h2>
   <div id="plist"></div>
 </div></main>
 
@@ -189,7 +189,8 @@ const CHART = [
   {name:'Support Ticket Routing', metric:'Right team first time', b:60, a:89},
   {name:'Conversation Recap', metric:'Key facts in the note', b:84, a:100, flag:'*'},
   {name:'Movie Recommendations', metric:'Viewers with a hit in their row', b:56, a:82},
-  {name:'Alt-Text Assistant', metric:'Images with good alt text', b:0, a:97, flag:'*'}
+  {name:'Alt-Text Assistant', metric:'Images with good alt text', b:0, a:97, flag:'*'},
+  {name:'Spam Review Queue', metric:'Spam stopped with today\u2019s team', b:50, a:97}
 ];
 
 // Finished projects. To add one: copy an entry, change the text, move it out of NEXT.
@@ -291,12 +292,24 @@ const PROJECTS = [
     decision:'Ship as a draft filled in at upload. Banners, buttons and decorative images go live once the checker passes; a person confirms every product description.',
     guard:['Go only if an accessibility specialist rates 90%+ of 200 real images good','No banner may leave out a price, date or condition','Charts get a visible data table, not just alt text','Target: images passing the checker from 17% to over 95%'],
     lim:'* Alt text was written in the same session that drew the images, and simple illustrations are easier than real product photos, so 29 of 30 is an upper bound.'
+  },
+  {
+    id:'spam', folder:'07-spam-review-queue',
+    title:'Spam review queue',
+    one:'Keeps fake and spam reviews off a restaurant review site, with the moderators it actually has.',
+    big:'97%', bigl:'of spam stopped with today’s team, vs 50% for rules',
+    tags:['Classification','Local embeddings (WordLlama)','scikit-learn','Capacity planning','Streamlit'],
+    problem:'The site gets about 3,000 reviews a day; about 15% are spam. Moderators can check only 150 a day, so the real question is which 150 they should see, and what can safely be decided without them.',
+    built:'A local model scores every review using its text plus account signals. Above 98% confidence it removes the review on its own; everything uncertain goes to moderators, riskiest first. The free advert rules (links, phone numbers, discount codes) stay as a backstop.',
+    rows:[['Spam stopped (of 451)','50%','97%'],['Spam published','227','14'],['Spam published: wording never seen (of 153)','103','13'],['Genuine reviews removed with no human','0','0'],['Moderation needed to stop 95% of spam','560 a day','120 a day']],
+    trade:'With the same team, the rules let half the spam through; the rules would need about 4× the moderators to match the AI. The cost is a confidence line to protect: at 90% the AI would remove 10 genuine reviews, at 98% none.',
+    decision:'Ship the AI with the advert rules as a backstop. Auto-remove only above 98% confidence, start in shadow mode, and give every removed reviewer an appeal.',
+    guard:['2 weeks in shadow mode; go live only if under 1 in 1,000 auto-removals is genuine','Never lower the 98% line without re-running the shadow check','Retrain weekly on moderator decisions; alert if the uncertain band grows','Target: visible spam down 90% with no extra moderators'],
+    lim:'Past and new reviews share templates, so plan around the new-wording result (90% stopped). Real spammers adapt, and moderators are assumed always right.'
   }
 ];
 
-const NEXT = [
-  ['Spam review queue','Detection accuracy vs human review capacity']
-];
+const NEXT = [];
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
@@ -340,6 +353,7 @@ document.getElementById('plist').innerHTML = PROJECTS.map(p => `
     </div>
   </article>`).join('');
 
+if (!NEXT.length) { document.getElementById('next').hidden = true; const nl = document.querySelector('nav a[href="#next"]'); if (nl) nl.hidden = true; }
 document.getElementById('nlist').innerHTML = NEXT.map(n => `<div><em>Coming soon</em><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join('');
 }
 </script>

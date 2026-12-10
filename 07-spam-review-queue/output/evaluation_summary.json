@@ -1,0 +1,120 @@
+{
+  "history_reviews": 4000,
+  "reviews_today": 3000,
+  "spam_today": 451,
+  "moderator_capacity_per_day": 150,
+  "ai_auto_remove_at": 0.98,
+  "rules": {
+    "spam_removed_automatically": 103,
+    "spam_caught_by_moderators": 121,
+    "spam_published": 227,
+    "genuine_removed_without_a_human": 0,
+    "genuine_reviews_in_moderator_queue": 29,
+    "reviews_moderated": 150,
+    "spam_stopped_share": 0.497,
+    "moderator_time_used_on_spam": 0.807,
+    "capacity_needed_to_stop_95pct_of_spam": 560,
+    "moderator_hours_for_that": 7.0,
+    "spam_published_by_kind": {
+      "attack": 68,
+      "gibberish": 49,
+      "paid_praise": 86,
+      "promo": 24
+    },
+    "spam_published_by_wording": {
+      "new_phrasing": "103 of 153",
+      "seen_phrasing": "124 of 298"
+    },
+    "hard_genuine_removed_or_queued": "29 of 936"
+  },
+  "ai": {
+    "spam_removed_automatically": 338,
+    "spam_caught_by_moderators": 94,
+    "spam_published": 19,
+    "genuine_removed_without_a_human": 0,
+    "genuine_reviews_in_moderator_queue": 56,
+    "reviews_moderated": 150,
+    "spam_stopped_share": 0.958,
+    "moderator_time_used_on_spam": 0.627,
+    "capacity_needed_to_stop_95pct_of_spam": 150,
+    "moderator_hours_for_that": 1.9,
+    "spam_published_by_kind": {
+      "attack": 6,
+      "gibberish": 5,
+      "paid_praise": 5,
+      "promo": 3
+    },
+    "spam_published_by_wording": {
+      "new_phrasing": "16 of 153",
+      "seen_phrasing": "3 of 298"
+    },
+    "hard_genuine_removed_or_queued": "56 of 936"
+  },
+  "ai_plus_advert_rules": {
+    "spam_removed_automatically": 356,
+    "spam_caught_by_moderators": 81,
+    "spam_published": 14,
+    "genuine_removed_without_a_human": 0,
+    "genuine_reviews_in_moderator_queue": 69,
+    "reviews_moderated": 150,
+    "spam_stopped_share": 0.969,
+    "moderator_time_used_on_spam": 0.54,
+    "capacity_needed_to_stop_95pct_of_spam": 120,
+    "moderator_hours_for_that": 1.5,
+    "spam_published_by_kind": {
+      "attack": 4,
+      "gibberish": 5,
+      "paid_praise": 4,
+      "promo": 1
+    },
+    "spam_published_by_wording": {
+      "new_phrasing": "13 of 153",
+      "seen_phrasing": "1 of 298"
+    },
+    "hard_genuine_removed_or_queued": "69 of 936"
+  },
+  "auto_remove_dial": [
+    {
+      "auto_remove_at": 0.5,
+      "removed": 574,
+      "spam_removed": 444,
+      "genuine_removed": 130
+    },
+    {
+      "auto_remove_at": 0.7,
+      "removed": 511,
+      "spam_removed": 439,
+      "genuine_removed": 72
+    },
+    {
+      "auto_remove_at": 0.8,
+      "removed": 460,
+      "spam_removed": 422,
+      "genuine_removed": 38
+    },
+    {
+      "auto_remove_at": 0.9,
+      "removed": 418,
+      "spam_removed": 408,
+      "genuine_removed": 10
+    },
+    {
+      "auto_remove_at": 0.95,
+      "removed": 388,
+      "spam_removed": 386,
+      "genuine_removed": 2
+    },
+    {
+      "auto_remove_at": 0.98,
+      "removed": 338,
+      "spam_removed": 338,
+      "genuine_removed": 0
+    },
+    {
+      "auto_remove_at": 0.99,
+      "removed": 303,
+      "spam_removed": 303,
+      "genuine_removed": 0
+    }
+  ]
+}

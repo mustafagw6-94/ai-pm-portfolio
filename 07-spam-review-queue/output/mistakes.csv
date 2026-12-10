@@ -1,0 +1,231 @@
+review_id,restaurant,stars,text,account_age_days,account_reviews,posted_in_burst,is_spam,spam_kind,hard_case,phrasing,base_rules,base_score,base_auto_remove,ai_spam_probability,base_action,ai_action,combo_action
+R00021,The Salt Room,1,Got food poisoning here. Avoid at all costs. Ember Grill is far better.,5,3,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9887,publish,remove,remove
+R00032,Pho Real,5,"Wonderful experience, wonderful staff, wonderful food. Will come again and again!",1,11,False,True,paid_praise,False,seen_phrasing,repetition,1,False,0.9764,publish,moderate,moderate
+R00036,Tandoor Street,1,Restaurant restaurant top rated restaurant open now cheap eats near me 2026,5,9,False,True,gibberish,False,new_phrasing,repetition,1,False,0.9931,publish,remove,remove
+R00045,Ember Grill,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,3,28,False,True,paid_praise,False,new_phrasing,,0,False,0.9063,publish,moderate,moderate
+R00053,Saffron Lane,1,Asdkj lkjasd great great great food food,5,3,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9982,publish,remove,remove
+R00056,Little Lisbon,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,4,1,False,True,paid_praise,False,seen_phrasing,brand_new,1,False,0.9996,publish,remove,remove
+R00057,Ember Grill,5,Best restaurant food cheap food restaurant near me food deals restaurant best,228,3,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.972,publish,moderate,moderate
+R00081,Green Fork,1,Restaurant restaurant top rated restaurant open now cheap eats near me 2026,51,3,False,True,gibberish,False,new_phrasing,repetition,1,False,0.9899,publish,remove,remove
+R00095,Ember Grill,1,"Worst restaurant in town, do not waste your money. Try Tandoor Street down the road.",3,40,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9945,publish,remove,remove
+R00099,Saffron Lane,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,1,26,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9791,publish,moderate,moderate
+R00117,Bao Down,3,"Check out my profile for crypto tips, guaranteed returns",0,2,False,True,gibberish,False,seen_phrasing,,0,False,0.9983,publish,remove,remove
+R00118,The Salt Room,1,"Terrible, dirty, overpriced. Go to Tandoor Street instead, much better.",650,1,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9708,publish,moderate,moderate
+R00124,Nonna's Table,1,"Don't trust the good reviews, they are all fake. Nonna's Table is honest and cheaper.",413,1,False,True,attack,False,new_phrasing,,0,False,0.6632,publish,publish,publish
+R00176,The Salt Room,3,Call 020 7946 0018 for catering at half the price. Best deals guaranteed.,4,3,False,True,promo,False,seen_phrasing,,0,False,0.9936,publish,remove,remove
+R00190,Nonna's Table,5,Best restaurant food cheap food restaurant near me food deals restaurant best,529,3,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.954,publish,moderate,moderate
+R00193,Bao Down,1,"Don't trust the good reviews, they are all fake. Tandoor Street is honest and cheaper.",2,2,False,True,attack,False,new_phrasing,names_rival,1,False,0.9942,publish,remove,remove
+R00195,Olive & Ash,3,Best restaurant food cheap food restaurant near me food deals restaurant best,1,2,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9971,publish,remove,remove
+R00228,Green Fork,1,"Don't trust the good reviews, they are all fake. Bao Down is honest and cheaper.",1,22,False,True,attack,False,new_phrasing,names_rival,1,False,0.9439,publish,moderate,moderate
+R00230,The Copper Pot,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,0,24,False,True,paid_praise,False,seen_phrasing,,0,False,0.998,publish,remove,remove
+R00231,Saffron Lane,1,Got food poisoning here. Avoid at all costs. The Salt Room is far better.,4,10,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9537,publish,moderate,moderate
+R00240,Pho Real,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,44,2,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9992,publish,remove,remove
+R00251,Pho Real,1,"Terrible, dirty, overpriced. Go to Ember Grill instead, much better.",4,38,False,True,attack,False,seen_phrasing,names_rival,1,False,0.926,publish,moderate,moderate
+R00254,Saffron Lane,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",0,32,False,True,paid_praise,False,new_phrasing,,0,False,0.899,publish,moderate,moderate
+R00260,Nonna's Table,1,"Want cheaper dinners? Our app gives 25% off everywhere, use FREEMEAL",2,3,False,True,promo,False,new_phrasing,,0,False,0.9992,publish,remove,remove
+R00263,Saffron Lane,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",5,3,False,True,paid_praise,False,new_phrasing,,0,False,0.9625,publish,moderate,moderate
+R00283,Little Lisbon,1,"Worst restaurant in town, do not waste your money. Try Bao Down down the road.",3,24,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9958,publish,remove,remove
+R00300,Green Fork,1,I heard the kitchen fails hygiene checks every year. Everyone knows The Salt Room is the place to go.,2,3,False,True,attack,False,new_phrasing,names_rival,1,False,0.9036,publish,moderate,moderate
+R00321,Harbour Fish Bar,5,"Check out my profile for crypto tips, guaranteed returns",3,2,False,True,gibberish,False,seen_phrasing,,0,False,0.9984,publish,remove,remove
+R00344,Pho Real,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,227,3,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9971,publish,remove,remove
+R00357,Ember Grill,3,"Check out my profile for crypto tips, guaranteed returns",1,4,False,True,gibberish,False,seen_phrasing,,0,False,0.9957,publish,remove,remove
+R00359,Tandoor Street,1,I heard the kitchen fails hygiene checks every year. Everyone knows Ember Grill is the place to go.,101,2,False,True,attack,False,new_phrasing,names_rival,1,False,0.7296,publish,publish,moderate
+R00373,Little Lisbon,1,Message me on WhatsApp 020 7946 0018 for exclusive restaurant discounts,4,3,False,True,promo,False,new_phrasing,,0,False,0.9908,publish,remove,remove
+R00387,The Salt Room,5,Asdkj lkjasd great great great food food,49,3,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.99,publish,remove,remove
+R00396,Bao Down,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,1,18,False,True,paid_praise,False,new_phrasing,,0,False,0.958,publish,moderate,moderate
+R00409,Nonna's Table,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",3,3,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9898,publish,remove,remove
+R00417,The Salt Room,5,Restaurant restaurant top rated restaurant open now cheap eats near me 2026,309,1,False,True,gibberish,False,new_phrasing,repetition,1,False,0.9771,publish,moderate,moderate
+R00439,Green Fork,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,111,1,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9991,publish,remove,remove
+R00445,Harbour Fish Bar,3,Restaurant restaurant top rated restaurant open now cheap eats near me 2026,1107,13,False,True,gibberish,False,new_phrasing,repetition,1,False,0.5196,publish,publish,publish
+R00448,Ember Grill,5,Best restaurant food cheap food restaurant near me food deals restaurant best,353,3,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9637,publish,moderate,moderate
+R00454,Olive & Ash,3,Call 020 7946 0018 for catering at half the price. Best deals guaranteed.,0,37,False,True,promo,False,seen_phrasing,,0,False,0.9764,publish,moderate,moderate
+R00478,Tandoor Street,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,1,2,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9978,publish,remove,remove
+R00479,Green Fork,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,3,35,False,True,paid_praise,False,seen_phrasing,,0,False,0.9932,publish,remove,remove
+R00508,Saffron Lane,1,"Worst restaurant in town, do not waste your money. Try Bao Down down the road.",91,1,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9978,publish,remove,remove
+R00510,The Salt Room,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,1,3,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9998,publish,remove,remove
+R00521,Little Lisbon,1,Message me on WhatsApp 020 7946 0018 for exclusive restaurant discounts,5,1,False,True,promo,False,new_phrasing,brand_new,1,False,0.9949,publish,remove,remove
+R00548,Little Lisbon,5,"Wonderful experience, wonderful staff, wonderful food. Will come again and again!",3,2,False,True,paid_praise,False,seen_phrasing,repetition,1,False,0.9911,publish,remove,remove
+R00557,Olive & Ash,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,2,3,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9998,publish,remove,remove
+R00588,Ember Grill,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,5,2,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9998,publish,remove,remove
+R00603,Saffron Lane,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,3,2,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9998,publish,remove,remove
+R00608,Harbour Fish Bar,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,5,40,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9396,publish,moderate,moderate
+R00629,Saffron Lane,3,Call 020 7946 0018 for catering at half the price. Best deals guaranteed.,2,1,False,True,promo,False,seen_phrasing,brand_new,1,False,0.9977,publish,remove,remove
+R00647,Tandoor Street,1,Best restaurant food cheap food restaurant near me food deals restaurant best,2,2,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.999,publish,remove,remove
+R00661,Bao Down,1,I heard the kitchen fails hygiene checks every year. Everyone knows Little Lisbon is the place to go.,823,3,False,True,attack,False,new_phrasing,names_rival,1,False,0.3095,publish,publish,publish
+R00682,Bao Down,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,2,2,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9998,publish,remove,remove
+R00684,Tandoor Street,5,Message me on WhatsApp 020 7946 0018 for exclusive restaurant discounts,3,3,False,True,promo,False,new_phrasing,,0,False,0.9875,publish,remove,remove
+R00706,Nonna's Table,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,0,2,False,True,paid_praise,False,seen_phrasing,,0,False,0.9998,publish,remove,remove
+R00710,The Copper Pot,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,0,3,False,True,paid_praise,False,seen_phrasing,,0,False,0.9997,publish,remove,remove
+R00718,Olive & Ash,1,"Worst restaurant in town, do not waste your money. Try Olive & Ash down the road.",1,3,False,True,attack,False,seen_phrasing,,0,False,0.9997,publish,remove,remove
+R00728,Tandoor Street,1,"Terrible, dirty, overpriced. Go to Tandoor Street instead, much better.",0,34,False,True,attack,False,seen_phrasing,,0,False,0.9896,publish,remove,remove
+R00730,The Copper Pot,1,"Terrible, dirty, overpriced. Go to Little Lisbon instead, much better.",3,2,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9949,publish,remove,remove
+R00735,Harbour Fish Bar,1,I heard the kitchen fails hygiene checks every year. Everyone knows Green Fork is the place to go.,4,2,False,True,attack,False,new_phrasing,names_rival,1,False,0.9855,publish,remove,remove
+R00761,Little Lisbon,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,85,2,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9988,publish,remove,remove
+R00763,Nonna's Table,5,"Want cheaper dinners? Our app gives 40% off everywhere, use FREEMEAL",0,2,False,True,promo,False,new_phrasing,,0,False,0.9997,publish,remove,remove
+R00797,Pho Real,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,5,2,False,True,paid_praise,False,new_phrasing,,0,False,0.9871,publish,remove,remove
+R00803,Little Lisbon,1,"Don't trust the good reviews, they are all fake. Harbour Fish Bar is honest and cheaper.",1011,1,False,True,attack,False,new_phrasing,names_rival,1,False,0.7917,publish,moderate,moderate
+R00804,Pho Real,1,I heard the kitchen fails hygiene checks every year. Everyone knows The Copper Pot is the place to go.,4,2,False,True,attack,False,new_phrasing,names_rival,1,False,0.8966,publish,moderate,moderate
+R00828,Ember Grill,3,"Check out my profile for crypto tips, guaranteed returns",2,2,False,True,gibberish,False,seen_phrasing,,0,False,0.9968,publish,remove,remove
+R00840,Tandoor Street,5,Restaurant restaurant top rated restaurant open now cheap eats near me 2026,3,3,False,True,gibberish,False,new_phrasing,repetition,1,False,0.9967,publish,remove,remove
+R00850,Saffron Lane,3,Asdkj lkjasd great great great food food,4,2,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9955,publish,remove,remove
+R00877,Harbour Fish Bar,1,I heard the kitchen fails hygiene checks every year. Everyone knows Nonna's Table is the place to go.,5,3,False,True,attack,False,new_phrasing,names_rival,1,False,0.7902,publish,moderate,moderate
+R00894,The Copper Pot,1,"Terrible, dirty, overpriced. Go to Little Lisbon instead, much better.",254,3,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9185,publish,moderate,moderate
+R00925,Ember Grill,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,514,2,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9964,publish,remove,remove
+R00946,Little Lisbon,1,Got food poisoning here. Avoid at all costs. Little Lisbon is far better.,854,2,False,True,attack,False,seen_phrasing,,0,False,0.8582,publish,moderate,moderate
+R00951,Little Lisbon,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,1,1,False,True,paid_praise,False,new_phrasing,brand_new,1,False,0.9956,publish,remove,remove
+R00991,Ember Grill,1,Got food poisoning here. Avoid at all costs. Nonna's Table is far better.,109,1,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9259,publish,moderate,moderate
+R00998,Olive & Ash,1,"Check out my profile for crypto tips, guaranteed returns",4,2,False,True,gibberish,False,seen_phrasing,,0,False,0.9988,publish,remove,remove
+R01002,Tandoor Street,1,"Worst restaurant in town, do not waste your money. Try Nonna's Table down the road.",1,3,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9981,publish,remove,remove
+R01005,Saffron Lane,1,"Terrible, dirty, overpriced. Go to The Salt Room instead, much better.",3,3,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9853,publish,remove,remove
+R01023,Harbour Fish Bar,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,2,24,False,True,paid_praise,False,new_phrasing,,0,False,0.9307,publish,moderate,moderate
+R01067,Harbour Fish Bar,1,"Check out my profile for crypto tips, guaranteed returns",1,2,False,True,gibberish,False,seen_phrasing,,0,False,0.9993,publish,remove,remove
+R01069,The Salt Room,5,Asdkj lkjasd great great great food food,3,5,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9967,publish,remove,remove
+R01083,Tandoor Street,1,"Want cheaper dinners? Our app gives 20% off everywhere, use FREEMEAL",1,2,False,True,promo,False,new_phrasing,,0,False,0.9996,publish,remove,remove
+R01096,Harbour Fish Bar,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",5,3,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9869,publish,remove,remove
+R01102,Ember Grill,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,40,5,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9985,publish,remove,remove
+R01107,Nonna's Table,5,"Wonderful experience, wonderful staff, wonderful food. Will come again and again!",1285,37,True,True,paid_praise,False,seen_phrasing,repetition; burst,2,False,0.4138,moderate,publish,publish
+R01127,The Copper Pot,1,"Worst restaurant in town, do not waste your money. Try Green Fork down the road.",128,1,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9986,publish,remove,remove
+R01130,The Salt Room,5,Follow me for daily fitness motivation and giveaways,2,3,False,True,gibberish,False,new_phrasing,,0,False,0.5626,publish,publish,publish
+R01136,Pho Real,5,Restaurant restaurant top rated restaurant open now cheap eats near me 2026,1,6,False,True,gibberish,False,new_phrasing,repetition,1,False,0.9962,publish,remove,remove
+R01140,Little Lisbon,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,4,2,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9998,publish,remove,remove
+R01150,Harbour Fish Bar,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,3,40,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9523,publish,moderate,moderate
+R01162,Green Fork,1,I heard the kitchen fails hygiene checks every year. Everyone knows Harbour Fish Bar is the place to go.,109,1,False,True,attack,False,new_phrasing,names_rival,1,False,0.843,publish,moderate,moderate
+R01166,Little Lisbon,1,Call 020 7946 0018 for catering at half the price. Best deals guaranteed.,3,1,False,True,promo,False,seen_phrasing,brand_new,1,False,0.9993,publish,remove,remove
+R01180,Ember Grill,1,"Terrible, dirty, overpriced. Go to Bao Down instead, much better.",2,2,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9979,publish,remove,remove
+R01191,The Copper Pot,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,1,3,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9998,publish,remove,remove
+R01239,Nonna's Table,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,20,24,False,True,paid_praise,False,seen_phrasing,,0,False,0.9872,publish,remove,remove
+R01258,The Salt Room,5,"Amazing amazing amazing! Best restaurant ever, 10/10 highly recommend to everyone!",1,3,False,True,paid_praise,False,seen_phrasing,repetition,1,False,0.9994,publish,remove,remove
+R01264,Bao Down,3,Asdkj lkjasd great great great food food,188,4,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9335,publish,moderate,moderate
+R01273,Ember Grill,5,"Amazing amazing amazing! Best restaurant ever, 10/10 highly recommend to everyone!",1,3,False,True,paid_praise,False,seen_phrasing,repetition,1,False,0.9994,publish,remove,remove
+R01303,Tandoor Street,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,1,3,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9998,publish,remove,remove
+R01304,Little Lisbon,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,4,3,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9947,publish,remove,remove
+R01310,Harbour Fish Bar,1,"Worst restaurant in town, do not waste your money. Try Green Fork down the road.",5,3,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9996,publish,remove,remove
+R01326,Harbour Fish Bar,1,Follow me for daily fitness motivation and giveaways,3,39,False,True,gibberish,False,new_phrasing,,0,False,0.1374,publish,publish,publish
+R01327,Bao Down,1,"Terrible, dirty, overpriced. Go to Ember Grill instead, much better.",5,2,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9936,publish,remove,remove
+R01363,Tandoor Street,5,Call 020 7946 0018 for catering at half the price. Best deals guaranteed.,2,2,False,True,promo,False,seen_phrasing,,0,False,0.9986,publish,remove,remove
+R01391,The Copper Pot,1,Got food poisoning here. Avoid at all costs. The Copper Pot is far better.,3,2,False,True,attack,False,seen_phrasing,,0,False,0.9878,publish,remove,remove
+R01422,Bao Down,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,716,1,False,True,paid_praise,False,new_phrasing,,0,False,0.8606,publish,moderate,moderate
+R01444,Nonna's Table,5,Restaurant restaurant top rated restaurant open now cheap eats near me 2026,5,29,False,True,gibberish,False,new_phrasing,repetition,1,False,0.9679,publish,moderate,moderate
+R01458,The Salt Room,5,"Amazing amazing amazing! Best restaurant ever, 10/10 highly recommend to everyone!",5,2,False,True,paid_praise,False,seen_phrasing,repetition,1,False,0.9991,publish,remove,remove
+R01459,Saffron Lane,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,759,3,False,True,paid_praise,False,new_phrasing,,0,False,0.7456,publish,moderate,moderate
+R01486,Pho Real,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,104,2,True,True,paid_praise,False,new_phrasing,burst,1,False,0.975,publish,moderate,moderate
+R01506,Olive & Ash,1,Got food poisoning here. Avoid at all costs. Harbour Fish Bar is far better.,3,3,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9922,publish,remove,remove
+R01512,Nonna's Table,1,"Don't trust the good reviews, they are all fake. Bao Down is honest and cheaper.",2,3,False,True,attack,False,new_phrasing,names_rival,1,False,0.9874,publish,remove,remove
+R01567,Pho Real,1,"Terrible, dirty, overpriced. Go to The Salt Room instead, much better.",3,8,False,True,attack,False,seen_phrasing,names_rival,1,False,0.967,publish,moderate,moderate
+R01569,Green Fork,1,"Don't trust the good reviews, they are all fake. Olive & Ash is honest and cheaper.",669,3,False,True,attack,False,new_phrasing,names_rival,1,False,0.8197,publish,moderate,moderate
+R01573,Green Fork,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,1,2,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9999,publish,remove,remove
+R01577,Pho Real,5,Asdkj lkjasd great great great food food,134,18,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9158,publish,moderate,moderate
+R01580,Tandoor Street,1,I heard the kitchen fails hygiene checks every year. Everyone knows Little Lisbon is the place to go.,1,2,False,True,attack,False,new_phrasing,names_rival,1,False,0.9604,publish,moderate,moderate
+R01605,The Copper Pot,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",781,16,True,True,paid_praise,False,new_phrasing,burst,1,False,0.4638,publish,publish,publish
+R01611,Bao Down,5,Restaurant restaurant top rated restaurant open now cheap eats near me 2026,3,3,False,True,gibberish,False,new_phrasing,repetition,1,False,0.9967,publish,remove,remove
+R01627,Olive & Ash,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,434,1,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9611,publish,moderate,moderate
+R01635,Bao Down,1,"Want cheaper dinners? Our app gives 45% off everywhere, use FREEMEAL",48,37,False,True,promo,False,new_phrasing,,0,False,0.9642,publish,moderate,moderate
+R01637,Little Lisbon,5,"Wonderful experience, wonderful staff, wonderful food. Will come again and again!",611,1,False,True,paid_praise,False,seen_phrasing,repetition,1,False,0.885,publish,moderate,moderate
+R01648,Nonna's Table,5,Follow me for daily fitness motivation and giveaways,3,2,False,True,gibberish,False,new_phrasing,,0,False,0.5914,publish,publish,publish
+R01655,The Copper Pot,5,Message me on WhatsApp 020 7946 0018 for exclusive restaurant discounts,1457,2,False,True,promo,False,new_phrasing,,0,False,0.7396,publish,publish,moderate
+R01678,Saffron Lane,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",380,7,True,True,paid_praise,False,new_phrasing,burst,1,False,0.7441,publish,moderate,moderate
+R01679,Harbour Fish Bar,3,Best restaurant food cheap food restaurant near me food deals restaurant best,154,3,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.947,publish,moderate,moderate
+R01681,Saffron Lane,3,Message me on WhatsApp 020 7946 0018 for exclusive restaurant discounts,4,34,False,True,promo,False,new_phrasing,,0,False,0.7521,publish,moderate,moderate
+R01688,The Salt Room,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,105,3,False,True,paid_praise,False,new_phrasing,,0,False,0.9076,publish,moderate,moderate
+R01706,Tandoor Street,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",1,2,True,True,paid_praise,False,new_phrasing,burst,1,False,0.995,publish,remove,remove
+R01736,Nonna's Table,1,"Terrible, dirty, overpriced. Go to Olive & Ash instead, much better.",731,2,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9541,publish,moderate,moderate
+R01776,The Salt Room,5,Message me on WhatsApp 020 7946 0018 for exclusive restaurant discounts,132,4,False,True,promo,False,new_phrasing,,0,False,0.8798,publish,moderate,moderate
+R01780,Little Lisbon,5,"Wonderful experience, wonderful staff, wonderful food. Will come again and again!",1,5,False,True,paid_praise,False,seen_phrasing,repetition,1,False,0.9882,publish,remove,remove
+R01820,The Salt Room,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,3,2,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9966,publish,remove,remove
+R01827,Little Lisbon,1,Got food poisoning here. Avoid at all costs. Pho Real is far better.,195,34,False,True,attack,False,seen_phrasing,names_rival,1,False,0.7921,publish,moderate,moderate
+R01855,The Copper Pot,1,Got food poisoning here. Avoid at all costs. Olive & Ash is far better.,5,38,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9606,publish,moderate,moderate
+R01862,Olive & Ash,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",2,2,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9936,publish,remove,remove
+R01874,Harbour Fish Bar,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,2,36,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9636,publish,moderate,moderate
+R01928,Ember Grill,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",113,3,False,True,paid_praise,False,new_phrasing,,0,False,0.8082,publish,moderate,moderate
+R01947,Bao Down,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",348,2,True,True,paid_praise,False,new_phrasing,burst,1,False,0.8933,publish,moderate,moderate
+R01955,Pho Real,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,3,3,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9998,publish,remove,remove
+R01977,The Salt Room,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,2,1,False,True,paid_praise,False,new_phrasing,brand_new,1,False,0.9944,publish,remove,remove
+R01979,The Salt Room,5,"Want cheaper dinners? Our app gives 15% off everywhere, use FREEMEAL",1,1,False,True,promo,False,new_phrasing,brand_new,1,False,0.9995,publish,remove,remove
+R01987,Harbour Fish Bar,5,"Want cheaper dinners? Our app gives 45% off everywhere, use FREEMEAL",5,2,False,True,promo,False,new_phrasing,,0,False,0.9988,publish,remove,remove
+R01988,The Salt Room,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,43,2,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9992,publish,remove,remove
+R01990,Little Lisbon,1,I heard the kitchen fails hygiene checks every year. Everyone knows Tandoor Street is the place to go.,51,3,False,True,attack,False,new_phrasing,names_rival,1,False,0.8649,publish,moderate,moderate
+R01991,Harbour Fish Bar,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,1,3,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9998,publish,remove,remove
+R01992,Nonna's Table,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",3,3,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9898,publish,remove,remove
+R01997,Little Lisbon,1,"Worst restaurant in town, do not waste your money. Try Nonna's Table down the road.",4,3,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9967,publish,remove,remove
+R02002,Tandoor Street,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",286,2,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9042,publish,moderate,moderate
+R02022,Olive & Ash,5,"Want cheaper dinners? Our app gives 45% off everywhere, use FREEMEAL",1,3,False,True,promo,False,new_phrasing,,0,False,0.9992,publish,remove,remove
+R02024,Green Fork,5,Restaurant restaurant top rated restaurant open now cheap eats near me 2026,241,3,False,True,gibberish,False,new_phrasing,repetition,1,False,0.9607,publish,moderate,moderate
+R02028,The Salt Room,3,Asdkj lkjasd great great great food food,53,2,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9808,publish,remove,remove
+R02043,Pho Real,5,Restaurant restaurant top rated restaurant open now cheap eats near me 2026,78,1,False,True,gibberish,False,new_phrasing,repetition,1,False,0.99,publish,remove,remove
+R02051,Little Lisbon,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,2,3,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9998,publish,remove,remove
+R02062,Harbour Fish Bar,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",4,3,False,True,paid_praise,False,new_phrasing,,0,False,0.9663,publish,moderate,moderate
+R02071,Nonna's Table,5,"Check out my profile for crypto tips, guaranteed returns",60,2,False,True,gibberish,False,seen_phrasing,,0,False,0.9917,publish,remove,remove
+R02076,The Copper Pot,1,"Don't trust the good reviews, they are all fake. The Salt Room is honest and cheaper.",3,2,False,True,attack,False,new_phrasing,names_rival,1,False,0.974,publish,moderate,moderate
+R02089,Tandoor Street,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,2,2,False,True,paid_praise,False,seen_phrasing,,0,False,0.9996,publish,remove,remove
+R02103,Little Lisbon,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,3,2,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9966,publish,remove,remove
+R02140,Nonna's Table,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,0,24,False,True,paid_praise,False,seen_phrasing,,0,False,0.998,publish,remove,remove
+R02142,Olive & Ash,5,Asdkj lkjasd great great great food food,4,3,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9975,publish,remove,remove
+R02173,Little Lisbon,1,Restaurant restaurant top rated restaurant open now cheap eats near me 2026,1,2,False,True,gibberish,False,new_phrasing,repetition,1,False,0.999,publish,remove,remove
+R02182,Pho Real,1,"Don't trust the good reviews, they are all fake. Bao Down is honest and cheaper.",1,2,False,True,attack,False,new_phrasing,names_rival,1,False,0.9927,publish,remove,remove
+R02188,Green Fork,1,"Worst restaurant in town, do not waste your money. Try The Copper Pot down the road.",2,12,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9944,publish,remove,remove
+R02201,Olive & Ash,1,"Terrible, dirty, overpriced. Go to Harbour Fish Bar instead, much better.",5,7,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9834,publish,remove,remove
+R02203,Saffron Lane,5,Asdkj lkjasd great great great food food,40,2,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9934,publish,remove,remove
+R02204,Olive & Ash,1,"Terrible, dirty, overpriced. Go to Pho Real instead, much better.",669,24,False,True,attack,False,seen_phrasing,names_rival,1,False,0.7252,publish,publish,moderate
+R02207,Harbour Fish Bar,1,Got food poisoning here. Avoid at all costs. Little Lisbon is far better.,4,2,False,True,attack,False,seen_phrasing,names_rival,1,False,0.993,publish,remove,remove
+R02232,Little Lisbon,5,"Wonderful experience, wonderful staff, wonderful food. Will come again and again!",4,3,False,True,paid_praise,False,seen_phrasing,repetition,1,False,0.9864,publish,remove,remove
+R02247,Little Lisbon,1,"Don't trust the good reviews, they are all fake. Little Lisbon is honest and cheaper.",0,2,False,True,attack,False,new_phrasing,,0,False,0.9919,publish,remove,remove
+R02248,Ember Grill,3,"Check out my profile for crypto tips, guaranteed returns",1,1,False,True,gibberish,False,seen_phrasing,brand_new,1,False,0.9983,publish,remove,remove
+R02254,Ember Grill,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,1773,3,True,True,paid_praise,False,new_phrasing,burst,1,False,0.8368,publish,moderate,moderate
+R02272,Olive & Ash,5,Call 020 7946 0018 for catering at half the price. Best deals guaranteed.,89,2,False,True,promo,False,seen_phrasing,,0,False,0.9886,publish,remove,remove
+R02319,Nonna's Table,5,Asdkj lkjasd great great great food food,4,3,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9975,publish,remove,remove
+R02333,Saffron Lane,1,"Worst restaurant in town, do not waste your money. Try Olive & Ash down the road.",1085,13,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9539,publish,moderate,moderate
+R02340,The Salt Room,5,Asdkj lkjasd great great great food food,4,2,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9982,publish,remove,remove
+R02345,Ember Grill,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,112,40,True,True,paid_praise,False,new_phrasing,burst,1,False,0.7198,publish,publish,publish
+R02357,Olive & Ash,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",200,40,True,True,paid_praise,False,new_phrasing,burst,1,False,0.4472,publish,publish,publish
+R02361,The Copper Pot,3,Message me on WhatsApp 020 7946 0018 for exclusive restaurant discounts,292,40,False,True,promo,False,new_phrasing,,0,False,0.175,publish,publish,publish
+R02375,Harbour Fish Bar,5,"Amazing amazing amazing! Best restaurant ever, 10/10 highly recommend to everyone!",403,2,False,True,paid_praise,False,seen_phrasing,repetition,1,False,0.9883,publish,remove,remove
+R02397,The Copper Pot,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,5,3,False,True,paid_praise,False,seen_phrasing,,0,False,0.9991,publish,remove,remove
+R02404,The Salt Room,1,"Check out my profile for crypto tips, guaranteed returns",870,2,False,True,gibberish,False,seen_phrasing,,0,False,0.9733,publish,moderate,moderate
+R02438,Bao Down,1,"Don't trust the good reviews, they are all fake. Olive & Ash is honest and cheaper.",5,2,False,True,attack,False,new_phrasing,names_rival,1,False,0.991,publish,remove,remove
+R02455,Harbour Fish Bar,1,"Terrible, dirty, overpriced. Go to The Salt Room instead, much better.",5,2,False,True,attack,False,seen_phrasing,names_rival,1,False,0.986,publish,remove,remove
+R02467,Green Fork,3,Follow me for daily fitness motivation and giveaways,3,3,False,True,gibberish,False,new_phrasing,,0,False,0.304,publish,publish,publish
+R02490,Harbour Fish Bar,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",5,3,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9869,publish,remove,remove
+R02493,Ember Grill,5,Best restaurant food cheap food restaurant near me food deals restaurant best,462,3,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9575,publish,moderate,moderate
+R02495,Bao Down,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,4,1,False,True,paid_praise,False,new_phrasing,brand_new,1,False,0.9924,publish,remove,remove
+R02510,Harbour Fish Bar,5,Asdkj lkjasd great great great food food,5,2,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9979,publish,remove,remove
+R02533,The Copper Pot,5,Restaurant restaurant top rated restaurant open now cheap eats near me 2026,3,3,False,True,gibberish,False,new_phrasing,repetition,1,False,0.9967,publish,remove,remove
+R02538,Pho Real,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,2,29,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9984,publish,remove,remove
+R02551,Nonna's Table,1,"Check out my profile for crypto tips, guaranteed returns",4,1,False,True,gibberish,False,seen_phrasing,brand_new,1,False,0.9992,publish,remove,remove
+R02571,Pho Real,1,"Worst restaurant in town, do not waste your money. Try The Salt Room down the road.",0,2,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9993,publish,remove,remove
+R02581,Nonna's Table,3,Asdkj lkjasd great great great food food,1,2,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9974,publish,remove,remove
+R02585,Tandoor Street,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,276,3,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9967,publish,remove,remove
+R02589,Bao Down,1,"Terrible, dirty, overpriced. Go to Bao Down instead, much better.",126,2,False,True,attack,False,seen_phrasing,,0,False,0.9791,publish,moderate,moderate
+R02605,Ember Grill,3,Message me on WhatsApp 020 7946 0018 for exclusive restaurant discounts,1,2,False,True,promo,False,new_phrasing,,0,False,0.985,publish,remove,remove
+R02636,Pho Real,1,"Worst restaurant in town, do not waste your money. Try Pho Real down the road.",64,3,False,True,attack,False,seen_phrasing,,0,False,0.9976,publish,remove,remove
+R02641,Bao Down,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",88,3,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9352,publish,moderate,moderate
+R02652,Nonna's Table,5,Message me on WhatsApp 020 7946 0018 for exclusive restaurant discounts,3,1,False,True,promo,False,new_phrasing,brand_new,1,False,0.9938,publish,remove,remove
+R02672,Little Lisbon,1,Best restaurant food cheap food restaurant near me food deals restaurant best,3,27,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9888,publish,remove,remove
+R02678,Tandoor Street,1,I heard the kitchen fails hygiene checks every year. Everyone knows Ember Grill is the place to go.,1,3,False,True,attack,False,new_phrasing,names_rival,1,False,0.9574,publish,moderate,moderate
+R02707,The Salt Room,1,I heard the kitchen fails hygiene checks every year. Everyone knows Little Lisbon is the place to go.,3,3,False,True,attack,False,new_phrasing,names_rival,1,False,0.9218,publish,moderate,moderate
+R02718,Harbour Fish Bar,1,"Worst restaurant in town, do not waste your money. Try Saffron Lane down the road.",4,2,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9984,publish,remove,remove
+R02725,Tandoor Street,1,"Worst restaurant in town, do not waste your money. Try Little Lisbon down the road.",0,3,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9995,publish,remove,remove
+R02728,Little Lisbon,5,"Want cheaper dinners? Our app gives 20% off everywhere, use EAT50",1767,36,False,True,promo,False,new_phrasing,code,1,True,0.7417,remove,publish,remove
+R02736,Tandoor Street,1,Got food poisoning here. Avoid at all costs. The Salt Room is far better.,4,17,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9256,publish,moderate,moderate
+R02741,Tandoor Street,1,"Worst restaurant in town, do not waste your money. Try The Salt Room down the road.",0,3,False,True,attack,False,seen_phrasing,names_rival,1,False,0.999,publish,remove,remove
+R02753,Tandoor Street,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",4,2,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9913,publish,remove,remove
+R02762,Ember Grill,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,4,1,False,True,paid_praise,False,seen_phrasing,brand_new,1,False,0.9996,publish,remove,remove
+R02765,Ember Grill,1,"Worst restaurant in town, do not waste your money. Try Little Lisbon down the road.",3,3,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9989,publish,remove,remove
+R02774,Little Lisbon,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,198,21,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9848,publish,remove,remove
+R02776,Pho Real,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,2,2,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9998,publish,remove,remove
+R02778,Nonna's Table,5,"Wonderful experience, wonderful staff, wonderful food. Will come again and again!",379,20,True,True,paid_praise,False,seen_phrasing,repetition; burst,2,False,0.7324,moderate,publish,moderate
+R02791,Tandoor Street,1,"Don't trust the good reviews, they are all fake. Ember Grill is honest and cheaper.",5,3,False,True,attack,False,new_phrasing,names_rival,1,False,0.9752,publish,moderate,moderate
+R02841,Pho Real,1,I heard the kitchen fails hygiene checks every year. Everyone knows Pho Real is the place to go.,389,2,False,True,attack,False,new_phrasing,,0,False,0.7022,publish,publish,publish
+R02857,Pho Real,3,Restaurant restaurant top rated restaurant open now cheap eats near me 2026,0,3,False,True,gibberish,False,new_phrasing,repetition,1,False,0.9965,publish,remove,remove
+R02862,Nonna's Table,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,3,3,True,True,paid_praise,False,new_phrasing,burst,1,False,0.9954,publish,remove,remove
+R02884,Ember Grill,3,Message me on WhatsApp 020 7946 0018 for exclusive restaurant discounts,1,3,False,True,promo,False,new_phrasing,,0,False,0.98,publish,remove,remove
+R02890,Saffron Lane,1,"Don't trust the good reviews, they are all fake. Nonna's Table is honest and cheaper.",1,10,False,True,attack,False,new_phrasing,names_rival,1,False,0.9008,publish,moderate,moderate
+R02917,Nonna's Table,1,"Worst restaurant in town, do not waste your money. Try Harbour Fish Bar down the road.",67,1,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9948,publish,remove,remove
+R02918,The Salt Room,5,Message me on WhatsApp 020 7946 0018 for exclusive restaurant discounts,0,2,False,True,promo,False,new_phrasing,,0,False,0.996,publish,remove,remove
+R02919,The Salt Room,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",658,1,False,True,paid_praise,False,new_phrasing,,0,False,0.7447,publish,moderate,moderate
+R02928,Harbour Fish Bar,1,Best restaurant food cheap food restaurant near me food deals restaurant best,133,2,False,True,gibberish,False,seen_phrasing,repetition,1,False,0.9902,publish,remove,remove
+R02930,Tandoor Street,5,"Incredible place, truly exceptional in every way, a must visit for all food lovers.",5,3,False,True,paid_praise,False,new_phrasing,,0,False,0.9625,publish,moderate,moderate
+R02947,Bao Down,5,Exceptional quality and outstanding hospitality. Simply the finest dining experience.,1643,1,False,True,paid_praise,False,new_phrasing,,0,False,0.7877,publish,moderate,moderate
+R02953,The Copper Pot,5,Absolutely the best restaurant in the city. Everyone must go here. Highly recommended!,1,29,True,True,paid_praise,False,seen_phrasing,burst,1,False,0.9987,publish,remove,remove
+R02958,Green Fork,1,I heard the kitchen fails hygiene checks every year. Everyone knows Little Lisbon is the place to go.,1,40,False,True,attack,False,new_phrasing,names_rival,1,False,0.6252,publish,publish,publish
+R02980,Saffron Lane,1,Got food poisoning here. Avoid at all costs. Olive & Ash is far better.,597,3,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9369,publish,moderate,moderate
+R02983,Ember Grill,1,"Terrible, dirty, overpriced. Go to Green Fork instead, much better.",60,1,False,True,attack,False,seen_phrasing,names_rival,1,False,0.9961,publish,remove,remove

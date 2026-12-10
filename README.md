@@ -2,7 +2,7 @@
 
 Small AI products, each built end to end and judged the same way. The question in every project is not "can AI do it?" but **"is it measurably better than the simple alternative, at what cost, and what should the product team do about it?"**
 
-**Website version:** open [`index.html`](index.html), or the GitHub Pages link once it is published.
+**Website:** [mustafagw6-94.github.io/ai-pm-portfolio](https://mustafagw6-94.github.io/ai-pm-portfolio/)
 
 ## Results at a glance
 
@@ -15,6 +15,7 @@ Small AI products, each built end to end and judged the same way. The question i
 | 04 | [Conversation Recap Assistant](04-conversation-recap/) | Copying key lines: 84% of key facts, old and new values mixed | **100%** of key facts (upper bound), 0 made-up details; checker catches every wrong amount and date | Ship as a draft the agent confirms; automatic fact check on every recap |
 | 05 | [Movie Recommendation System](05-movie-recommendations/) | Popularity row: 56% of viewers get a hit; shows 15% of the catalogue | **82%** get a hit; shows **93%** of the catalogue | A/B test a personalised row; keep a "Popular" row too |
 | 06 | [Alt-Text Assistant](06-alt-text-assistant/) | CMS default (product name or file name): 0 of 30 good | **29 of 30** good (upper bound); checker catches bad form but not wrong colours | Ship as a draft at upload; people confirm product descriptions |
+| 07 | [Spam Review Queue](07-spam-review-queue/) | Spam rules: 50% of spam stopped with today's moderators | **97%** stopped with the same team, 0 genuine reviews removed without a human | Ship AI + advert rules; auto-remove only above 98%; shadow mode first |
 
 All data is synthetic, with known answers planted so every result can be checked. Each case study says what would change on real data.
 
@@ -37,7 +38,7 @@ All data is synthetic, with known answers planted so every result can be checked
 | 04 | [Conversation Recap Assistant](04-conversation-recap/) | Claude recaps + fact checker vs extractive recap: accuracy, missing details, hallucinations | ✅ Done |
 | 05 | [Movie Recommendation System](05-movie-recommendations/) | Item-to-item personalised row vs popularity ranking | ✅ Done |
 | 06 | [Alt-Text Assistant](06-alt-text-assistant/) | Claude image descriptions + accessibility checker vs CMS default | ✅ Done |
-| 07 | Spam Review Queue | Detection accuracy vs human review capacity | Coming soon |
+| 07 | [Spam Review Queue](07-spam-review-queue/) | AI spam model (local) vs rules, at a fixed moderator capacity | ✅ Done |
 
 **Stack:** Python, Claude (Anthropic API), a local embedding model (WordLlama), scikit-learn, numpy and Streamlit. Every project's demo runs without an API key.
 
