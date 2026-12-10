@@ -1,0 +1,19 @@
+call_id,fact,outdated_pattern
+C01,leak noticed on,\bOn Thursday\b|noticed\W+(?:on\W+)?Thursday
+C03,leak noticed on,\bOn Monday\b|noticed\W+(?:on\W+)?Monday
+C05,leak noticed on,\bOn Monday\b|noticed\W+(?:on\W+)?Monday
+C06,goodwill payment,£\s?500\b
+C08,goodwill payment,£\s?500\b
+C10,goodwill payment,£\s?300\b
+C11,new postcode,BS8\s?7QT
+C13,new postcode,BS6\s?7QT
+C15,new postcode,BS16\s?5QT
+C16,cover end date,\b(from )?today\b
+C18,cover end date,\b(from )?today\b
+C20,cover end date,\b(from )?today\b
+C21,retry date,\b8th\b
+C23,retry date,\b19th\b
+C25,retry date,\b15th\b
+C26,value,"£\s?4,?000"
+C28,value,"£\s?2,?800"
+C30,value,"£\s?6,?000"

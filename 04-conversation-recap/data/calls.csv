@@ -1,0 +1,451 @@
+call_id,call_type,agent,customer,has_correction,transcript
+C01,new_claim,Tom,Mrs Patel,True,"Agent: Harbour Home Insurance, Tom speaking, how can I help?
+Customer: Hi, I need to make a claim. We've had water coming through the kitchen ceiling.
+Agent: I'm sorry to hear that. Can I take your policy number?
+Customer: Yes, it's HH-272962.
+Agent: Thank you, Mrs Patel. When did you first notice the leak?
+Customer: On Thursday. Actually no, sorry, it was Wednesday, I was working from home that day.
+Customer: Sorry, the dog is barking, give me a second.
+Agent: No problem at all, take your time.
+Agent: And has the water been stopped?
+Customer: Yes, a plumber came out and fixed a pipe under the bath upstairs.
+Agent: Good. Please keep the plumber's invoice, we'll need it.
+Agent: I've opened a claim for you. Your claim reference is CLM-64787.
+Agent: Just so you know, the excess on your policy is £350.
+Customer: Okay, that's fine.
+Agent: I've booked a loss adjuster to visit on 17 November, in the afternoon.
+Agent: Could you email photos of the ceiling and the damaged cupboards by Friday?
+Customer: I can do that.
+Agent: Is there anything else I can help with today?
+Customer: No, that's everything, thanks."
+C02,new_claim,Marcus,Ms Ferreira,False,"Agent: Harbour Home Insurance, Marcus speaking, how can I help?
+Customer: Hi, I need to make a claim. We've had water coming through the kitchen ceiling.
+Agent: I'm sorry to hear that. Can I take your policy number?
+Customer: Yes, it's HH-114807.
+Agent: Thank you, Ms Ferreira. When did you first notice the leak?
+Customer: On Monday, I was working from home that day.
+Agent: And has the water been stopped?
+Customer: Yes, a plumber came out and fixed a pipe under the bath upstairs.
+Agent: Good. Please keep the plumber's invoice, we'll need it.
+Agent: I've opened a claim for you. Your claim reference is CLM-58633.
+Agent: Just so you know, the excess on your policy is £350.
+Customer: Okay, that's fine.
+Customer: Sorry, the dog is barking, give me a second.
+Agent: No problem at all, take your time.
+Agent: I've booked a loss adjuster to visit on 6 November, in the morning.
+Agent: Could you email photos of the ceiling and the damaged cupboards by Monday?
+Customer: I can do that.
+Agent: Is there anything else I can help with today?
+Customer: No, that's everything, thanks."
+C03,new_claim,Priya,Mr Doyle,True,"Agent: Harbour Home Insurance, Priya speaking, how can I help?
+Customer: Hi, I need to make a claim. We've had water coming through the kitchen ceiling.
+Agent: I'm sorry to hear that. Can I take your policy number?
+Customer: Yes, it's HH-444907.
+Agent: Thank you, Mr Doyle. When did you first notice the leak?
+Customer: On Monday. Actually no, sorry, it was Wednesday, I was working from home that day.
+Customer: Is this call being recorded?
+Agent: Yes, calls are recorded for training and quality purposes.
+Agent: And has the water been stopped?
+Customer: Yes, a plumber came out and fixed a pipe under the bath upstairs.
+Agent: Good. Please keep the plumber's invoice, we'll need it.
+Agent: I've opened a claim for you. Your claim reference is CLM-80798.
+Agent: Just so you know, the excess on your policy is £250.
+Customer: Okay, that's fine.
+Agent: I've booked a loss adjuster to visit on 2 November, in the morning.
+Agent: Could you email photos of the ceiling and the damaged cupboards by Monday?
+Customer: I can do that.
+Agent: Is there anything else I can help with today?
+Customer: No, that's everything, thanks."
+C04,new_claim,Priya,Mr Haddad,False,"Agent: Harbour Home Insurance, Priya speaking, how can I help?
+Customer: Hi, I need to make a claim. We've had water coming through the kitchen ceiling.
+Agent: I'm sorry to hear that. Can I take your policy number?
+Customer: Yes, it's HH-863843.
+Agent: Thank you, Mr Haddad. When did you first notice the leak?
+Customer: On Tuesday, I was working from home that day.
+Customer: Is this call being recorded?
+Agent: Yes, calls are recorded for training and quality purposes.
+Agent: And has the water been stopped?
+Customer: Yes, a plumber came out and fixed a pipe under the bath upstairs.
+Agent: Good. Please keep the plumber's invoice, we'll need it.
+Agent: I've opened a claim for you. Your claim reference is CLM-54947.
+Agent: Just so you know, the excess on your policy is £250.
+Customer: Okay, that's fine.
+Agent: I've booked a loss adjuster to visit on 7 November, in the afternoon.
+Agent: Could you email photos of the ceiling and the damaged cupboards by Tuesday?
+Customer: I can do that.
+Agent: Is there anything else I can help with today?
+Customer: No, that's everything, thanks."
+C05,new_claim,Grace,Ms Lindqvist,True,"Agent: Harbour Home Insurance, Grace speaking, how can I help?
+Customer: Hi, I need to make a claim. We've had water coming through the kitchen ceiling.
+Agent: I'm sorry to hear that. Can I take your policy number?
+Customer: Yes, it's HH-941915.
+Agent: Thank you, Ms Lindqvist. When did you first notice the leak?
+Customer: On Monday. Actually no, sorry, it was Friday, I was working from home that day.
+Agent: And has the water been stopped?
+Customer: Yes, a plumber came out and fixed a pipe under the bath upstairs.
+Agent: Good. Please keep the plumber's invoice, we'll need it.
+Agent: I've opened a claim for you. Your claim reference is CLM-96244.
+Agent: Just so you know, the excess on your policy is £350.
+Customer: Okay, that's fine.
+Customer: It's been one of those weeks, honestly.
+Agent: I completely understand. Let's get this sorted for you.
+Agent: I've booked a loss adjuster to visit on 19 December, in the afternoon.
+Agent: Could you email photos of the ceiling and the damaged cupboards by Tuesday?
+Customer: I can do that.
+Agent: Is there anything else I can help with today?
+Customer: No, that's everything, thanks."
+C06,repair_delay_complaint,Marcus,Ms Ferreira,True,"Agent: Harbour Home Insurance, Marcus speaking.
+Customer: Hi, I'm calling about claim CLM-57870. The repairs still haven't started.
+Agent: I'm sorry, Ms Ferreira. Let me take a look.
+Customer: It's been 8 weeks since the adjuster came. We can't use the bathroom properly.
+Agent: I can see the contractor, Bayside Repairs, has not booked a start date yet.
+Customer: This is the third time I've called. Nobody calls me back.
+Agent: That's not acceptable, and I apologise.
+Customer: I think I deserve £500 for all this.
+Customer: Sorry, the dog is barking, give me a second.
+Agent: No problem at all, take your time.
+Agent: I can't authorise £500, but I can offer £150 as a goodwill payment today.
+Customer: Fine, I'll take that.
+Agent: I'm also raising a formal complaint and escalating the repair to our supplier manager.
+Agent: The supplier manager will call you within 2 working days.
+Customer: Okay. Please make sure they actually do."
+C07,repair_delay_complaint,Priya,Mr Doyle,False,"Agent: Harbour Home Insurance, Priya speaking.
+Customer: Hi, I'm calling about claim CLM-22224. The repairs still haven't started.
+Agent: I'm sorry, Mr Doyle. Let me take a look.
+Customer: It's been 6 weeks since the adjuster came. We can't use the bathroom properly.
+Customer: Is this call being recorded?
+Agent: Yes, calls are recorded for training and quality purposes.
+Agent: I can see the contractor, Bayside Repairs, has not booked a start date yet.
+Customer: This is the third time I've called. Nobody calls me back.
+Agent: That's not acceptable, and I apologise.
+Agent: I'd like to offer £200 as a goodwill payment for the delay.
+Customer: Thank you, that helps.
+Agent: I'm also raising a formal complaint and escalating the repair to our supplier manager.
+Agent: The supplier manager will call you within 2 working days.
+Customer: Okay. Please make sure they actually do."
+C08,repair_delay_complaint,Ellie,Mr Kowalski,True,"Agent: Harbour Home Insurance, Ellie speaking.
+Customer: Hi, I'm calling about claim CLM-88561. The repairs still haven't started.
+Agent: I'm sorry, Mr Kowalski. Let me take a look.
+Customer: It's been 6 weeks since the adjuster came. We can't use the bathroom properly.
+Customer: Sorry, the dog is barking, give me a second.
+Agent: No problem at all, take your time.
+Agent: I can see the contractor, Bayside Repairs, has not booked a start date yet.
+Customer: This is the third time I've called. Nobody calls me back.
+Agent: That's not acceptable, and I apologise.
+Customer: I think I deserve £500 for all this.
+Agent: I can't authorise £500, but I can offer £200 as a goodwill payment today.
+Customer: Fine, I'll take that.
+Agent: I'm also raising a formal complaint and escalating the repair to our supplier manager.
+Agent: The supplier manager will call you within 2 working days.
+Customer: Okay. Please make sure they actually do."
+C09,repair_delay_complaint,Grace,Mr Kowalski,False,"Agent: Harbour Home Insurance, Grace speaking.
+Customer: Hi, I'm calling about claim CLM-97775. The repairs still haven't started.
+Agent: I'm sorry, Mr Kowalski. Let me take a look.
+Customer: It's been 6 weeks since the adjuster came. We can't use the bathroom properly.
+Agent: I can see the contractor, Bayside Repairs, has not booked a start date yet.
+Customer: This is the third time I've called. Nobody calls me back.
+Customer: Sorry, the dog is barking, give me a second.
+Agent: No problem at all, take your time.
+Agent: That's not acceptable, and I apologise.
+Agent: I'd like to offer £150 as a goodwill payment for the delay.
+Customer: Thank you, that helps.
+Agent: I'm also raising a formal complaint and escalating the repair to our supplier manager.
+Agent: The supplier manager will call you within 2 working days.
+Customer: Okay. Please make sure they actually do."
+C10,repair_delay_complaint,Grace,Ms Lindqvist,True,"Agent: Harbour Home Insurance, Grace speaking.
+Customer: Hi, I'm calling about claim CLM-23536. The repairs still haven't started.
+Agent: I'm sorry, Ms Lindqvist. Let me take a look.
+Customer: It's been 6 weeks since the adjuster came. We can't use the bathroom properly.
+Customer: Is this call being recorded?
+Agent: Yes, calls are recorded for training and quality purposes.
+Agent: I can see the contractor, Bayside Repairs, has not booked a start date yet.
+Customer: This is the third time I've called. Nobody calls me back.
+Agent: That's not acceptable, and I apologise.
+Customer: I think I deserve £300 for all this.
+Agent: I can't authorise £300, but I can offer £100 as a goodwill payment today.
+Customer: Fine, I'll take that.
+Agent: I'm also raising a formal complaint and escalating the repair to our supplier manager.
+Agent: The supplier manager will call you within 2 working days.
+Customer: Okay. Please make sure they actually do."
+C11,change_of_address,Sam,Mr Haddad,True,"Agent: Harbour Home Insurance, Sam speaking.
+Customer: Hi, we're moving house and I need to update my policy.
+Agent: Congratulations! Can I have your policy number?
+Customer: HH-644905.
+Agent: Thank you. What's the new address?
+Customer: 14 Linden Road, postcode BS8 7QT. Oh wait, that's the old one. The new postcode is BS6 1LR.
+Customer: Sorry, the dog is barking, give me a second.
+Agent: No problem at all, take your time.
+Agent: And when do you move in?
+Customer: We get the keys on 13 December.
+Agent: I'll set the change to start that day.
+Customer: Will the price change?
+Agent: Yes, the new area costs a bit more, so your premium goes up by £3.50 a month.
+Customer: That's okay.
+Agent: Your updated documents will be emailed within 2 working days.
+Customer: Perfect, thank you."
+C12,change_of_address,Grace,Mrs Clarke,False,"Agent: Harbour Home Insurance, Grace speaking.
+Customer: Hi, we're moving house and I need to update my policy.
+Agent: Congratulations! Can I have your policy number?
+Customer: HH-689107.
+Customer: It's been one of those weeks, honestly.
+Agent: I completely understand. Let's get this sorted for you.
+Agent: Thank you. What's the new address?
+Customer: 14 Linden Road, postcode BS14 8LR.
+Agent: And when do you move in?
+Customer: We get the keys on 3 December.
+Agent: I'll set the change to start that day.
+Customer: Will the price change?
+Agent: Yes, the new area costs a bit more, so your premium goes up by £4.20 a month.
+Customer: That's okay.
+Agent: Your updated documents will be emailed within 2 working days.
+Customer: Perfect, thank you."
+C13,change_of_address,Sam,Mr Doyle,True,"Agent: Harbour Home Insurance, Sam speaking.
+Customer: Hi, we're moving house and I need to update my policy.
+Agent: Congratulations! Can I have your policy number?
+Customer: HH-360670.
+Customer: It's been one of those weeks, honestly.
+Agent: I completely understand. Let's get this sorted for you.
+Agent: Thank you. What's the new address?
+Customer: 14 Linden Road, postcode BS6 7QT. Oh wait, that's the old one. The new postcode is BS3 6LR.
+Agent: And when do you move in?
+Customer: We get the keys on 22 November.
+Agent: I'll set the change to start that day.
+Customer: Will the price change?
+Agent: Yes, the new area costs a bit more, so your premium goes up by £6.75 a month.
+Customer: That's okay.
+Agent: Your updated documents will be emailed within 2 working days.
+Customer: Perfect, thank you."
+C14,change_of_address,Ellie,Ms Ferreira,False,"Agent: Harbour Home Insurance, Ellie speaking.
+Customer: Hi, we're moving house and I need to update my policy.
+Agent: Congratulations! Can I have your policy number?
+Customer: HH-246369.
+Agent: Thank you. What's the new address?
+Customer: 14 Linden Road, postcode BS7 6LR.
+Agent: And when do you move in?
+Customer: We get the keys on 27 November.
+Agent: I'll set the change to start that day.
+Customer: Will the price change?
+Customer: Is this call being recorded?
+Agent: Yes, calls are recorded for training and quality purposes.
+Agent: Yes, the new area costs a bit more, so your premium goes up by £8.10 a month.
+Customer: That's okay.
+Agent: Your updated documents will be emailed within 2 working days.
+Customer: Perfect, thank you."
+C15,change_of_address,Sam,Mrs Okafor,True,"Agent: Harbour Home Insurance, Sam speaking.
+Customer: Hi, we're moving house and I need to update my policy.
+Agent: Congratulations! Can I have your policy number?
+Customer: HH-990599.
+Agent: Thank you. What's the new address?
+Customer: 14 Linden Road, postcode BS16 5QT. Oh wait, that's the old one. The new postcode is BS5 9LR.
+Agent: And when do you move in?
+Customer: We get the keys on 20 December.
+Agent: I'll set the change to start that day.
+Customer: Will the price change?
+Customer: Is this call being recorded?
+Agent: Yes, calls are recorded for training and quality purposes.
+Agent: Yes, the new area costs a bit more, so your premium goes up by £6.75 a month.
+Customer: That's okay.
+Agent: Your updated documents will be emailed within 2 working days.
+Customer: Perfect, thank you."
+C16,cancellation,Ellie,Ms Ferreira,True,"Agent: Harbour Home Insurance, Ellie speaking.
+Customer: I'd like to cancel my home insurance, please. I've found a cheaper quote.
+Agent: I'm sorry to hear that. What's your policy number?
+Customer: HH-231997.
+Agent: Is there anything we could do to keep you?
+Customer: Not really, the other quote is a lot cheaper.
+Customer: Can you cancel it from today?
+Customer: Is this call being recorded?
+Agent: Yes, calls are recorded for training and quality purposes.
+Agent: I can. Though your new cover doesn't start until 30 November, so you'd have a gap.
+Customer: Oh, good point. Make it 30 November then.
+Agent: Done. Cover ends on 30 November.
+Agent: You'll get a refund of £65 for the unused months, minus a £30 cancellation fee.
+Agent: It goes back to the card ending 6343 within 5 working days.
+Customer: Great, thanks."
+C17,cancellation,Marcus,Mr Bennett,False,"Agent: Harbour Home Insurance, Marcus speaking.
+Customer: I'd like to cancel my home insurance, please. I've found a cheaper quote.
+Agent: I'm sorry to hear that. What's your policy number?
+Customer: HH-525309.
+Customer: Sorry, the dog is barking, give me a second.
+Agent: No problem at all, take your time.
+Agent: Is there anything we could do to keep you?
+Customer: Not really, the other quote is a lot cheaper.
+Customer: The new policy starts on 30 November, so cancel it from then.
+Agent: Done. Cover ends on 30 November.
+Agent: You'll get a refund of £100 for the unused months, minus a £25 cancellation fee.
+Agent: It goes back to the card ending 3325 within 5 working days.
+Customer: Great, thanks."
+C18,cancellation,Sam,Mrs Clarke,True,"Agent: Harbour Home Insurance, Sam speaking.
+Customer: I'd like to cancel my home insurance, please. I've found a cheaper quote.
+Agent: I'm sorry to hear that. What's your policy number?
+Customer: HH-772910.
+Agent: Is there anything we could do to keep you?
+Customer: Not really, the other quote is a lot cheaper.
+Customer: It's been one of those weeks, honestly.
+Agent: I completely understand. Let's get this sorted for you.
+Customer: Can you cancel it from today?
+Agent: I can. Though your new cover doesn't start until 30 November, so you'd have a gap.
+Customer: Oh, good point. Make it 30 November then.
+Agent: Done. Cover ends on 30 November.
+Agent: You'll get a refund of £200 for the unused months, minus a £25 cancellation fee.
+Agent: It goes back to the card ending 2177 within 5 working days.
+Customer: Great, thanks."
+C19,cancellation,Ellie,Ms Lindqvist,False,"Agent: Harbour Home Insurance, Ellie speaking.
+Customer: I'd like to cancel my home insurance, please. I've found a cheaper quote.
+Agent: I'm sorry to hear that. What's your policy number?
+Customer: HH-664824.
+Customer: Sorry, the dog is barking, give me a second.
+Agent: No problem at all, take your time.
+Agent: Is there anything we could do to keep you?
+Customer: Not really, the other quote is a lot cheaper.
+Customer: The new policy starts on 30 November, so cancel it from then.
+Agent: Done. Cover ends on 30 November.
+Agent: You'll get a refund of £160 for the unused months, minus a £30 cancellation fee.
+Agent: It goes back to the card ending 9091 within 5 working days.
+Customer: Great, thanks."
+C20,cancellation,Priya,Ms Ferreira,True,"Agent: Harbour Home Insurance, Priya speaking.
+Customer: I'd like to cancel my home insurance, please. I've found a cheaper quote.
+Agent: I'm sorry to hear that. What's your policy number?
+Customer: HH-999147.
+Agent: Is there anything we could do to keep you?
+Customer: Not really, the other quote is a lot cheaper.
+Customer: Can you cancel it from today?
+Agent: I can. Though your new cover doesn't start until 30 November, so you'd have a gap.
+Customer: Oh, good point. Make it 30 November then.
+Customer: Sorry, the dog is barking, give me a second.
+Agent: No problem at all, take your time.
+Agent: Done. Cover ends on 30 November.
+Agent: You'll get a refund of £180 for the unused months, minus a £25 cancellation fee.
+Agent: It goes back to the card ending 1756 within 5 working days.
+Customer: Great, thanks."
+C21,missed_payment,Sam,Mrs Okafor,True,"Agent: Harbour Home Insurance, Sam speaking.
+Customer: Hi, I got a letter saying my payment failed.
+Agent: Let me check. Can I have your policy number?
+Customer: HH-517267.
+Customer: It's been one of those weeks, honestly.
+Agent: I completely understand. Let's get this sorted for you.
+Agent: Yes, this month's direct debit of £41.15 was returned by your bank.
+Customer: I changed banks last month, that's probably why.
+Agent: That would explain it. I've updated the bank details you just gave me.
+Agent: Shall I take the payment again on the 8th?
+Customer: Can we do the 12th instead? That's after payday.
+Agent: Sure, we'll retry the £41.15 on the 12th of this month.
+Agent: Your policy stays active in the meantime.
+Agent: If that payment also fails, cover will stop on 24 December.
+Customer: Understood, it won't fail this time."
+C22,missed_payment,Ellie,Mr Kowalski,False,"Agent: Harbour Home Insurance, Ellie speaking.
+Customer: Hi, I got a letter saying my payment failed.
+Agent: Let me check. Can I have your policy number?
+Customer: HH-263759.
+Customer: Is this call being recorded?
+Agent: Yes, calls are recorded for training and quality purposes.
+Agent: Yes, this month's direct debit of £27.90 was returned by your bank.
+Customer: I changed banks last month, that's probably why.
+Agent: That would explain it. I've updated the bank details you just gave me.
+Agent: Sure, we'll retry the £27.90 on the 15th of this month.
+Agent: Your policy stays active in the meantime.
+Agent: If that payment also fails, cover will stop on 20 November.
+Customer: Understood, it won't fail this time."
+C23,missed_payment,Priya,Mr Kowalski,True,"Agent: Harbour Home Insurance, Priya speaking.
+Customer: Hi, I got a letter saying my payment failed.
+Agent: Let me check. Can I have your policy number?
+Customer: HH-723655.
+Agent: Yes, this month's direct debit of £27.90 was returned by your bank.
+Customer: I changed banks last month, that's probably why.
+Customer: Sorry, the dog is barking, give me a second.
+Agent: No problem at all, take your time.
+Agent: That would explain it. I've updated the bank details you just gave me.
+Agent: Shall I take the payment again on the 19th?
+Customer: Can we do the 12th instead? That's after payday.
+Agent: Sure, we'll retry the £27.90 on the 12th of this month.
+Agent: Your policy stays active in the meantime.
+Agent: If that payment also fails, cover will stop on 11 November.
+Customer: Understood, it won't fail this time."
+C24,missed_payment,Sam,Mr Bennett,False,"Agent: Harbour Home Insurance, Sam speaking.
+Customer: Hi, I got a letter saying my payment failed.
+Agent: Let me check. Can I have your policy number?
+Customer: HH-472481.
+Agent: Yes, this month's direct debit of £32.40 was returned by your bank.
+Customer: I changed banks last month, that's probably why.
+Customer: Is this call being recorded?
+Agent: Yes, calls are recorded for training and quality purposes.
+Agent: That would explain it. I've updated the bank details you just gave me.
+Agent: Sure, we'll retry the £32.40 on the 15th of this month.
+Agent: Your policy stays active in the meantime.
+Agent: If that payment also fails, cover will stop on 5 November.
+Customer: Understood, it won't fail this time."
+C25,missed_payment,Marcus,Mr Bennett,True,"Agent: Harbour Home Insurance, Marcus speaking.
+Customer: Hi, I got a letter saying my payment failed.
+Agent: Let me check. Can I have your policy number?
+Customer: HH-751575.
+Customer: Sorry, the dog is barking, give me a second.
+Agent: No problem at all, take your time.
+Agent: Yes, this month's direct debit of £32.40 was returned by your bank.
+Customer: I changed banks last month, that's probably why.
+Agent: That would explain it. I've updated the bank details you just gave me.
+Agent: Shall I take the payment again on the 15th?
+Customer: Can we do the 19th instead? That's after payday.
+Agent: Sure, we'll retry the £32.40 on the 19th of this month.
+Agent: Your policy stays active in the meantime.
+Agent: If that payment also fails, cover will stop on 18 December.
+Customer: Understood, it won't fail this time."
+C26,add_valuable,Sam,Ms Ferreira,True,"Agent: Harbour Home Insurance, Sam speaking.
+Customer: Hi, I'd like to add a watch to my policy so it's covered away from home.
+Agent: Of course. Policy number, please?
+Customer: HH-151191.
+Agent: And what's the watch worth?
+Customer: About £4,000. Actually, the receipt says £4,500.
+Customer: Sorry, the dog is barking, give me a second.
+Agent: No problem at all, take your time.
+Agent: For £4,500 we need a receipt or valuation certificate. Can you send it by 10 December?
+Customer: Yes, I'll scan it in.
+Agent: Adding it costs £46 a year, and cover starts today.
+Customer: Great."
+C27,add_valuable,Priya,Mr Doyle,False,"Agent: Harbour Home Insurance, Priya speaking.
+Customer: Hi, I'd like to add a watch to my policy so it's covered away from home.
+Agent: Of course. Policy number, please?
+Customer: HH-518318.
+Customer: It's been one of those weeks, honestly.
+Agent: I completely understand. Let's get this sorted for you.
+Agent: And what's the watch worth?
+Customer: £3,200, I have the receipt.
+Agent: For £3,200 we need a receipt or valuation certificate. Can you send it by 9 November?
+Customer: Yes, I'll scan it in.
+Agent: Adding it costs £61 a year, and cover starts today.
+Customer: Great."
+C28,add_valuable,Marcus,Ms Ferreira,True,"Agent: Harbour Home Insurance, Marcus speaking.
+Customer: Hi, I'd like to add a road bike to my policy so it's covered away from home.
+Agent: Of course. Policy number, please?
+Customer: HH-491147.
+Agent: And what's the road bike worth?
+Customer: About £2,800. Actually, the receipt says £3,200.
+Customer: Is this call being recorded?
+Agent: Yes, calls are recorded for training and quality purposes.
+Agent: For £3,200 we need a receipt or valuation certificate. Can you send it by 9 December?
+Customer: Yes, I'll scan it in.
+Agent: Adding it costs £52 a year, and cover starts today.
+Customer: Great."
+C29,add_valuable,Marcus,Ms Lindqvist,False,"Agent: Harbour Home Insurance, Marcus speaking.
+Customer: Hi, I'd like to add an engagement ring to my policy so it's covered away from home.
+Agent: Of course. Policy number, please?
+Customer: HH-500398.
+Customer: Is this call being recorded?
+Agent: Yes, calls are recorded for training and quality purposes.
+Agent: And what's the engagement ring worth?
+Customer: £4,500, I have the receipt.
+Agent: For £4,500 we need a receipt or valuation certificate. Can you send it by 8 December?
+Customer: Yes, I'll scan it in.
+Agent: Adding it costs £52 a year, and cover starts today.
+Customer: Great."
+C30,add_valuable,Sam,Mr Doyle,True,"Agent: Harbour Home Insurance, Sam speaking.
+Customer: Hi, I'd like to add an engagement ring to my policy so it's covered away from home.
+Agent: Of course. Policy number, please?
+Customer: HH-283834.
+Customer: Sorry, the dog is barking, give me a second.
+Agent: No problem at all, take your time.
+Agent: And what's the engagement ring worth?
+Customer: About £6,000. Actually, the receipt says £6,500.
+Agent: For £6,500 we need a receipt or valuation certificate. Can you send it by 21 December?
+Customer: Yes, I'll scan it in.
+Agent: Adding it costs £52 a year, and cover starts today.
+Customer: Great."

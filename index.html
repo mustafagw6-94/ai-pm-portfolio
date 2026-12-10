@@ -131,7 +131,7 @@ footer p{margin:0}
     <header><h3>Baseline vs AI, same test, same answer key</h3><div class="key"><span><i class="kb"></i>Simple baseline</span><span><i class="ka"></i>My AI product</span></div></header>
     <div class="rows" id="rows"></div>
     <div class="axis"><span></span><div><span>0%</span><span>50%</span><span>100%</span></div></div>
-    <p class="note">Every project uses synthetic data with planted answers, so every result can be checked. The 100% review score is an upper bound; each case study says what to expect on real data.</p>
+    <p class="note">Every project uses synthetic data with planted answers, so every result can be checked. The 100% scores are upper bounds; each case study says what to expect on real data.</p>
   </figure>
 </div></header>
 
@@ -186,7 +186,8 @@ const CHART = [
   {name:'Customer Review Analysis', metric:'Theme tagged correctly', b:60, a:100, flag:'*'},
   {name:'Smart FAQ Search', metric:'Right article shown first', b:48, a:70},
   {name:'Smart FAQ Search', metric:'Right article in top 3', b:65, a:90},
-  {name:'Support Ticket Routing', metric:'Right team first time', b:60, a:89}
+  {name:'Support Ticket Routing', metric:'Right team first time', b:60, a:89},
+  {name:'Conversation Recap', metric:'Key facts in the note', b:84, a:100, flag:'*'}
 ];
 
 // Finished projects. To add one: copy an entry, change the text, move it out of NEXT.
@@ -246,11 +247,24 @@ const PROJECTS = [
     decision:'Ship AI routing with a 50% confidence cut-off; unsure tickets go to a person. Escalate if the AI or the alarm words fire, reviewed hourly by a person.',
     guard:['Go only at 80%+ right team and under 5% wrong team on 1,000 real tickets','2 weeks in shadow mode before the AI decides anything','AI can add tickets to the senior queue, never remove one','Target: wrong-team transfers down 75%, zero vulnerable customers found late'],
     lim:'Past and new tickets share sentence templates, so 89% is a best case; plan around the 79% on new wording. Cut-offs were tuned on the same tickets.'
+  },
+  {
+    id:'recap', folder:'04-conversation-recap',
+    title:'Conversation recap assistant',
+    one:'Turns every customer call into a short, correct note the next agent can act on, without making anything up.',
+    big:'100%*', bigl:'of key facts, vs 84% for copied lines',
+    tags:['LLM summarisation','Claude Opus 5.5','Hallucination checks','Streamlit'],
+    problem:'Insurance contact-centre agents spend about 2.5 minutes writing a note after every call, about 1,250 hours a month. Missing deadlines or wrong amounts cause repeat calls, and an AI note brings a new risk: details nobody said.',
+    built:'Claude writes each recap as Issue, Details, Agreed and Follow-up, using the final value when the customer corrects themselves. An automatic fact checker then compares every amount and date in the recap with the transcript and flags anything it can’t find.',
+    rows:[['Key facts included','84%','100%*'],['Recaps with every key fact','15 of 30','30 of 30'],['Corrected calls showing old and new value','12 of 18','0'],['Average length','69 words','43 words'],['Cost per 1,000 calls','$0','~$4.80 (Opus) / ~$0.12 (Haiku)']],
+    trade:'The AI note is shorter, complete and handles mid-call corrections, the baseline’s main weakness. Tested on planted errors, the checker caught 20 of 20 changed amounts and 30 of 30 invented dates, but 0 of 30 invented statements with no number.',
+    decision:'Ship as a draft the agent confirms, never saved automatically. The fact checker runs on every recap and highlights what it flags.',
+    guard:['Go only at 95%+ key facts and under 1% made-up details on 200 real calls','Flagged details must be fixed or confirmed before saving','Team leader audits 50 saved notes a month against the recording','Target: after-call work from 2.5 min to under 1 min, about 1,000 hours a month'],
+    lim:'* Recaps were made in the same session that wrote the synthetic calls, so 100% is an upper bound. Real calls come through speech-to-text with errors this test leaves out.'
   }
 ];
 
 const NEXT = [
-  ['Conversation recap assistant','Summary accuracy, missing details and hallucinations'],
   ['Movie recommendations','Personalised vs popularity ranking'],
   ['Alt-text assistant','Generated image descriptions vs a simple baseline'],
   ['Spam review queue','Detection accuracy vs human review capacity']
@@ -265,7 +279,7 @@ document.getElementById('rows').innerHTML = CHART.map(r => `
       <div class="gap" style="left:${r.b}%;width:${r.a - r.b}%"></div>
       <div class="dot b" style="left:${r.b}%"></div>
       <div class="dot a" style="left:${r.a}%"></div>
-      <span class="v b" style="left:${Math.max(r.b, 6)}%">${r.b}%</span>
+      <span class="v b" style="left:${Math.max(r.a - r.b < 18 ? r.b - 6 : r.b, 6)}%">${r.b}%</span>
       <span class="v a" style="left:${Math.min(r.a, 95)}%">${r.a}%${r.flag || ''}</span>
     </div>
   </div>`).join('');

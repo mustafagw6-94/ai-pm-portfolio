@@ -12,6 +12,7 @@ Small AI products, each built end to end and judged the same way. The question i
 | 01 | [Customer Review Analysis](01-customer-review-analysis/) | Keyword rules + star ratings: 60% theme accuracy, wrong roadmap | **100%** theme accuracy (upper bound), right roadmap | Ship as a weekly PM report; AI recommends, PM decides |
 | 02 | [Smart FAQ Search](02-smart-faq-search/) | Keyword search: right article first 48% | **70%** right first, **90%** in top 3 | Ship top 3 results via A/B test; "Contact support" always visible |
 | 03 | [Support Ticket Routing](03-support-ticket-routing/) | Keyword rules: right team 60%, wrong team 20% | **89%** right team, **3%** wrong team (79% on unseen wording) | Ship AI routing with a confidence cut-off; escalation = AI **or** alarm words, reviewed by a person |
+| 04 | [Conversation Recap Assistant](04-conversation-recap/) | Copying key lines: 84% of key facts, old and new values mixed | **100%** of key facts (upper bound), 0 made-up details; checker catches every wrong amount and date | Ship as a draft the agent confirms; automatic fact check on every recap |
 
 All data is synthetic, with known answers planted so every result can be checked. Each case study says what would change on real data.
 
@@ -31,7 +32,7 @@ All data is synthetic, with known answers planted so every result can be checked
 | 01 | [Customer Review Analysis](01-customer-review-analysis/) | Claude tagging vs keyword rules + stars → roadmap | ✅ Done |
 | 02 | [Smart FAQ Search](02-smart-faq-search/) | Semantic vs keyword search for a help centre | ✅ Done |
 | 03 | [Support Ticket Routing](03-support-ticket-routing/) | AI router (local model) vs keyword rules; when to hand off to a human | ✅ Done |
-| 04 | Conversation Recap Assistant | Summary accuracy, missing details, hallucinations | Coming soon |
+| 04 | [Conversation Recap Assistant](04-conversation-recap/) | Claude recaps + fact checker vs extractive recap: accuracy, missing details, hallucinations | ✅ Done |
 | 05 | Movie Recommendation System | Personalised vs popularity ranking | Coming soon |
 | 06 | Alt-Text Assistant | Generated image descriptions vs a simple baseline | Coming soon |
 | 07 | Spam Review Queue | Detection accuracy vs human review capacity | Coming soon |

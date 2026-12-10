@@ -1,0 +1,81 @@
+call_id,error_type,caught
+C01,changed amount,True
+C01,invented date,True
+C01,invented statement (no numbers),False
+C02,changed amount,True
+C02,invented date,True
+C02,invented statement (no numbers),False
+C03,changed amount,True
+C03,invented date,True
+C03,invented statement (no numbers),False
+C04,changed amount,True
+C04,invented date,True
+C04,invented statement (no numbers),False
+C05,changed amount,True
+C05,invented date,True
+C05,invented statement (no numbers),False
+C06,changed amount,True
+C06,invented date,True
+C06,invented statement (no numbers),False
+C07,changed amount,True
+C07,invented date,True
+C07,invented statement (no numbers),False
+C08,changed amount,True
+C08,invented date,True
+C08,invented statement (no numbers),False
+C09,changed amount,True
+C09,invented date,True
+C09,invented statement (no numbers),False
+C10,changed amount,True
+C10,invented date,True
+C10,invented statement (no numbers),False
+C11,invented date,True
+C11,invented statement (no numbers),False
+C12,invented date,True
+C12,invented statement (no numbers),False
+C13,invented date,True
+C13,invented statement (no numbers),False
+C14,invented date,True
+C14,invented statement (no numbers),False
+C15,invented date,True
+C15,invented statement (no numbers),False
+C16,changed amount,True
+C16,invented date,True
+C16,invented statement (no numbers),False
+C17,changed amount,True
+C17,invented date,True
+C17,invented statement (no numbers),False
+C18,changed amount,True
+C18,invented date,True
+C18,invented statement (no numbers),False
+C19,changed amount,True
+C19,invented date,True
+C19,invented statement (no numbers),False
+C20,changed amount,True
+C20,invented date,True
+C20,invented statement (no numbers),False
+C21,invented date,True
+C21,invented statement (no numbers),False
+C22,invented date,True
+C22,invented statement (no numbers),False
+C23,invented date,True
+C23,invented statement (no numbers),False
+C24,invented date,True
+C24,invented statement (no numbers),False
+C25,invented date,True
+C25,invented statement (no numbers),False
+C26,changed amount,True
+C26,invented date,True
+C26,invented statement (no numbers),False
+C27,changed amount,True
+C27,invented date,True
+C27,invented statement (no numbers),False
+C28,changed amount,True
+C28,invented date,True
+C28,invented statement (no numbers),False
+C29,changed amount,True
+C29,invented date,True
+C29,invented statement (no numbers),False
+C30,changed amount,True
+C30,invented date,True
+C30,invented statement (no numbers),False

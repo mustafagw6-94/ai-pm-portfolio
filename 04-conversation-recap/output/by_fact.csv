@@ -1,0 +1,29 @@
+fact,ai,baseline
+amount,1.0,1.0
+callback deadline,1.0,0.0
+cancellation fee,1.0,1.0
+claim reference,1.0,1.0
+complaint raised,1.0,1.0
+cover end date,1.0,1.0
+cover starts,1.0,1.0
+cover stops if fails,1.0,1.0
+customer sends photos,1.0,0.8
+documents emailed,1.0,1.0
+excess,1.0,0.0
+goodwill payment,1.0,1.0
+item,1.0,1.0
+leak noticed on,1.0,0.4
+loss adjuster visit,1.0,1.0
+move date,1.0,1.0
+new postcode,1.0,1.0
+policy number,1.0,0.72
+policy still active,1.0,0.0
+premium change,1.0,1.0
+premium increase,1.0,1.0
+receipt deadline,1.0,1.0
+refund amount,1.0,1.0
+refund timing,1.0,1.0
+refund to card,1.0,1.0
+retry date,1.0,1.0
+value,1.0,1.0
+weeks of delay,1.0,1.0

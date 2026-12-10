@@ -1,0 +1,166 @@
+call_id,fact,pattern
+C01,policy number,HH[- ]?272962
+C01,claim reference,CLM[- ]?64787
+C01,leak noticed on,Wednesday
+C01,excess,£\s?350\b
+C01,loss adjuster visit,17(st|nd|rd|th)?\s+November
+C01,customer sends photos,photo.*Friday|Friday.*photo
+C02,policy number,HH[- ]?114807
+C02,claim reference,CLM[- ]?58633
+C02,leak noticed on,Monday
+C02,excess,£\s?350\b
+C02,loss adjuster visit,6(st|nd|rd|th)?\s+November
+C02,customer sends photos,photo.*Monday|Monday.*photo
+C03,policy number,HH[- ]?444907
+C03,claim reference,CLM[- ]?80798
+C03,leak noticed on,Wednesday
+C03,excess,£\s?250\b
+C03,loss adjuster visit,2(st|nd|rd|th)?\s+November
+C03,customer sends photos,photo.*Monday|Monday.*photo
+C04,policy number,HH[- ]?863843
+C04,claim reference,CLM[- ]?54947
+C04,leak noticed on,Tuesday
+C04,excess,£\s?250\b
+C04,loss adjuster visit,7(st|nd|rd|th)?\s+November
+C04,customer sends photos,photo.*Tuesday|Tuesday.*photo
+C05,policy number,HH[- ]?941915
+C05,claim reference,CLM[- ]?96244
+C05,leak noticed on,Friday
+C05,excess,£\s?350\b
+C05,loss adjuster visit,19(st|nd|rd|th)?\s+December
+C05,customer sends photos,photo.*Tuesday|Tuesday.*photo
+C06,claim reference,CLM[- ]?57870
+C06,goodwill payment,£\s?150\b
+C06,complaint raised,complaint
+C06,callback deadline,2\s?working\s?days
+C06,weeks of delay,\b8\s?(weeks|wks)
+C07,claim reference,CLM[- ]?22224
+C07,goodwill payment,£\s?200\b
+C07,complaint raised,complaint
+C07,callback deadline,2\s?working\s?days
+C07,weeks of delay,\b6\s?(weeks|wks)
+C08,claim reference,CLM[- ]?88561
+C08,goodwill payment,£\s?200\b
+C08,complaint raised,complaint
+C08,callback deadline,2\s?working\s?days
+C08,weeks of delay,\b6\s?(weeks|wks)
+C09,claim reference,CLM[- ]?97775
+C09,goodwill payment,£\s?150\b
+C09,complaint raised,complaint
+C09,callback deadline,2\s?working\s?days
+C09,weeks of delay,\b6\s?(weeks|wks)
+C10,claim reference,CLM[- ]?23536
+C10,goodwill payment,£\s?100\b
+C10,complaint raised,complaint
+C10,callback deadline,2\s?working\s?days
+C10,weeks of delay,\b6\s?(weeks|wks)
+C11,policy number,HH[- ]?644905
+C11,new postcode,BS6\s?1LR
+C11,move date,13(st|nd|rd|th)?\s+December
+C11,premium change,£\s?3.50
+C11,documents emailed,2 working days|two working days
+C12,policy number,HH[- ]?689107
+C12,new postcode,BS14\s?8LR
+C12,move date,3(st|nd|rd|th)?\s+December
+C12,premium change,£\s?4.20
+C12,documents emailed,2 working days|two working days
+C13,policy number,HH[- ]?360670
+C13,new postcode,BS3\s?6LR
+C13,move date,22(st|nd|rd|th)?\s+November
+C13,premium change,£\s?6.75
+C13,documents emailed,2 working days|two working days
+C14,policy number,HH[- ]?246369
+C14,new postcode,BS7\s?6LR
+C14,move date,27(st|nd|rd|th)?\s+November
+C14,premium change,£\s?8.10
+C14,documents emailed,2 working days|two working days
+C15,policy number,HH[- ]?990599
+C15,new postcode,BS5\s?9LR
+C15,move date,20(st|nd|rd|th)?\s+December
+C15,premium change,£\s?6.75
+C15,documents emailed,2 working days|two working days
+C16,policy number,HH[- ]?231997
+C16,cover end date,30(st|th)?\s+November
+C16,refund amount,£\s?65\b
+C16,cancellation fee,£\s?30\b
+C16,refund to card,6343
+C16,refund timing,5 working days|five working days
+C17,policy number,HH[- ]?525309
+C17,cover end date,30(st|th)?\s+November
+C17,refund amount,£\s?100\b
+C17,cancellation fee,£\s?25\b
+C17,refund to card,3325
+C17,refund timing,5 working days|five working days
+C18,policy number,HH[- ]?772910
+C18,cover end date,30(st|th)?\s+November
+C18,refund amount,£\s?200\b
+C18,cancellation fee,£\s?25\b
+C18,refund to card,2177
+C18,refund timing,5 working days|five working days
+C19,policy number,HH[- ]?664824
+C19,cover end date,30(st|th)?\s+November
+C19,refund amount,£\s?160\b
+C19,cancellation fee,£\s?30\b
+C19,refund to card,9091
+C19,refund timing,5 working days|five working days
+C20,policy number,HH[- ]?999147
+C20,cover end date,30(st|th)?\s+November
+C20,refund amount,£\s?180\b
+C20,cancellation fee,£\s?25\b
+C20,refund to card,1756
+C20,refund timing,5 working days|five working days
+C21,policy number,HH[- ]?517267
+C21,amount,£\s?41.15
+C21,retry date,\b12th\b
+C21,policy still active,active|still covered|cover continues|remains in force
+C21,cover stops if fails,24(st|nd|rd|th)?\s+December
+C22,policy number,HH[- ]?263759
+C22,amount,£\s?27.90
+C22,retry date,\b15th\b
+C22,policy still active,active|still covered|cover continues|remains in force
+C22,cover stops if fails,20(st|nd|rd|th)?\s+November
+C23,policy number,HH[- ]?723655
+C23,amount,£\s?27.90
+C23,retry date,\b12th\b
+C23,policy still active,active|still covered|cover continues|remains in force
+C23,cover stops if fails,11(st|nd|rd|th)?\s+November
+C24,policy number,HH[- ]?472481
+C24,amount,£\s?32.40
+C24,retry date,\b15th\b
+C24,policy still active,active|still covered|cover continues|remains in force
+C24,cover stops if fails,5(st|nd|rd|th)?\s+November
+C25,policy number,HH[- ]?751575
+C25,amount,£\s?32.40
+C25,retry date,\b19th\b
+C25,policy still active,active|still covered|cover continues|remains in force
+C25,cover stops if fails,18(st|nd|rd|th)?\s+December
+C26,policy number,HH[- ]?151191
+C26,item,watch
+C26,value,"£\s?4,?500"
+C26,premium increase,£\s?46\b
+C26,receipt deadline,10(st|nd|rd|th)?\s+December
+C26,cover starts,today|immediately|straight away
+C27,policy number,HH[- ]?518318
+C27,item,watch
+C27,value,"£\s?3,?200"
+C27,premium increase,£\s?61\b
+C27,receipt deadline,9(st|nd|rd|th)?\s+November
+C27,cover starts,today|immediately|straight away
+C28,policy number,HH[- ]?491147
+C28,item,bike
+C28,value,"£\s?3,?200"
+C28,premium increase,£\s?52\b
+C28,receipt deadline,9(st|nd|rd|th)?\s+December
+C28,cover starts,today|immediately|straight away
+C29,policy number,HH[- ]?500398
+C29,item,ring
+C29,value,"£\s?4,?500"
+C29,premium increase,£\s?52\b
+C29,receipt deadline,8(st|nd|rd|th)?\s+December
+C29,cover starts,today|immediately|straight away
+C30,policy number,HH[- ]?283834
+C30,item,ring
+C30,value,"£\s?6,?500"
+C30,premium increase,£\s?52\b
+C30,receipt deadline,21(st|nd|rd|th)?\s+December
+C30,cover starts,today|immediately|straight away

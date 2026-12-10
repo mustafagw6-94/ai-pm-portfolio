@@ -1,0 +1,52 @@
+{
+  "calls": 30,
+  "key_facts": 165,
+  "calls_with_a_correction": 18,
+  "baseline": {
+    "key_facts_found": 0.842,
+    "recaps_with_every_fact": 15,
+    "facts_missing": 26,
+    "recaps_stating_only_an_outdated_value": 0,
+    "recaps_showing_old_and_new_value": 12,
+    "recaps_with_unsupported_detail": 0,
+    "avg_words": 68.9
+  },
+  "ai": {
+    "key_facts_found": 1.0,
+    "recaps_with_every_fact": 30,
+    "facts_missing": 0,
+    "recaps_stating_only_an_outdated_value": 0,
+    "recaps_showing_old_and_new_value": 0,
+    "recaps_with_unsupported_detail": 0,
+    "avg_words": 43.1
+  },
+  "checker_test": {
+    "changed amount": {
+      "injected": 20,
+      "caught": 20
+    },
+    "invented date": {
+      "injected": 30,
+      "caught": 30
+    },
+    "invented statement (no numbers)": {
+      "injected": 30,
+      "caught": 0
+    }
+  },
+  "checker_false_alarms_on_ai_recaps": 0,
+  "monthly_estimate": {
+    "calls": 30000,
+    "agent_hours_writing_notes_by_hand": 1250,
+    "agent_hours_reviewing_ai_recaps": 250,
+    "gbp_saved": 22000,
+    "claude_cost_usd": {
+      "claude-opus-5-5": 144,
+      "claude-haiku-5-5": 4
+    }
+  },
+  "cost_usd_per_1000_calls": {
+    "claude-opus-5-5": 4.8,
+    "claude-haiku-5-5": 0.12
+  }
+}

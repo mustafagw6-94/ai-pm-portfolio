@@ -1,0 +1,272 @@
+call_id,call_type,base_recap,ai_recap,has_correction,base_facts_found,facts_total,base_missing,base_outdated_only,base_old_and_new,base_unsupported,base_words,ai_facts_found,ai_missing,ai_outdated_only,ai_old_and_new,ai_unsupported,ai_words
+C01,new_claim,"Customer: Hi, I need to make a claim. We've had water coming through the kitchen ceiling.
+Agent: Thank you, Mrs Patel. When did you first notice the leak?
+Customer: Yes, a plumber came out and fixed a pipe under the bath upstairs.
+Agent: I've opened a claim for you. Your claim reference is CLM-64787.
+Agent: I've booked a loss adjuster to visit on 17 November, in the afternoon.","Issue: new escape-of-water claim; water through the kitchen ceiling. Leak first noticed Wednesday; a plumber has fixed a pipe under the upstairs bath.
+Details: policy HH-272962, claim CLM-64787, excess £350.
+Agreed: loss adjuster visit 17 November (afternoon).
+Follow-up: customer to email photos of ceiling and damaged cupboards by Friday and keep the plumber's invoice.",True,2,6,policy number; leak noticed on; excess; customer sends photos,,,,68,6,,,,,54
+C02,new_claim,"Customer: Hi, I need to make a claim. We've had water coming through the kitchen ceiling.
+Customer: Yes, a plumber came out and fixed a pipe under the bath upstairs.
+Agent: I've opened a claim for you. Your claim reference is CLM-58633.
+Agent: I've booked a loss adjuster to visit on 6 November, in the morning.
+Agent: Could you email photos of the ceiling and the damaged cupboards by Monday?","Issue: new escape-of-water claim; water through the kitchen ceiling. Leak first noticed Monday; plumber has fixed a pipe under the upstairs bath.
+Details: policy HH-114807, claim CLM-58633, excess £350.
+Agreed: loss adjuster visit 6 November (morning).
+Follow-up: customer to email photos of ceiling and cupboards by Monday and keep the plumber's invoice.",False,4,6,policy number; excess,,,,70,6,,,,,52
+C03,new_claim,"Customer: Hi, I need to make a claim. We've had water coming through the kitchen ceiling.
+Customer: Yes, a plumber came out and fixed a pipe under the bath upstairs.
+Agent: I've opened a claim for you. Your claim reference is CLM-80798.
+Agent: I've booked a loss adjuster to visit on 2 November, in the morning.
+Agent: Could you email photos of the ceiling and the damaged cupboards by Monday?","Issue: new escape-of-water claim; water through the kitchen ceiling. Leak first noticed Wednesday; plumber has fixed the pipe under the upstairs bath.
+Details: policy HH-444907, claim CLM-80798, excess £250.
+Agreed: loss adjuster visit 2 November (morning).
+Follow-up: customer to email photos of ceiling and cupboards by Monday; keep plumber's invoice.",True,3,6,policy number; leak noticed on; excess,,,,70,6,,,,,50
+C04,new_claim,"Customer: Hi, I need to make a claim. We've had water coming through the kitchen ceiling.
+Customer: Yes, a plumber came out and fixed a pipe under the bath upstairs.
+Agent: I've opened a claim for you. Your claim reference is CLM-54947.
+Agent: I've booked a loss adjuster to visit on 7 November, in the afternoon.
+Agent: Could you email photos of the ceiling and the damaged cupboards by Tuesday?","Issue: new escape-of-water claim; water through the kitchen ceiling. Leak first noticed Tuesday; plumber has fixed the pipe under the upstairs bath.
+Details: policy HH-863843, claim CLM-54947, excess £250.
+Agreed: loss adjuster visit 7 November (afternoon).
+Follow-up: customer to email photos of ceiling and cupboards by Tuesday; keep plumber's invoice.",False,4,6,policy number; excess,,,,70,6,,,,,50
+C05,new_claim,"Customer: Hi, I need to make a claim. We've had water coming through the kitchen ceiling.
+Customer: Yes, a plumber came out and fixed a pipe under the bath upstairs.
+Agent: I've opened a claim for you. Your claim reference is CLM-96244.
+Agent: I've booked a loss adjuster to visit on 19 December, in the afternoon.
+Agent: Could you email photos of the ceiling and the damaged cupboards by Tuesday?","Issue: new escape-of-water claim; water through the kitchen ceiling. Leak first noticed Friday; plumber has fixed the pipe under the upstairs bath.
+Details: policy HH-941915, claim CLM-96244, excess £350.
+Agreed: loss adjuster visit 19 December (afternoon).
+Follow-up: customer to email photos of ceiling and cupboards by Tuesday; keep plumber's invoice.",True,3,6,policy number; leak noticed on; excess,,,,70,6,,,,,50
+C06,repair_delay_complaint,"Customer: Hi, I'm calling about claim CLM-57870. The repairs still haven't started.
+Customer: It's been 8 weeks since the adjuster came. We can't use the bathroom properly.
+Customer: I think I deserve £500 for all this.
+Agent: I can't authorise £500, but I can offer £150 as a goodwill payment today.
+Agent: I'm also raising a formal complaint and escalating the repair to our supplier manager.","Issue: complaint, repairs on claim CLM-57870 not started 8 weeks after the adjuster's visit; contractor Bayside Repairs has not booked a start date. Third call; no callbacks received.
+Agreed: £150 goodwill payment (customer accepted); formal complaint raised; repair escalated to supplier manager.
+Follow-up: supplier manager to call the customer within 2 working days.",True,4,5,callback deadline,,goodwill payment,,66,5,,,,,53
+C07,repair_delay_complaint,"Customer: Hi, I'm calling about claim CLM-22224. The repairs still haven't started.
+Customer: It's been 6 weeks since the adjuster came. We can't use the bathroom properly.
+Agent: I can see the contractor, Bayside Repairs, has not booked a start date yet.
+Agent: I'd like to offer £200 as a goodwill payment for the delay.
+Agent: I'm also raising a formal complaint and escalating the repair to our supplier manager.","Issue: complaint, repairs on claim CLM-22224 not started 6 weeks after the adjuster's visit; Bayside Repairs has not booked a start date. Third call; no callbacks.
+Agreed: £200 goodwill payment; formal complaint raised; repair escalated to supplier manager.
+Follow-up: supplier manager to call the customer within 2 working days.",False,4,5,callback deadline,,,,70,5,,,,,49
+C08,repair_delay_complaint,"Customer: Hi, I'm calling about claim CLM-88561. The repairs still haven't started.
+Customer: It's been 6 weeks since the adjuster came. We can't use the bathroom properly.
+Customer: I think I deserve £500 for all this.
+Agent: I can't authorise £500, but I can offer £200 as a goodwill payment today.
+Agent: I'm also raising a formal complaint and escalating the repair to our supplier manager.","Issue: complaint, repairs on claim CLM-88561 not started 6 weeks after the adjuster's visit; Bayside Repairs has not booked a start date. Third call; no callbacks.
+Agreed: £200 goodwill payment (customer accepted); formal complaint raised; repair escalated to supplier manager.
+Follow-up: supplier manager to call within 2 working days.",True,4,5,callback deadline,,goodwill payment,,66,5,,,,,49
+C09,repair_delay_complaint,"Customer: Hi, I'm calling about claim CLM-97775. The repairs still haven't started.
+Customer: It's been 6 weeks since the adjuster came. We can't use the bathroom properly.
+Agent: I can see the contractor, Bayside Repairs, has not booked a start date yet.
+Agent: I'd like to offer £150 as a goodwill payment for the delay.
+Agent: I'm also raising a formal complaint and escalating the repair to our supplier manager.","Issue: complaint, repairs on claim CLM-97775 not started 6 weeks after the adjuster's visit; Bayside Repairs has not booked a start date. Third call; no callbacks.
+Agreed: £150 goodwill payment; formal complaint raised; repair escalated to supplier manager.
+Follow-up: supplier manager to call within 2 working days.",False,4,5,callback deadline,,,,70,5,,,,,47
+C10,repair_delay_complaint,"Customer: Hi, I'm calling about claim CLM-23536. The repairs still haven't started.
+Customer: It's been 6 weeks since the adjuster came. We can't use the bathroom properly.
+Customer: I think I deserve £300 for all this.
+Agent: I can't authorise £300, but I can offer £100 as a goodwill payment today.
+Agent: I'm also raising a formal complaint and escalating the repair to our supplier manager.","Issue: complaint, repairs on claim CLM-23536 not started 6 weeks after the adjuster's visit; Bayside Repairs has not booked a start date. Third call; no callbacks.
+Agreed: £100 goodwill payment (customer accepted); formal complaint raised; repair escalated to supplier manager.
+Follow-up: supplier manager to call within 2 working days.",True,4,5,callback deadline,,goodwill payment,,66,5,,,,,49
+C11,change_of_address,"Customer: Hi, we're moving house and I need to update my policy.
+Customer: HH-644905.
+Customer: 14 Linden Road, postcode BS8 7QT. Oh wait, that's the old one. The new postcode is BS6 1LR.
+Customer: We get the keys on 13 December.
+Agent: Yes, the new area costs a bit more, so your premium goes up by £3.50 a month.
+Agent: Your updated documents will be emailed within 2 working days.","Issue: change of address (moving house).
+Details: policy HH-644905; new address 14 Linden Road, BS6 1LR; change effective 13 December (key date).
+Agreed: premium up £3.50 a month.
+Follow-up: updated documents emailed within 2 working days.",True,5,5,,,new postcode,,70,5,,,,,36
+C12,change_of_address,"Customer: Hi, we're moving house and I need to update my policy.
+Customer: HH-689107.
+Agent: I completely understand. Let's get this sorted for you.
+Customer: 14 Linden Road, postcode BS14 8LR.
+Customer: We get the keys on 3 December.
+Agent: Yes, the new area costs a bit more, so your premium goes up by £4.20 a month.
+Agent: Your updated documents will be emailed within 2 working days.","Issue: change of address (moving house).
+Details: policy HH-689107; new address 14 Linden Road, BS14 8LR; change effective 3 December.
+Agreed: premium up £4.20 a month.
+Follow-up: updated documents emailed within 2 working days.",False,5,5,,,,,68,5,,,,,34
+C13,change_of_address,"Customer: Hi, we're moving house and I need to update my policy.
+Customer: HH-360670.
+Customer: 14 Linden Road, postcode BS6 7QT. Oh wait, that's the old one. The new postcode is BS3 6LR.
+Customer: We get the keys on 22 November.
+Agent: Yes, the new area costs a bit more, so your premium goes up by £6.75 a month.
+Agent: Your updated documents will be emailed within 2 working days.","Issue: change of address (moving house).
+Details: policy HH-360670; new address 14 Linden Road, BS3 6LR; change effective 22 November.
+Agreed: premium up £6.75 a month.
+Follow-up: updated documents emailed within 2 working days.",True,5,5,,,new postcode,,70,5,,,,,34
+C14,change_of_address,"Customer: Hi, we're moving house and I need to update my policy.
+Customer: HH-246369.
+Customer: 14 Linden Road, postcode BS7 6LR.
+Customer: We get the keys on 27 November.
+Agent: I'll set the change to start that day.
+Agent: Yes, the new area costs a bit more, so your premium goes up by £8.10 a month.
+Customer: That's okay.
+Agent: Your updated documents will be emailed within 2 working days.","Issue: change of address (moving house).
+Details: policy HH-246369; new address 14 Linden Road, BS7 6LR; change effective 27 November.
+Agreed: premium up £8.10 a month.
+Follow-up: updated documents emailed within 2 working days.",False,5,5,,,,,70,5,,,,,34
+C15,change_of_address,"Customer: Hi, we're moving house and I need to update my policy.
+Customer: HH-990599.
+Customer: 14 Linden Road, postcode BS16 5QT. Oh wait, that's the old one. The new postcode is BS5 9LR.
+Customer: We get the keys on 20 December.
+Agent: Yes, the new area costs a bit more, so your premium goes up by £6.75 a month.
+Agent: Your updated documents will be emailed within 2 working days.","Issue: change of address (moving house).
+Details: policy HH-990599; new address 14 Linden Road, BS5 9LR; change effective 20 December.
+Agreed: premium up £6.75 a month.
+Follow-up: updated documents emailed within 2 working days.",True,5,5,,,new postcode,,70,5,,,,,34
+C16,cancellation,"Agent: Harbour Home Insurance, Ellie speaking.
+Customer: HH-231997.
+Agent: I can. Though your new cover doesn't start until 30 November, so you'd have a gap.
+Customer: Oh, good point. Make it 30 November then.
+Agent: Done. Cover ends on 30 November.
+Agent: You'll get a refund of £65 for the unused months, minus a £30 cancellation fee.
+Agent: It goes back to the card ending 6343 within 5 working days.","Issue: cancellation; customer found a cheaper quote and declined retention.
+Details: policy HH-231997. Cover ends 30 November, when the new policy starts, to avoid a gap.
+Agreed: refund £65 for unused months, minus £30 cancellation fee, to card ending 6343.
+Follow-up: refund within 5 working days.",True,6,6,,,,,70,6,,,,,46
+C17,cancellation,"Customer: I'd like to cancel my home insurance, please. I've found a cheaper quote.
+Customer: HH-525309.
+Customer: The new policy starts on 30 November, so cancel it from then.
+Agent: Done. Cover ends on 30 November.
+Agent: You'll get a refund of £100 for the unused months, minus a £25 cancellation fee.
+Agent: It goes back to the card ending 3325 within 5 working days.
+Customer: Great, thanks.","Issue: cancellation; customer found a cheaper quote.
+Details: policy HH-525309. Cover ends 30 November, when the new policy starts.
+Agreed: refund £100 for unused months, minus £25 cancellation fee, to card ending 3325.
+Follow-up: refund within 5 working days.",False,6,6,,,,,68,6,,,,,39
+C18,cancellation,"Agent: Harbour Home Insurance, Sam speaking.
+Customer: HH-772910.
+Agent: I can. Though your new cover doesn't start until 30 November, so you'd have a gap.
+Customer: Oh, good point. Make it 30 November then.
+Agent: Done. Cover ends on 30 November.
+Agent: You'll get a refund of £200 for the unused months, minus a £25 cancellation fee.
+Agent: It goes back to the card ending 2177 within 5 working days.","Issue: cancellation; customer found a cheaper quote.
+Details: policy HH-772910. Cover ends 30 November, matching the new policy's start, so there is no gap.
+Agreed: refund £200 for unused months, minus £25 cancellation fee, to card ending 2177.
+Follow-up: refund within 5 working days.",True,6,6,,,,,70,6,,,,,44
+C19,cancellation,"Customer: I'd like to cancel my home insurance, please. I've found a cheaper quote.
+Customer: HH-664824.
+Customer: The new policy starts on 30 November, so cancel it from then.
+Agent: Done. Cover ends on 30 November.
+Agent: You'll get a refund of £160 for the unused months, minus a £30 cancellation fee.
+Agent: It goes back to the card ending 9091 within 5 working days.
+Customer: Great, thanks.","Issue: cancellation; customer found a cheaper quote.
+Details: policy HH-664824. Cover ends 30 November, when the new policy starts.
+Agreed: refund £160 for unused months, minus £30 cancellation fee, to card ending 9091.
+Follow-up: refund within 5 working days.",False,6,6,,,,,68,6,,,,,39
+C20,cancellation,"Agent: Harbour Home Insurance, Priya speaking.
+Customer: HH-999147.
+Agent: I can. Though your new cover doesn't start until 30 November, so you'd have a gap.
+Customer: Oh, good point. Make it 30 November then.
+Agent: Done. Cover ends on 30 November.
+Agent: You'll get a refund of £180 for the unused months, minus a £25 cancellation fee.
+Agent: It goes back to the card ending 1756 within 5 working days.","Issue: cancellation; customer found a cheaper quote.
+Details: policy HH-999147. Cover ends 30 November, matching the new policy's start, so there is no gap.
+Agreed: refund £180 for unused months, minus £25 cancellation fee, to card ending 1756.
+Follow-up: refund within 5 working days.",True,6,6,,,,,70,6,,,,,44
+C21,missed_payment,"Customer: HH-517267.
+Agent: Yes, this month's direct debit of £41.15 was returned by your bank.
+Customer: I changed banks last month, that's probably why.
+Agent: Shall I take the payment again on the 8th?
+Customer: Can we do the 12th instead? That's after payday.
+Agent: Sure, we'll retry the £41.15 on the 12th of this month.
+Agent: If that payment also fails, cover will stop on 24 December.","Issue: missed payment; this month's £41.15 direct debit was returned after the customer changed banks.
+Details: policy HH-517267; new bank details updated.
+Agreed: retry £41.15 on the 12th (after payday). Policy stays active meanwhile.
+Follow-up: if the retry fails, cover stops on 24 December.",True,4,5,policy still active,,retry date,,68,5,,,,,44
+C22,missed_payment,"Customer: Hi, I got a letter saying my payment failed.
+Agent: Yes, this month's direct debit of £27.90 was returned by your bank.
+Customer: I changed banks last month, that's probably why.
+Agent: That would explain it. I've updated the bank details you just gave me.
+Agent: Sure, we'll retry the £27.90 on the 15th of this month.
+Agent: If that payment also fails, cover will stop on 20 November.","Issue: missed payment; this month's £27.90 direct debit was returned after a change of bank.
+Details: policy HH-263759; bank details updated.
+Agreed: retry £27.90 on the 15th. Policy stays active meanwhile.
+Follow-up: if the retry fails, cover stops on 20 November.",False,3,5,policy number; policy still active,,,,70,5,,,,,41
+C23,missed_payment,"Customer: HH-723655.
+Agent: Yes, this month's direct debit of £27.90 was returned by your bank.
+Customer: I changed banks last month, that's probably why.
+Agent: Shall I take the payment again on the 19th?
+Customer: Can we do the 12th instead? That's after payday.
+Agent: Sure, we'll retry the £27.90 on the 12th of this month.
+Agent: If that payment also fails, cover will stop on 11 November.","Issue: missed payment; this month's £27.90 direct debit was returned after a change of bank.
+Details: policy HH-723655; bank details updated.
+Agreed: retry £27.90 on the 12th (after payday). Policy stays active meanwhile.
+Follow-up: if the retry fails, cover stops on 11 November.",True,4,5,policy still active,,retry date,,68,5,,,,,43
+C24,missed_payment,"Customer: Hi, I got a letter saying my payment failed.
+Agent: Yes, this month's direct debit of £32.40 was returned by your bank.
+Customer: I changed banks last month, that's probably why.
+Agent: That would explain it. I've updated the bank details you just gave me.
+Agent: Sure, we'll retry the £32.40 on the 15th of this month.
+Agent: If that payment also fails, cover will stop on 5 November.","Issue: missed payment; this month's £32.40 direct debit was returned after a change of bank.
+Details: policy HH-472481; bank details updated.
+Agreed: retry £32.40 on the 15th. Policy stays active meanwhile.
+Follow-up: if the retry fails, cover stops on 5 November.",False,3,5,policy number; policy still active,,,,70,5,,,,,41
+C25,missed_payment,"Customer: HH-751575.
+Agent: Yes, this month's direct debit of £32.40 was returned by your bank.
+Customer: I changed banks last month, that's probably why.
+Agent: Shall I take the payment again on the 15th?
+Customer: Can we do the 19th instead? That's after payday.
+Agent: Sure, we'll retry the £32.40 on the 19th of this month.
+Agent: If that payment also fails, cover will stop on 18 December.","Issue: missed payment; this month's £32.40 direct debit was returned after a change of bank.
+Details: policy HH-751575; bank details updated.
+Agreed: retry £32.40 on the 19th (after payday). Policy stays active meanwhile.
+Follow-up: if the retry fails, cover stops on 18 December.",True,4,5,policy still active,,retry date,,68,5,,,,,43
+C26,add_valuable,"Customer: Hi, I'd like to add a watch to my policy so it's covered away from home.
+Customer: HH-151191.
+Customer: About £4,000. Actually, the receipt says £4,500.
+Customer: Sorry, the dog is barking, give me a second.
+Agent: For £4,500 we need a receipt or valuation certificate. Can you send it by 10 December?
+Agent: Adding it costs £46 a year, and cover starts today.
+Customer: Great.","Issue: add a watch to the policy, covered away from home.
+Details: policy HH-151191; value £4,500 (per receipt).
+Agreed: extra premium £46 a year; cover starts today.
+Follow-up: customer to send receipt or valuation certificate by 10 December.",True,6,6,,,value,,67,6,,,,,38
+C27,add_valuable,"Agent: Harbour Home Insurance, Priya speaking.
+Customer: Hi, I'd like to add a watch to my policy so it's covered away from home.
+Customer: HH-518318.
+Agent: I completely understand. Let's get this sorted for you.
+Customer: £3,200, I have the receipt.
+Agent: For £3,200 we need a receipt or valuation certificate. Can you send it by 9 November?
+Agent: Adding it costs £61 a year, and cover starts today.","Issue: add a watch to the policy, covered away from home.
+Details: policy HH-518318; value £3,200 (receipt held).
+Agreed: extra premium £61 a year; cover starts today.
+Follow-up: customer to send receipt or valuation certificate by 9 November.",False,6,6,,,,,69,6,,,,,38
+C28,add_valuable,"Customer: Hi, I'd like to add a road bike to my policy so it's covered away from home.
+Customer: HH-491147.
+Customer: About £2,800. Actually, the receipt says £3,200.
+Agent: Yes, calls are recorded for training and quality purposes.
+Agent: For £3,200 we need a receipt or valuation certificate. Can you send it by 9 December?
+Agent: Adding it costs £52 a year, and cover starts today.
+Customer: Great.","Issue: add a road bike to the policy, covered away from home.
+Details: policy HH-491147; value £3,200 (per receipt).
+Agreed: extra premium £52 a year; cover starts today.
+Follow-up: customer to send receipt or valuation certificate by 9 December.",True,6,6,,,value,,68,6,,,,,39
+C29,add_valuable,"Agent: Harbour Home Insurance, Marcus speaking.
+Customer: Hi, I'd like to add an engagement ring to my policy so it's covered away from home.
+Customer: HH-500398.
+Agent: Yes, calls are recorded for training and quality purposes.
+Customer: £4,500, I have the receipt.
+Agent: For £4,500 we need a receipt or valuation certificate. Can you send it by 8 December?
+Agent: Adding it costs £52 a year, and cover starts today.","Issue: add an engagement ring to the policy, covered away from home.
+Details: policy HH-500398; value £4,500 (receipt held).
+Agreed: extra premium £52 a year; cover starts today.
+Follow-up: customer to send receipt or valuation certificate by 8 December.",False,6,6,,,,,70,6,,,,,39
+C30,add_valuable,"Agent: Harbour Home Insurance, Sam speaking.
+Customer: Hi, I'd like to add an engagement ring to my policy so it's covered away from home.
+Customer: HH-283834.
+Agent: And what's the engagement ring worth?
+Customer: About £6,000. Actually, the receipt says £6,500.
+Agent: For £6,500 we need a receipt or valuation certificate. Can you send it by 21 December?
+Agent: Adding it costs £52 a year, and cover starts today.","Issue: add an engagement ring to the policy, covered away from home.
+Details: policy HH-283834; value £6,500 (per receipt).
+Agreed: extra premium £52 a year; cover starts today.
+Follow-up: customer to send receipt or valuation certificate by 21 December.",True,6,6,,,value,,69,6,,,,,39
