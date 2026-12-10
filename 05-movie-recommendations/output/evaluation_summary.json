@@ -1,0 +1,130 @@
+{
+  "films": 300,
+  "viewers": 2000,
+  "views_for_learning": 48806,
+  "hidden_views": 10000,
+  "row_size": 10,
+  "popularity": {
+    "hit_rate": 0.559,
+    "recall_at_10": 0.176,
+    "long_tail_share": 0.009,
+    "catalogue_coverage": 0.15,
+    "genres_per_row": 6.2
+  },
+  "personalised": {
+    "hit_rate": 0.822,
+    "recall_at_10": 0.31,
+    "long_tail_share": 0.422,
+    "catalogue_coverage": 0.927,
+    "genres_per_row": 5.2
+  },
+  "by_group": {
+    "focused": {
+      "viewers": 674,
+      "popularity_hit_rate": 0.24,
+      "personalised_hit_rate": 0.868
+    },
+    "mainstream": {
+      "viewers": 1119,
+      "popularity_hit_rate": 0.812,
+      "personalised_hit_rate": 0.836
+    },
+    "niche": {
+      "viewers": 207,
+      "popularity_hit_rate": 0.227,
+      "personalised_hit_rate": 0.594
+    },
+    "heavy (21+)": {
+      "viewers": 1096,
+      "popularity_hit_rate": 0.524,
+      "personalised_hit_rate": 0.783
+    },
+    "new (3-5 films)": {
+      "viewers": 19,
+      "popularity_hit_rate": 0.684,
+      "personalised_hit_rate": 0.842
+    },
+    "regular (6-20)": {
+      "viewers": 885,
+      "popularity_hit_rate": 0.6,
+      "personalised_hit_rate": 0.869
+    }
+  },
+  "relative_lift_hit_rate": 0.47,
+  "cold_start": [
+    {
+      "films_known": 1,
+      "viewers": 2000,
+      "popularity_hit_rate": 0.395,
+      "personalised_hit_rate": 0.434
+    },
+    {
+      "films_known": 2,
+      "viewers": 2000,
+      "popularity_hit_rate": 0.41,
+      "personalised_hit_rate": 0.485
+    },
+    {
+      "films_known": 3,
+      "viewers": 2000,
+      "popularity_hit_rate": 0.417,
+      "personalised_hit_rate": 0.531
+    },
+    {
+      "films_known": 5,
+      "viewers": 1992,
+      "popularity_hit_rate": 0.433,
+      "personalised_hit_rate": 0.572
+    },
+    {
+      "films_known": 10,
+      "viewers": 1846,
+      "popularity_hit_rate": 0.461,
+      "personalised_hit_rate": 0.637
+    }
+  ],
+  "discovery_dial": [
+    {
+      "discovery": 0.5,
+      "hit_rate": 0.782,
+      "long_tail_share": 0.211,
+      "catalogue_coverage": 0.687,
+      "chosen": false
+    },
+    {
+      "discovery": 0.6,
+      "hit_rate": 0.808,
+      "long_tail_share": 0.303,
+      "catalogue_coverage": 0.837,
+      "chosen": false
+    },
+    {
+      "discovery": 0.7,
+      "hit_rate": 0.822,
+      "long_tail_share": 0.422,
+      "catalogue_coverage": 0.927,
+      "chosen": true
+    },
+    {
+      "discovery": 0.8,
+      "hit_rate": 0.804,
+      "long_tail_share": 0.552,
+      "catalogue_coverage": 0.977,
+      "chosen": false
+    },
+    {
+      "discovery": 0.9,
+      "hit_rate": 0.698,
+      "long_tail_share": 0.737,
+      "catalogue_coverage": 0.99,
+      "chosen": false
+    },
+    {
+      "discovery": 1.0,
+      "hit_rate": 0.464,
+      "long_tail_share": 0.967,
+      "catalogue_coverage": 0.95,
+      "chosen": false
+    }
+  ]
+}

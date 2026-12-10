@@ -187,7 +187,8 @@ const CHART = [
   {name:'Smart FAQ Search', metric:'Right article shown first', b:48, a:70},
   {name:'Smart FAQ Search', metric:'Right article in top 3', b:65, a:90},
   {name:'Support Ticket Routing', metric:'Right team first time', b:60, a:89},
-  {name:'Conversation Recap', metric:'Key facts in the note', b:84, a:100, flag:'*'}
+  {name:'Conversation Recap', metric:'Key facts in the note', b:84, a:100, flag:'*'},
+  {name:'Movie Recommendations', metric:'Viewers with a hit in their row', b:56, a:82}
 ];
 
 // Finished projects. To add one: copy an entry, change the text, move it out of NEXT.
@@ -261,11 +262,24 @@ const PROJECTS = [
     decision:'Ship as a draft the agent confirms, never saved automatically. The fact checker runs on every recap and highlights what it flags.',
     guard:['Go only at 95%+ key facts and under 1% made-up details on 200 real calls','Flagged details must be fixed or confirmed before saving','Team leader audits 50 saved notes a month against the recording','Target: after-call work from 2.5 min to under 1 min, about 1,000 hours a month'],
     lim:'* Recaps were made in the same session that wrote the synthetic calls, so 100% is an upper bound. Real calls come through speech-to-text with errors this test leaves out.'
+  },
+  {
+    id:'movies', folder:'05-movie-recommendations',
+    title:'Movie recommendation system',
+    one:'Shows each viewer films they will actually want to watch next, not just what everyone else is watching.',
+    big:'82%', bigl:'of viewers get a hit in their row, vs 56% for popularity',
+    tags:['Recommendations','Item-to-item collaborative filtering','numpy','Streamlit'],
+    problem:'A streaming service shows everyone the same row of 10 popular films. Viewers with focused or niche taste scroll past, and 85% of the 300 films it pays to license are never shown.',
+    built:'An item-to-item recommender: films watched by the same people count as similar, so each viewer’s row comes from what they already watched. A "discovery dial" sets how far it reaches beyond the biggest hits. Free, under 1 ms a viewer.',
+    rows:[['Viewers with a hit in their row','56%','82%'],['Hit rate: focused viewers','24%','87%'],['Hit rate: niche viewers','23%','59%'],['Share of catalogue recommended','15%','93%'],['Genres in a row of 10','6.2','5.2']],
+    trade:'Mainstream viewers barely gain (81% to 84%); focused and niche viewers gain the most. Rows get slightly less varied, and a brand-new viewer with one film watched gains little (40% to 43%), so popularity still has a job.',
+    decision:'A/B test a personalised "Because you watched" row against popularity, and keep a "Popular" row too. New viewers keep popularity until their first watch.',
+    guard:['4-week 50/50 test; main metric films started from the home page','Guard metrics: total watch time must not fall, early stops must not rise','At most 4 films of one genre per row; a "Not interested" button on every pick','Target: films started from the home page up 15%'],
+    lim:'Viewers were simulated from the kind of taste model this method finds best, so the gap is likely larger than on real data. Offline hits are not clicks; only the A/B test shows cause.'
   }
 ];
 
 const NEXT = [
-  ['Movie recommendations','Personalised vs popularity ranking'],
   ['Alt-text assistant','Generated image descriptions vs a simple baseline'],
   ['Spam review queue','Detection accuracy vs human review capacity']
 ];
