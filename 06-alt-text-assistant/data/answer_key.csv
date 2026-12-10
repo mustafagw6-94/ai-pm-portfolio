@@ -1,0 +1,31 @@
+image_id,should_be_empty,must_mention
+I01,False,mug && teal|blue-green|turquoise
+I02,False,mug && mustard|yellow && dot|spot
+I03,False,lamp && grey|gray && brass|gold
+I04,False,lamp && white && black
+I05,False,plant|leaves|leafy && terracotta|clay|orange-brown && pot|planter
+I06,False,cushion|pillow && navy|dark blue && stripe
+I07,False,cushion|pillow && pink|blush
+I08,False,towel && three|3 && blue && grey|gray && white
+I09,False,clock && white && black
+I10,False,candle && cream|ivory|off-white && lit|flame|burning
+I11,False,vase && blue|cobalt && yellow && flower
+I12,False,chair && wood|oak && slat|rail|bar
+I13,False,winter sale && 30%|30 %|30 per && cushion && sunday
+I14,False,free delivery && £50|50 pounds
+I15,False,new in && stoneware
+I16,False,click & collect|click and collect && 2 hours|two hours
+I17,False,gift card && £10 && email
+I18,False,christmas && 20 december && standard delivery
+I19,False,deliver && scotland && london|fastest|quickest && 3.1|longest|slowest
+I20,False,"order && rose|rise|grew|growth|increase|climb && november|black friday && 9.8|9,800|nearly 10"
+I21,False,return && wrong size && 42
+I22,False,stock|in stock|availability && 98|highest && lighting|lamp
+I23,False,^search
+I24,False,basket|bag|cart && 3|three
+I25,False,wishlist|save|favourite
+I26,False,^close
+I27,True,
+I28,True,
+I29,True,
+I30,True,

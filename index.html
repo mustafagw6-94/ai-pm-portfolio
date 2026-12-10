@@ -188,7 +188,8 @@ const CHART = [
   {name:'Smart FAQ Search', metric:'Right article in top 3', b:65, a:90},
   {name:'Support Ticket Routing', metric:'Right team first time', b:60, a:89},
   {name:'Conversation Recap', metric:'Key facts in the note', b:84, a:100, flag:'*'},
-  {name:'Movie Recommendations', metric:'Viewers with a hit in their row', b:56, a:82}
+  {name:'Movie Recommendations', metric:'Viewers with a hit in their row', b:56, a:82},
+  {name:'Alt-Text Assistant', metric:'Images with good alt text', b:0, a:97, flag:'*'}
 ];
 
 // Finished projects. To add one: copy an entry, change the text, move it out of NEXT.
@@ -276,11 +277,24 @@ const PROJECTS = [
     decision:'A/B test a personalised "Because you watched" row against popularity, and keep a "Popular" row too. New viewers keep popularity until their first watch.',
     guard:['4-week 50/50 test; main metric films started from the home page','Guard metrics: total watch time must not fall, early stops must not rise','At most 4 films of one genre per row; a "Not interested" button on every pick','Target: films started from the home page up 15%'],
     lim:'Viewers were simulated from the kind of taste model this method finds best, so the gap is likely larger than on real data. Offline hits are not clicks; only the A/B test shows cause.'
+  },
+  {
+    id:'alttext', folder:'06-alt-text-assistant',
+    title:'Alt-text assistant',
+    one:'Writes a useful description for every image on an online shop, and checks each one against accessibility guidance.',
+    big:'29 of 30*', bigl:'images with good alt text, vs 0 for the CMS default',
+    tags:['Vision model','Claude Opus 5.5','WCAG checker','Accessibility','Streamlit'],
+    problem:'Blind and partially sighted shoppers rely on alt text. The shop adds about 1,500 images a month and the CMS fills in the product or file name ("banner final v2"), so screen reader users miss colours, sale terms and button actions. It is also a legal risk.',
+    built:'Claude looks at each image and writes alt text by type: products get colour and material, banners get their text and terms, buttons say what they do, decorative images stay empty. A rule-based checker built on WCAG guidance flags vague, too-long or caption-repeating text.',
+    rows:[['Good alt text','0 of 30','29 of 30*'],['Passes the accessibility checker','5 of 30','29 of 30'],['Required details mentioned','27%','100%'],['Banner text included','0 of 6','6 of 6'],['Cost per 1,000 images','$0','~$5.60 (Opus) / ~$0.14 (Haiku)']],
+    trade:'AI fixes nearly every image for a few dollars a month. But the checker only judges form: given 12 descriptions with a planted wrong colour, it flagged 0. A well-written but false description passes every rule.',
+    decision:'Ship as a draft filled in at upload. Banners, buttons and decorative images go live once the checker passes; a person confirms every product description.',
+    guard:['Go only if an accessibility specialist rates 90%+ of 200 real images good','No banner may leave out a price, date or condition','Charts get a visible data table, not just alt text','Target: images passing the checker from 17% to over 95%'],
+    lim:'* Alt text was written in the same session that drew the images, and simple illustrations are easier than real product photos, so 29 of 30 is an upper bound.'
   }
 ];
 
 const NEXT = [
-  ['Alt-text assistant','Generated image descriptions vs a simple baseline'],
   ['Spam review queue','Detection accuracy vs human review capacity']
 ];
 

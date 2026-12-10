@@ -1,0 +1,63 @@
+{
+  "images": 30,
+  "by_kind": {
+    "product": 12,
+    "banner": 6,
+    "chart": 4,
+    "icon": 4,
+    "decorative": 4
+  },
+  "baseline": {
+    "passes_checker": 5,
+    "meets_answer_key": 1,
+    "good_alt_text": 0,
+    "required_details_mentioned": 0.267,
+    "checker_issues": {
+      "too_vague": 14,
+      "repeats_caption": 12,
+      "button_without_action": 4,
+      "looks_like_file_name": 3
+    },
+    "good_by_kind": {
+      "banner": 0,
+      "chart": 0,
+      "decorative": 0,
+      "icon": 0,
+      "product": 0
+    }
+  },
+  "ai": {
+    "passes_checker": 29,
+    "meets_answer_key": 30,
+    "good_alt_text": 29,
+    "required_details_mentioned": 1.0,
+    "checker_issues": {
+      "too_long": 1
+    },
+    "good_by_kind": {
+      "banner": 6,
+      "chart": 3,
+      "decorative": 4,
+      "icon": 4,
+      "product": 12
+    }
+  },
+  "wrong_colour_test": {
+    "planted": 12,
+    "caught_by_checker": 0,
+    "caught_by_answer_key": 8
+  },
+  "monthly_estimate": {
+    "images": 1500,
+    "editor_hours_by_hand": 37.5,
+    "editor_hours_reviewing_ai": 8.3,
+    "claude_cost_usd": {
+      "claude-opus-5-5": 8.4,
+      "claude-haiku-5-5": 0.21
+    }
+  },
+  "cost_usd_per_1000_images": {
+    "claude-opus-5-5": 5.6,
+    "claude-haiku-5-5": 0.14
+  }
+}

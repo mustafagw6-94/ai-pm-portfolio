@@ -1,0 +1,31 @@
+image_id,file_name,kind,page,product_name,caption_next_to_image
+I01,IMG_4471.png,product,Product: Harbour Mug,Harbour Mug,"Harbour Mug, £12"
+I02,mustard-mug-dots.png,product,Product: Polka Mug,Polka Mug,"Polka Mug, £14"
+I03,DSC_0193.png,product,Product: Lumi Table Lamp,Lumi Table Lamp,"Lumi Table Lamp, £45"
+I04,lamp_white_FINAL.png,product,Product: Nord Table Lamp,Nord Table Lamp,"Nord Table Lamp, £39"
+I05,IMG_5520.png,product,Product: Fern Planter,Fern Planter,"Fern Planter, £18"
+I06,cushion-navy-stripe.png,product,Product: Sail Cushion,Sail Cushion,"Sail Cushion, £22"
+I07,IMG_5531.png,product,Product: Blush Cushion,Blush Cushion,"Blush Cushion, £20"
+I08,towels.png,product,Product: Bath Towel Set,Bath Towel Set,"Bath Towel Set, £30"
+I09,DSC_0207.png,product,Product: Station Wall Clock,Station Wall Clock,"Station Wall Clock, £28"
+I10,candle_v3.png,product,Product: Glow Pillar Candle,Glow Pillar Candle,"Glow Pillar Candle, £9"
+I11,IMG_5602.png,product,Product: Cobalt Vase,Cobalt Vase,"Cobalt Vase, £24"
+I12,chair-oak.png,product,Product: Oak Dining Chair,Oak Dining Chair,"Oak Dining Chair, £120"
+I13,banner_final_v2.png,banner,Home page,,
+I14,hero-delivery.png,banner,Home page,,
+I15,banner2.png,banner,Home page,,
+I16,cc-banner.png,banner,Home page,,
+I17,giftcards_banner.png,banner,Gift cards,,
+I18,xmas-last-order.png,banner,Home page,,
+I19,chart1.png,chart,About our service,,
+I20,orders_2026.png,chart,About our service,,
+I21,returns-pie.png,chart,About our service,,
+I22,chart_stock.png,chart,About our service,,
+I23,icon-search.png,icon,Header button,,
+I24,icon-basket.png,icon,Header button,,
+I25,heart.png,icon,Product page button,,
+I26,x.png,icon,Pop-up button,,
+I27,divider-wave.png,decorative,Every page,,
+I28,bg_dots.png,decorative,Product page,,
+I29,gradient_strip.png,decorative,Footer,,
+I30,leaf-flourish.png,decorative,Blog,,

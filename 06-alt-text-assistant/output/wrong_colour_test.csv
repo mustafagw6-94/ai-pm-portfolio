@@ -1,0 +1,13 @@
+image_id,wrong_alt,checker_flags_it,answer_key_flags_it
+I01,red ceramic mug with a round handle.,False,True
+I02,purple yellow mug covered in small white polka dots.,False,False
+I03,Table lamp with a green tapered shade on a slim brass stem and round brass base.,False,True
+I04,Table lamp with a orange tapered shade on a slim black stem and round black base.,False,True
+I05,Leafy green plant with round leaves in a terracotta pot.,False,False
+I06,Square navy cushion with orange vertical stripes.,False,False
+I07,Plain square black cushion.,False,True
+I08,"Stack of three folded towels in blue, white and green.",False,True
+I09,"Round wall clock with a orange face, black frame and black hands.",False,True
+I10,"black pillar candle, lit, with a small flame.",False,True
+I11,pink faceted vase holding yellow flowers.,False,True
+I12,Wooden dining chair in metal with three horizontal back rails.,False,False
